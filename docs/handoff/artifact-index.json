@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "title": "LifeMate baseline 0 — External Artifact Index",
+  "created_at": "2026-11-07T08:00:00Z",
+  "purpose": "Inventory of heavy assets (weights, datasets, evidence archives) transferred out-of-band; not tracked in Git repository",
+  "baseline_checkpoint": {
+    "agent_checkpoint": "checkpoint-89",
+    "agent_adapter_sha256": "31215767f2c653fea8712f9001f82f681835008078892a27de08defd30f265bc",
+    "asr_adapter_sha256": "4f7ccb86432644b599a7e05c4bc4b8c7212b4cde97622737e1cc6d745864498b",
+    "shared_cache_sha256": "94d889a525d9debbca025a8051fe3ee487b6c16840018d43b9d6a078bdaddd2d",
+    "val_split_sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd"
+  },
+  "artifacts": [
+    {
+      "name": "Canonical LoRA Adapters Package",
+      "category": "adapters",
+      "relative_path": "artifacts/lifemate_adapters.tar.gz",
+      "sha256": "bf8049aba066fcf31426fb4e00928e284531d472f471ee954d41ce9180bb35a9",
+      "size_bytes": 122454646,
+      "required_for_inference": true,
+      "how_to_obtain": "Included in full local delivery bundle; transferred separately from Git clone. Verify SHA and extract at project root.",
+      "description": "Standard archive containing Checkpoint-89 adapter remapped to models/lifemate-lora/ and PhoWhisper-medium LoRA at models/phowhisper-medium-lora/best/"
+    },
+    {
+      "name": "Checkpoint-89 Agent Adapter Directory",
+      "category": "adapters",
+      "relative_path": "models/lifemate-lora/",
+      "sha256": "31215767f2c653fea8712f9001f82f681835008078892a27de08defd30f265bc",
+      "size_bytes": 119801528,
+      "required_for_inference": true,
+      "how_to_obtain": "Extract from lifemate_adapters.tar.gz or copy from reports/goal-40-45/jobs/lifemate-goal-train-c18b9aa9-2/local-screen/adapter/",
+      "description": "Qwen2.5-3B-Instruct LoRA candidate Checkpoint-89 adapter_model.safetensors and adapter_config.json"
+    },
+    {
+      "name": "PhoWhisper-Medium ASR Adapter Directory",
+      "category": "adapters",
+      "relative_path": "models/phowhisper-medium-lora/best/",
+      "sha256": "4f7ccb86432644b599a7e05c4bc4b8c7212b4cde97622737e1cc6d745864498b",
+      "size_bytes": 9477640,
+      "required_for_inference": true,
+      "how_to_obtain": "Extract from lifemate_adapters.tar.gz or copy from models/phowhisper-medium-lora/best/",
+      "description": "Original PhoWhisper-medium fine-tuned LoRA adapter_model.safetensors and config"
+    },
+    {
+      "name": "Base Model Qwen2.5-3B-Instruct",
+      "category": "model_weights",
+      "relative_path": "models/qwen2.5-3b-instruct/",
+      "sha256": null,
+      "integrity_status": "verified_via_manifest",
+      "size_bytes": 6180000000,
+      "required_for_inference": true,
+      "how_to_obtain": "Download from Hugging Face hub (Qwen/Qwen2.5-3B-Instruct) or unpack base-models.tar.zst from Kaggle kernel pckhanh/lifemate-base-cache-v1-cpu",
+      "description": "Base LLM weights in float16/bfloat16 safetensors with tokenizer files"
+    },
+    {
+      "name": "Base Model PhoWhisper-Medium",
+      "category": "model_weights",
+      "relative_path": "models/phowhisper-medium/",
+      "sha256": null,
+      "integrity_status": "verified_via_manifest",
+      "size_bytes": 1540000000,
+      "required_for_inference": true,
+      "how_to_obtain": "Download from Hugging Face hub (vinai/phowhisper-medium) or unpack base-models.tar.zst from Kaggle kernel pckhanh/lifemate-base-cache-v1-cpu",
+      "description": "Base speech recognition model weights and processor"
+    },
+    {
+      "name": "Validation Ground Truth Split",
+      "category": "datasets",
+      "relative_path": "data/val.jsonl",
+      "sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd",
+      "size_bytes": 914393,
+      "required_for_inference": true,
+      "how_to_obtain": "Provided with official challenge dataset (pckhanh/lifemate-data data/val.jsonl)",
+      "description": "200 samples validation split containing metadata, user context, audio paths, and ground truth tool calls & state hashes"
+    },
+    {
+      "name": "Official Tool Environment SDK & Catalog",
+      "category": "datasets",
+      "relative_path": "data/train/zaic_tools/",
+      "sha256": null,
+      "integrity_status": "official_sdk_distribution",
+      "size_bytes": 49152,
+      "required_for_inference": true,
+      "how_to_obtain": "Extracted from official challenge train package data/train/zaic_tools and data/train/train_tools_catalog.json",
+      "description": "Official ToolEnv execution engine and JSON tool catalog for 20 applications"
+    },
+    {
+      "name": "Pinned Shared Transcript Cache",
+      "category": "cache",
+      "relative_path": "reports/goal-40-45/local-full/shared-cache.json",
+      "sha256": "94d889a525d9debbca025a8051fe3ee487b6c16840018d43b9d6a078bdaddd2d",
+      "size_bytes": 98902,
+      "required_for_inference": false,
+      "how_to_obtain": "Preserved immutable cache at reports/goal-40-45/local-full/shared-cache.json",
+      "description": "Frozen PhoWhisper-medium ASR transcript cache across all 200 validation samples for isolated agent diagnostics"
+    },
+    {
+      "name": "Online E2E & Cached Diagnostic Evidence Archive",
+      "category": "evidence",
+      "relative_path": "reports/goal-40-45/jobs/checkpoint89-dense-history-e2e/artifacts/history_e2e.tar.gz",
+      "sha256": "3a63d8dce49cd726634f1d12d692c59dc64cbf764c985dfebf5e3b9ecea10561",
+      "size_bytes": 340541,
+      "required_for_inference": false,
+      "how_to_obtain": "Generated by Kaggle job pckhanh/lifemate-checkpoint89-dense-history-e2e version 2",
+      "description": "Full traces, predictions, run metadata, and evaluation metrics for both 200-sample Cached Diagnostic (37.77%) and Online E2E (37.27%) runs"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+schema_version: "1.0.0"
+project_name: "lifemate-zac2026"
+specs_dir: "openspec/specs"
+changes_dir: "openspec/changes"
+
+conventions:
+  language: "en"
+  spec_format: "markdown"
+  test_framework: "pytest"
+  python_version: "3.11"
+  package_manager: "uv"
+
+domains:
+  - name: "asr"
+    path: "openspec/specs/asr"
+    description: "Audio preprocessing, VAD, PhoWhisper speech recognition"
+  - name: "itn"
+    path: "openspec/specs/itn"
+    description: "Inverse text normalization, Vietnamese entities, Unicode NFC"
+  - name: "pipeline"
+    path: "openspec/specs/pipeline"
+    description: "5-layer end-to-end agentic workflow"
+  - name: "guard"
+    path: "openspec/specs/guard"
+    description: "JSON schema verification, type coercion, timeout protection"
+  - name: "eval"
+    path: "openspec/specs/eval"
+    description: "Evaluation metrics, state_hash calculation, submission generator"

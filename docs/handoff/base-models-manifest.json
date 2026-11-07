@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "purpose": "CPU-only LifeMate base staging",
+  "models": {
+    "qwen2.5-3b-instruct": {
+      "repo": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "files": {
+        "config.json": {
+          "sha256": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+          "bytes": 661
+        },
+        "generation_config.json": {
+          "sha256": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+          "bytes": 242
+        },
+        "merges.txt": {
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "bytes": 1671839
+        },
+        "model-00001-of-00002.safetensors": {
+          "sha256": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+          "bytes": 3968658944
+        },
+        "model-00002-of-00002.safetensors": {
+          "sha256": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d",
+          "bytes": 2203268048
+        },
+        "model.safetensors.index.json": {
+          "sha256": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+          "bytes": 35581
+        },
+        "tokenizer.json": {
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "bytes": 7031645
+        },
+        "tokenizer_config.json": {
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "bytes": 7305
+        },
+        "vocab.json": {
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "bytes": 2776833
+        }
+      }
+    },
+    "phowhisper-medium": {
+      "repo": "vinai/PhoWhisper-medium",
+      "revision": "55a7e3eb6c906de891f8f06a107754427dd3be79",
+      "files": {
+        "added_tokens.json": {
+          "sha256": "ce949fe720c14311cb6c446e69cfe340dc669d7b006077a6feed6ae571dd7e88",
+          "bytes": 2082
+        },
+        "config.json": {
+          "sha256": "d2f99a745fa729268916e18bff4c3469598688ee60f9b71fceee9851c43fc7cd",
+          "bytes": 1332
+        },
+        "generation_config.json": {
+          "sha256": "65bbd2b708d4a13d4b38d3c94f46216aa8b0cab3d359d983aab32d6a45b9b89e",
+          "bytes": 3719
+        },
+        "merges.txt": {
+          "sha256": "78f27f801feb4283ae969d4cadacb28fc051b655647402b1a252c7079ea11c46",
+          "bytes": 493864
+        },
+        "normalizer.json": {
+          "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+          "bytes": 52666
+        },
+        "preprocessor_config.json": {
+          "sha256": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d",
+          "bytes": 339
+        },
+        "pytorch_model.bin": {
+          "sha256": "699b8650035692ceb72db1d24c2879654e1cf9fa2d422a3bb14ac990b5141c59",
+          "bytes": 3055754969
+        },
+        "special_tokens_map.json": {
+          "sha256": "b0aac6950381c4ae2f60b3f0fab04bcfe399a6a320cb3e4c7aee2d52924d733e",
+          "bytes": 2077
+        },
+        "tokenizer.json": {
+          "sha256": "c218b12acbc2168cad951ae8a8c8d345df09dfa63b787214d4ac27762170fd7b",
+          "bytes": 2204003
+        },
+        "tokenizer_config.json": {
+          "sha256": "14f84bdf4b9ecdbd4738ddc81c17a1baedfc02bb93c6e049c951e15a1b40b70d",
+          "bytes": 805
+        },
+        "vocab.json": {
+          "sha256": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+          "bytes": 835550
+        }
+      }
+    }
+  },
+  "wheels_ready": true,
+  "requirements": [
+    "transformers==5.20.2",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+    "bitsandbytes==0.50.2"
+  ],
+  "elapsed_seconds": 91.45980332299999,
+  "status": "complete"
+}
