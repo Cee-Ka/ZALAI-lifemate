@@ -1,0 +1,31 @@
+{
+  "cache_path": "reports/p2-gipformer-ft/benchmark_val/fp32-cache.json",
+  "cache_sha256": "521f40da22913e4ad3e3d0744de447d575841935aff0c5e4eaa7569381f3c070",
+  "agent_model": "/home/ceeka/Documents/Challenges/ZaloAIC/models/qwen2.5-3b-instruct",
+  "agent_adapter": "models/lifemate-lora",
+  "agent_adapter_sha256": "9dabf2297b4eb73df441f7cf77572332207cbad649453e7dc76b570af37adc14",
+  "agent_quantization": "nf4",
+  "history_tools": true,
+  "reuse_prefix_cache": true,
+  "observed_runtime": {
+    "requested_quantization": "nf4",
+    "actual_quantization": "nf4",
+    "param_dtype": "torch.bfloat16",
+    "compute_dtype": "torch.bfloat16",
+    "bnb_quant_type": null,
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "actual_agent_merged": false
+  },
+  "metrics": {
+    "total_samples": 200,
+    "state_acc": 0.3,
+    "tool_acc": 0.185,
+    "tool_f1": 0.38593253968253977,
+    "mean_score": 0.21572619047619043
+  }
+}

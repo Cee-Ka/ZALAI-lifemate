@@ -1,0 +1,15 @@
+{
+  "type": "gipformer1.5_p2_semantic_rnnt",
+  "train_sha256": "20d88e7cd280d7dbe007d61adb523c7f49c5e2d2e4fd6b5079f59f6a50c6d3b5",
+  "val_sha256": "bde4c2af5953bb3bbd83efc0c5415f733e33115cf05f52a545dbb43c0c33c06a",
+  "epochs": 3,
+  "gradient_accumulation": 8,
+  "lr": 5e-05,
+  "seed": 42,
+  "world_size": 1,
+  "augmentations": [
+    "speed_perturbation_0.9_1.0_1.1",
+    "spec_augment"
+  ],
+  "normalization": "vietnamese_semantic_numbers_uppercase_nfc"
+}

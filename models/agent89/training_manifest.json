@@ -1,0 +1,83 @@
+{
+  "status": "wall_deadline",
+  "cursor": {
+    "epoch": 0,
+    "next_batch": 712,
+    "global_step": 89,
+    "update_attempts": 89
+  },
+  "training_summary": {
+    "stop_reason": "wall_deadline",
+    "elapsed_seconds": 3947.2062253490003,
+    "longest_update_seconds": 162.33237524000015,
+    "updates_this_run": 46,
+    "cursor": {
+      "epoch": 0,
+      "next_batch": 712,
+      "global_step": 89,
+      "update_attempts": 89
+    },
+    "checkpoint": "/kaggle/working/train/checkpoint-89"
+  },
+  "probe": {
+    "batch_seconds": [
+      10.553655092999975,
+      14.64677377199996,
+      20.29154690500002
+    ],
+    "losses": [
+      0.0019155862974002957,
+      0.1228569820523262,
+      0.07180996984243393
+    ],
+    "peak_gib": 10.112948894500732,
+    "estimated_update_seconds": 162.33237524000015,
+    "remaining_updates": 295
+  },
+  "candidate_sha256": "31215767f2c653fea8712f9001f82f681835008078892a27de08defd30f265bc",
+  "runtime": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "python": "3.13.16",
+    "device": "cuda",
+    "cuda": "13.0",
+    "gpu_names": [
+      "Tesla T4"
+    ],
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false
+  },
+  "peak_gpu_gib": 10.112948894500732,
+  "history_tools": true,
+  "provenance": {
+    "base_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "base_manifest_sha256": "89392f732661406f0a26b8cd6640a9d797ea41c13a0e5ff2ba987b1ee5fdc71d",
+    "initial_adapter_sha256": "9dabf2297b4eb73df441f7cf77572332207cbad649453e7dc76b570af37adc14",
+    "initial_adapter_config_sha256": "c596547f4c15f7930ce376f81d5256596c98de6507e5f84a0776fc0e0c39de42",
+    "encoded_sha256": "47b9daf0b1f5c89848931ae3d1f6d9d640f189ddbc4d9f11b351770196c96d57",
+    "history_tools": true,
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "collator_sha256": "77b6c0ca6f31a6bec28f3c02ce81c8bdaf5785fceb1d831c5d3cd9559bdefd68",
+    "loss_projection": "supervised_positions_v1",
+    "transformers": "5.20.2",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2",
+    "quantization": {
+      "quant_method": "bitsandbytes",
+      "_load_in_8bit": false,
+      "_load_in_4bit": true,
+      "llm_int8_threshold": 6.0,
+      "llm_int8_skip_modules": null,
+      "llm_int8_enable_fp32_cpu_offload": false,
+      "llm_int8_has_fp16_weight": false,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_quant_storage": "uint8",
+      "load_in_4bit": true,
+      "load_in_8bit": false
+    }
+  }
+}

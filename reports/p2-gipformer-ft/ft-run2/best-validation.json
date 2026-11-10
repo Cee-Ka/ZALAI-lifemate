@@ -1,0 +1,16 @@
+{
+  "epoch": 3,
+  "global_step": 1482,
+  "val_loss": 0.8659780655681889,
+  "val_wer": 12.54054054054054,
+  "delta_vs_baseline_wer": -3.212355212355213,
+  "val_results": {
+    "val_loss_per_token": 0.8659780655681889,
+    "wer_pct": 12.54054054054054,
+    "exact_matches": 169,
+    "total_utterances": 453,
+    "total_ref_words": 6475,
+    "total_word_errors": 812,
+    "eval_seconds": 26.97247789100038
+  }
+}

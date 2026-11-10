@@ -1,0 +1,30 @@
+{
+  "model_name": "Gipformer 1.5",
+  "huggingface_repo": "g-group-ai-lab/gipformer1.5-68M-rnnt",
+  "huggingface_commit": "dd9227dcd8705c13f33bdbe59728d546ab94480f",
+  "upstream_git_repo": "https://github.com/ggroup-ai-lab/gipformer",
+  "upstream_commit": "0cac5b183d2e1a9e3429ff69080e09cc62ebdf9b",
+  "architecture": "ZipformerRnntModel (RNN-Transducer)",
+  "num_parameters": 68625511,
+  "vocab_size": 2000,
+  "license": "MIT",
+  "sample_rate": 16000,
+  "feature_dim": 80,
+  "decoding_method": "greedy_search",
+  "num_threads": 4,
+  "packages": {
+    "sherpa-onnx": "2.0.1",
+    "soundfile": "0.14.0",
+    "numpy": "2.4.6"
+  },
+  "files_sha256": {
+    "joiner.onnx": "c44f3086745eced2043423de8faf7da3c13a28316e521d2d2772189a1027e2e0",
+    "bpe.model": "289dbb44527c13c419ae3a4d8ce6a349f01a97f8777e69934a77e3692d2f10db",
+    "tokens.txt": "f536d03c2e95ebd2930cf0abec88e823bd17d3c1933da7ae6a82db3b80605e15",
+    "decoder.int8.onnx": "c39df3c885805902a651f48798545aebd82c8624f3be2b4dc52680e79d755ffd",
+    "encoder.int8.onnx": "b528768939c7711a889be81a718ea7f2ee50d0d2d384d53f399e15b44bd9408c",
+    "decoder.onnx": "c0ae1bf3530fcf2622a20ca5138198de5de16dc4ed6b9ac98e901f4f98d177d5",
+    "encoder.onnx": "96b3c83c9c39afc4421f8fd2914d26b53ae837e56788a7bd5aece61580937c36",
+    "joiner.int8.onnx": "855d6a2311607c2252a78a9b2a85043c3abaa1c35889c9bdf51b1f628dae7687"
+  }
+}

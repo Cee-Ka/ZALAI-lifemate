@@ -1,0 +1,83 @@
+{
+  "phase": "P2",
+  "dataset": "P2 Gipformer Semantic Validation (453 utterances, 0 <unk>)",
+  "pretrained_checkpoint_sha256": "7315ea2e15addfe796e673f0b4c9c5200e80371c029524fcc52f96161620eee2",
+  "finetuned_checkpoint_sha256": "8f4b74f605b77eef38caf3a4b0288b506a60282597e57e8378abb865d8148a76",
+  "pretrained": {
+    "utterances": 453,
+    "word_errors": 1020,
+    "reference_words": 6475,
+    "character_errors": 2532,
+    "reference_characters": 27089,
+    "wer_pct": 15.7529,
+    "cer_pct": 9.347,
+    "exact_matches": 113
+  },
+  "finetuned": {
+    "utterances": 453,
+    "word_errors": 812,
+    "reference_words": 6475,
+    "character_errors": 2160,
+    "reference_characters": 27089,
+    "wer_pct": 12.5405,
+    "cer_pct": 7.9737,
+    "exact_matches": 169
+  },
+  "delta_wer_pp": -3.2124,
+  "delta_cer_pp": -1.3733,
+  "paired_utterances_improved": 186,
+  "paired_utterances_regressed": 42,
+  "paired_utterances_tied": 225,
+  "final_vs_history": {
+    "final": {
+      "pretrained": {
+        "utterances": 134,
+        "word_errors": 470,
+        "reference_words": 3035,
+        "character_errors": 1191,
+        "reference_characters": 12871,
+        "wer_pct": 15.486,
+        "cer_pct": 9.2534,
+        "exact_matches": 14
+      },
+      "finetuned": {
+        "utterances": 134,
+        "word_errors": 420,
+        "reference_words": 3035,
+        "character_errors": 1119,
+        "reference_characters": 12871,
+        "wer_pct": 13.8386,
+        "cer_pct": 8.694,
+        "exact_matches": 20
+      },
+      "delta_wer_pp": -1.6474
+    },
+    "history": {
+      "pretrained": {
+        "utterances": 319,
+        "word_errors": 550,
+        "reference_words": 3440,
+        "character_errors": 1341,
+        "reference_characters": 14218,
+        "wer_pct": 15.9884,
+        "cer_pct": 9.4317,
+        "exact_matches": 99
+      },
+      "finetuned": {
+        "utterances": 319,
+        "word_errors": 392,
+        "reference_words": 3440,
+        "character_errors": 1041,
+        "reference_characters": 14218,
+        "wer_pct": 11.3953,
+        "cer_pct": 7.3217,
+        "exact_matches": 149
+      },
+      "delta_wer_pp": -4.5931
+    }
+  },
+  "runtime_seconds": {
+    "pretrained": 17.44,
+    "finetuned": 16.12
+  }
+}

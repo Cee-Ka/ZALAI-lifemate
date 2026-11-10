@@ -1,0 +1,106 @@
+{
+  "observed_at": "2026-11-10T00:55:00+07:00",
+  "kaggle": {
+    "auth_status": "AUTHENTICATED",
+    "user": "ceekayz",
+    "cli_version": "Kaggle CLI 2.2.5",
+    "active_remote_jobs": [],
+    "recent_kernels": [
+      "ceekayz/notebook65bd8a52cc",
+      "ceekayz/notebookef9f5a7244",
+      "ceekayz/notebook1b01121893"
+    ],
+    "consumed_gpu_hours_this_session": 0.0,
+    "quota_status": "Nominal weekly quota active on ceekayz account; exact hours unmetered via API, zero remote GPU jobs launched"
+  },
+  "historical_jobs": {
+    "last_completed_sft": "pckhanh/lifemate-goal-train-c18b9aa9-4 (Step 182, Mean 37.44%)",
+    "best_checkpoint": "pckhanh/lifemate-goal-train-c18b9aa9-2 (Step 89, Mean 39.59% cached NF4)",
+    "gipformer_downstream": "pckhanh/lifemate-gipformer-downstream-eval (FP32: 25.83%, INT8: 25.59%, Medium control: 35.28%)",
+    "qwen3_baseline1": "pckhanh/lifemate-baseline1-qwen3-qlora (PARTIAL_BLOCKED_BY_KAGGLE_AUTH; NOT_TRAINED / NOT_EVALUATED)"
+  },
+  "gipformer_b6_audit": {
+    "status": "INVALID_CANDIDATE_FOR_DOWNSTREAM",
+    "train_samples": 1211,
+    "validation_samples": 134,
+    "train_manifest_sha256": "e89a13ec8a34271064c505855b519bd666d398f9ea7e3f6db491d86981188ceb",
+    "validation_manifest_sha256": "d204e9ba2b8e43201f62dad6f4cea97fe6b49d0793d4dcf2be70fc25fcb9757f",
+    "best_checkpoint_sha256": "ad82f4bf99951e08d49516862b1c9f218be389ea72c0a78a8040ece649b2e4c9",
+    "training_loss": "Decreased from 28.55 to 3.73 per token at step 494",
+    "wer_pretrained_base": 16.8953,
+    "wer_finetuned_candidate": 98.0985,
+    "failure_mode": "Catastrophic token degeneration (repeating tokens like 'ROBOT ROBOT ROBOT'); 0 exact matches, 453/453 regressed"
+  },
+  "artifacts": {
+    "data/val.jsonl": {
+      "role": "Frozen Dev200 Gold Benchmark",
+      "size_bytes": 914393,
+      "sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd"
+    },
+    "data/train_sub.jsonl": {
+      "role": "Complete SFT Train Split (1345 trajectories)",
+      "size_bytes": 6300848,
+      "sha256": "7b000ca79609bf1c1d2a95cf24ea6257cfe1efce5cde2efd4d66fbf52c98b01b"
+    },
+    "reports/delegation/chatgpt-next/baseline1-20261107T152003Z/sft_train_filtered.jsonl": {
+      "role": "Filtered Seen SFT Train Set (1267 trajectories, heldout apps excluded)",
+      "size_bytes": 15961418,
+      "sha256": "b8c124e630f391702aab211602f0827f4573e9887285da9104ce9f8e05ec85b6"
+    },
+    "reports/delegation/chatgpt-next/baseline1-20261107T152003Z/heldout-manifest.json": {
+      "role": "Heldout Split Manifest (69 package_tracking & exchange_rate trajectories)",
+      "size_bytes": 16632,
+      "sha256": "4c12934d34e044a8e2f1090f0394c61b38db0249fc70c0674681d52cfac2f666"
+    },
+    "reports/gipformer/kaggle-run/all_output/caches/medium-control-cache.json": {
+      "role": "Pinned PhoWhisper-Medium Control Transcripts Cache",
+      "size_bytes": 73630,
+      "sha256": "94d889a525d9debbca025a8051fe3ee487b6c16840018d43b9d6a078bdaddd2d"
+    },
+    "data/asr_noisy_train.jsonl": {
+      "role": "Cached Noisy ASR Transcripts for Training",
+      "size_bytes": 256227,
+      "sha256": "3c08bf7b748c70124ab8674f0420bd12ce2d30eb88f2542111fd64d142b05a1b"
+    },
+    "docs/Zalo_AI_Track1_2026_agent_readable.md": {
+      "role": "Track 1 Guide Source Document (Slides 1-40)",
+      "size_bytes": 36044,
+      "sha256": "ed28086e612070872dd804b98df8fa70cb89693da6014d6173a4b51997ed1c1d"
+    },
+    "models/lifemate-lora/adapter_model.safetensors": {
+      "role": "Baseline LoRA Adapter",
+      "size_bytes": 119801528,
+      "sha256": "9dabf2297b4eb73df441f7cf77572332207cbad649453e7dc76b570af37adc14"
+    },
+    "src/eval/scorer.py": {
+      "role": "Local Competition Scorer Implementation",
+      "size_bytes": 7369,
+      "sha256": "1d186ce8dafb64a0fd18a5de1dbebeba26c57f94af983dfb8fc6d9f1f666b191"
+    },
+    "src/guard/schema_guard.py": {
+      "role": "Schema & Entity Guardrails",
+      "size_bytes": 3690,
+      "sha256": "9033b7a9486f38580d8bbc1fe8a34b4fbf19356540186c98e9e7a1c79c230a84"
+    },
+    "src/agent/baseline.py": {
+      "role": "Inference Loop & Tool Execution Engine",
+      "size_bytes": 31239,
+      "sha256": "63883118fdadb1dbe80c91962db61ef98104550a1f6002c491be24ce55492f30"
+    },
+    "src/agent/model.py": {
+      "role": "Model Loading & LLM Client Wrapper",
+      "size_bytes": 13529,
+      "sha256": "a10995a761035ec3bb5fc5e8242b3e1f1fedd4c74b79551961ff4739a0d22047"
+    },
+    "src/asr/gipformer.py": {
+      "role": "Gipformer Sherpa-ONNX & PyTorch ASR Wrapper",
+      "size_bytes": 6323,
+      "sha256": "972d4bb81e42f5a192ae0b16acaf2de8ab6f93cabdf2967c1e3b51ac2456e9f0"
+    },
+    "src/asr/transcribe.py": {
+      "role": "High-level Audio Transcription Interface",
+      "size_bytes": 6401,
+      "sha256": "ebacce6c880804709dd615675f53371b4d7fab66ba816766dc6b9a2a5b2ef621"
+    }
+  }
+}

@@ -49,7 +49,6 @@ env/
 data/**/audio/
 
 # Models & Weights
-models/
 checkpoints/
 *.safetensors
 *.bin
@@ -69,7 +68,6 @@ wandb/
 __MACOSX/
 Thumbs.db
 
-reports/
 
 # Generated training data (rebuild with scripts/build_sft_dataset.py)
 /data/sft_*.jsonl

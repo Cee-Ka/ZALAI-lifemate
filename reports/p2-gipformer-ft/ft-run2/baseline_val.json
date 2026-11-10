@@ -1,0 +1,9 @@
+{
+  "val_loss_per_token": 1.2607013593011531,
+  "wer_pct": 15.752895752895753,
+  "exact_matches": 113,
+  "total_utterances": 453,
+  "total_ref_words": 6475,
+  "total_word_errors": 1020,
+  "eval_seconds": 28.78771339800005
+}

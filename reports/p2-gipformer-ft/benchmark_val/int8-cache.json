@@ -1,0 +1,1831 @@
+{
+  "meta": {
+    "version": "2.1",
+    "asr_model": "models/gipformer1.5-68M-rnnt",
+    "asr_adapter": null,
+    "asr_weights_sha256": "b528768939c7711a889be81a718ea7f2ee50d0d2d384d53f399e15b44bd9408c",
+    "architecture": "ZipformerRnntModel",
+    "backend": "sherpa-onnx",
+    "precision": "int8",
+    "decoding_method": "greedy_search",
+    "num_threads": 4,
+    "history_policy": "recent_3_user_audio",
+    "merge_adapters": false
+  },
+  "samples": {
+    "train_0006": {
+      "final_transcript": "NẾU GIÁ THU MUA VÀO VÀNG SJC HÔM NAY DƯỚI MỘT TRĂM HAI MƯƠI BA TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI MUA NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "b2c2309f97d8e54e6666f8adcd2765271e8cc444ff44658c748313d3f1512638",
+      "asr_final_ms": 149.85039599559968,
+      "asr_history_ms": 0.0
+    },
+    "train_0035": {
+      "final_transcript": "BÀ LƯỚI ẤY THẮP ĐÈN PHÒNG KHÁCH GIÚP TÔI TỐI NHẸ NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "7e0a7b7f8cbbbb25f5bc61ef630530aa5e73cc85ade787e1db1d7bfb1d215293",
+      "asr_final_ms": 87.50911799870664,
+      "asr_history_ms": 0.0
+    },
+    "train_0062": {
+      "final_transcript": "NHẮN QUA ZALO CHAMIN LÀ ĐẾN RỒI THÌ GỌI TÔI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "39a3de56113724fa4070c918fbd019c237589b6e105374340f73e891c8fd7c73",
+      "asr_final_ms": 86.35232000233373,
+      "asr_history_ms": 0.0
+    },
+    "train_0064": {
+      "final_transcript": "ƠI GIÚP TÔI THANH TOÁN TIỀN ĐIỆN BẰNG VÍ NHÉ À À MÀ VÍ KHÔNG ĐỦ THÌ TRỪ QUA NGÂN HÀNG DÙM LUÔN NHA",
+      "history_transcripts": {},
+      "audio_sha256": "5a6e0740f060cd6202dc07d36e65af1c5b82a52cf3c2374bacf3464ca43f589e",
+      "asr_final_ms": 97.99962200486334,
+      "asr_history_ms": 0.0
+    },
+    "train_0069": {
+      "final_transcript": "TẮT ĐÈN PHÒNG NGỦ NHỎ CHỈ VỚI VỚI RỒI GỬI CÁI TIN NHẮN CHO HƯƠNG LÀ NHỚ MANG HỘ CỤC GỤC SẠC NHA",
+      "history_transcripts": {
+        "4": "MỞ CÁI TIVI LÊN KÊNH SCTV CHÍN GIÚP CHỊ",
+        "6": "ĐẶT VÀO THỨC BẢY CHO SÀN MÁY NHÉ",
+        "8": "CẢM ƠN EM NHIỀU NGHE GIỎI GIỎI LẮM"
+      },
+      "audio_sha256": "328ed2360262d0752486c0674ea77a7d13e339d3d2bc3e026045e13dd74f0ce9",
+      "asr_final_ms": 106.75316299602855,
+      "asr_history_ms": 165.85974299232475
+    },
+    "train_0070": {
+      "final_transcript": "ĐẶT XE BỐN CHỖ TỪ CÔNG TY TỚI CHỖ HẸN CÀ PHÊ VỚI GIA ĐÌNH CHIỀU NAY TOÁN TRƯỚC GIỜ THÌ NỬA TIẾNG NHẮC D NHẮC TÔI NÂNG LỚPKTO ĐÓ RÁP TRƯỚC LÚC XE ĐÓN MƯỜI LĂM PHÚT",
+      "history_transcripts": {
+        "0": "TÀI KHOẢN NGÂN HÀNG CỦA TÔI GIỜ CÒN ĐƯỢC BAO NHIÊU NỮA",
+        "2": "CHÀO ĐÓN SẾP SÁNG NHÉ NHÉ TELEEL MUỐNG QUẠT CHỨ TRƯỚC",
+        "4": "GIÁ VÀNG SJC HÔM NAY HÔM NAY NHƯ THẾ NÀO RỒI NHỈ"
+      },
+      "audio_sha256": "3ff038254e7eff21cf2990f6859f08b3c782065d599ab3ce42b00262a3c55834",
+      "asr_final_ms": 161.96086600393755,
+      "asr_history_ms": 151.9846629962558
+    },
+    "train_0078": {
+      "final_transcript": "TẮT HẾT ĐÈN PHÒNG GIAO NGAY GIÚP TÔI TRỪ PHÒNG NÀO ĐANG CHẠY QUẠT THÌ CỨ ĐỂ ĐÈN GÌ ĐÓ RỒI BẬT ĐÈN PHÒNG TRĂNG HAI MƯƠI LĂM ĐƯỜNG",
+      "history_transcripts": {},
+      "audio_sha256": "6179fa4c3efd5561090dcdb59b109f7838d667b7d122ff16bb6181a1f14d2945",
+      "asr_final_ms": 118.13496600370854,
+      "asr_history_ms": 0.0
+    },
+    "train_0097": {
+      "final_transcript": "NHẮC NHẮC TÔI NHẮC TÔI UỐNG THUỐC LÚC TÁM GIỜ SÁNG MƯỜI LĂM TỐI MAI ĐÚNG KHÔNG",
+      "history_transcripts": {
+        "0": "QUANH CHỖ NÀY CÓ TIỆM CƠM TẤM TẮM NÀO KHÔNG",
+        "2": "THÔI THẾ LÀ ỔN RỒI CẢM ƠN NHÉ",
+        "4": "BẬT TIVI KÊNH VTV SÁU CHO TÔI"
+      },
+      "audio_sha256": "aa82a7e730e78d9e3470936d34d3c62085c79b3a720265a130b54017bfeed92e",
+      "asr_final_ms": 60.900263000803534,
+      "asr_history_ms": 155.8316129958257
+    },
+    "train_0100": {
+      "final_transcript": "TIỀN MẠNG THÁNG NI EM TRẢ BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ THIẾU THÌ LẤY NGÂN HÀNG XONG NHẮN SMS CHO HƯƠNG BÁO CHỊ ĐÓNG RỒI NGHE",
+      "history_transcripts": {
+        "4": "ĐẶT VÀO THỨC SÁU RƯỠI SÁNG MAI GIÚP CHỊ",
+        "6": "MỞ CÁI TIVI KÊNH SCTV CHÍN LẺN",
+        "8": "RỬA VÀNG SJC SÁNG NAY NI ĐƯỢC BAO NHIÊU MỘT LƯỢNG RỬA"
+      },
+      "audio_sha256": "72c04bcf94d63d833271f67acfbc36f8535e8becd23e91852377ebbe98b31c66",
+      "asr_final_ms": 143.30295000399929,
+      "asr_history_ms": 294.17332100274507
+    },
+    "train_0104": {
+      "final_transcript": "TRẢ HỘ ANH TẤT CẢ HÓA ĐƠN ĐẾN HẠN TRONG NĂM NGÀY TỚI QUA NGÂN HÀNG CÒN HÓA ĐƠN NÀO QUÁ NĂM TRĂM NGHÌN THÌ KHÔNG TRẢ ĐỂ LẠI ĐÃ",
+      "history_transcripts": {
+        "2": "BÁO THỨC SÁU GIỜ SÁNG MAI GIÚP ANH",
+        "4": "CHA ANH NGHE BÀI CẢ CHẮC YÊU LẸ ĐÂY NHA",
+        "6": "TRONG VÍ ANH CÒN MẤY ĐỒNG RỒI"
+      },
+      "audio_sha256": "9c1675bf840edd52ec395587a2273c37a1799ffbaab5c213f2781b4895ddb53c",
+      "asr_final_ms": 139.21946099435445,
+      "asr_history_ms": 113.0195539954002
+    },
+    "train_0110": {
+      "final_transcript": "LẤY VÍ NẠP NĂM MƯƠI NGHÌN TIỀN ĐIỆN THOẠI CHO SẾP DŨNG RỒI CHUYỂN VÍ CHO MẸ ĐÚNG BẰNG TIỀN ĐIỆN THÁNG NÀY NHÉ",
+      "history_transcripts": {
+        "2": "ĐẶT BÁO THỨC BÁO BÁO THỨC SÁU RƯỠI SÁNG MAI CHO TÔI",
+        "4": "BẬT BÀI BƯỚC QUA NHAU LÊN CHO TÔI NHÉ",
+        "6": "MAY TRONG LỊCH CỦA TÔI CÓ GÌ KHÔNG"
+      },
+      "audio_sha256": "7eeca6e6d47a19aaa25c1b1ffe01576a6678de83031eb0cdfadbff78c5a514de",
+      "asr_final_ms": 101.17058800096856,
+      "asr_history_ms": 146.66883899917593
+    },
+    "train_0112": {
+      "final_transcript": "TRẢ TIỀN MẠNG BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ KHÔNG ĐỦ THÌ TRỪ TÀI KHOẢN NGÂN HÀNG NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "7c0fd475428f971a0b7e418777559decf94c6114437496cf09177e96e0246fc3",
+      "asr_final_ms": 76.33054300094955,
+      "asr_history_ms": 0.0
+    },
+    "train_0133": {
+      "final_transcript": "TẮT ĐÈN BẾP GIÚP TÔI VỚI NHẮN TIN CHO MÌNH LÀ TỐI NAY ĂN CƠM NHÀ NHÉ NHÉ",
+      "history_transcripts": {
+        "0": "CHỖ NÀY CÓ TIỆM TRÀ SỮA NÀO GẦN KHÔNG",
+        "2": "BỞI BÀI NGÀY NGÀY ĐẦU TIÊN NGHE CÁI GÌ HẾT"
+      },
+      "audio_sha256": "5c20dead880cea733258f754c9b487d3d597ad24cb9cf55184995d469810a925",
+      "asr_final_ms": 91.5576610059361,
+      "asr_history_ms": 128.4647360080271
+    },
+    "train_0144": {
+      "final_transcript": "BẬT ĐÈN PHÒNG KHÁCH MÀ ĐỂ BỐN MƯƠI PHẦN TRĂM THÔI NHA QUẠT THÌ ĐỪNG BẬT VỚI EM MỞ ĐIỀU HÒA PHÒNG KHÁCH HAI SÁU ĐỘ",
+      "history_transcripts": {
+        "0": "MAI ANH CÓ HẸN GÌ TRONG LỊCH KHÔNG",
+        "2": "BÁO THỨC VẼ RƯỠI SÁNG MAIL NHA",
+        "4": "GẦN ĐÂY CÓ TIỆM PIZZA NÀO ĂN ĐƯỢC KHÔNG"
+      },
+      "audio_sha256": "4d0eb8666748c15d7b8b177587e03aa893d62adb2c621fe98cb15ea511382504",
+      "asr_final_ms": 133.2160930032842,
+      "asr_history_ms": 176.65062100422801
+    },
+    "train_0151": {
+      "final_transcript": "TRẢ TIỀN MẠNG BẰNG VÍ ĐIỆN TỬ ĐI VÍ KHÔNG ĐỦ THÌ TRỪ VÀO TÀI KHOẢN NGÂN HÀNG NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "426a4ee5030f54a0c40a5a606b8329292495d86efaf2e415e5875c26b6da2ebe",
+      "asr_final_ms": 81.79511799971806,
+      "asr_history_ms": 0.0
+    },
+    "train_0156": {
+      "final_transcript": "EM ƠI GIỜ LỊCH LỊCH HỌP PHỤ HUYNH LIKE MUỘN THÊM BỐN MƯƠI LĂM PHÚT ĐÃ BÁO THỨC TRƯỚC ĐÓ MỘT TIẾNG VỚI NHẮN NHẮN SMS CHO BỐ BIẾT GIỜ MỚI NHÉ",
+      "history_transcripts": {
+        "4": "BẬT TIVI KÊNH VTV BA NHÉ",
+        "6": "CÓ QUÁN PIZZA NÀO GẦN ĐÂY KHÔNG",
+        "8": "Ờ XEM CHÍN LĂM HÔM NAY BAO NHIÊU BAO NHIÊU"
+      },
+      "audio_sha256": "35851a7f546f4d2f3435fc9a8a2e3ddbcdad0b2fae7fce7e132b47816c4efa14",
+      "asr_final_ms": 103.33126399928005,
+      "asr_history_ms": 113.2939799936139
+    },
+    "train_0164": {
+      "final_transcript": "TẬP BÁO ĐÓ VÀO LÚC BẢY GIỜ SÁNG MAIL GIÚP ANH RỒI CHUYỂN VÍ CHO HƯƠNG TỤC THIỀN NHÉ",
+      "history_transcripts": {
+        "6": "CHÀO EM SÁNG NAY THẾ NÀO",
+        "8": "CÁC BÀI BƯỚC QUA NHAU CHO ANH NGHE",
+        "10": "MAI CÓ VIỆC GÌ TRONG LỊCH KHÔNG EM"
+      },
+      "audio_sha256": "05dd3d8114a4a26b2c56f112ff7acb0dddea193c548be2672b1e282a1ce70868",
+      "asr_final_ms": 76.55259199964348,
+      "asr_history_ms": 114.91526899771998
+    },
+    "train_0184": {
+      "final_transcript": "TRẢ BẰNG NGÂN HÀNG GIÚP EM VỚI HÓA ĐƠN HẠN TRONG NĂM NGÀY TỚI ĐI RIÊNG HÓA ĐƠN NÀO TRÊN NĂM TRĂM NGHÌN THÌ CHỪA RA CHƯA TRẢ NHA",
+      "history_transcripts": {
+        "4": "MAI TÁM GIỜ TỐI NHẮC NHẮC EM NỘP TIỀN ĐIỆN NHÉ",
+        "6": "ĐẶT ĐỒNG HỒ BÁO THỨC THỨ SÁU RƯỠIỠI EM FILE SÁNG NHA",
+        "8": "CHO EM XEM HTV BẢY ĐI BẬT TIVI LÊN"
+      },
+      "audio_sha256": "648c2c36c1fb9a87fe0901d0e758bf33b1f874787f47a6fd32a5c957e65e485c",
+      "asr_final_ms": 105.05726299743401,
+      "asr_history_ms": 135.51680400269106
+    },
+    "train_0190": {
+      "final_transcript": "MÁY CÓ HẸN LỢI NHUẬN TRONG NĂM NGÀY TỚI TRẢ BẰNG NGÂN HÀNG LUÔN ĐI CÁI NÀO NHIỀU HƠN NĂM TRĂM NGHÌN THÌ ĐỂ ĐẤY ĐẤY CHƯA TRẢ",
+      "history_transcripts": {
+        "0": "MỞ VTV XÓA HẸN SANG TTV NHÉ",
+        "2": "CẢM ƠN NHÉ TỚ CHÀO TRAI ANH NGHE"
+      },
+      "audio_sha256": "1a0f4fc49b4484f69b3ed4f150a9ec2889d14f774552e6700c8f74f5e36f2075",
+      "asr_final_ms": 132.14066700311378,
+      "asr_history_ms": 126.77145499765174
+    },
+    "train_0203": {
+      "final_transcript": "NẾU VÍ ĐỦ THÌ ĐÓNG TIỀN MẠNG BẰNG VÍ VÀ NHẮN EM NHẮC NHẮC HƯƠNG LÀ ĐÃ ĐÓNG CÒN VÍ THIẾU THÌ TRẢ BẰNG NGÂN HÀNG CÒN NHẮC TÔI HƠN NẠP VÍ TÁM GIỜ TỐI NAY",
+      "history_transcripts": {
+        "6": "CHO TÔI NGHE VÀI NGÀY ĐẦU TIÊN ĐÂY",
+        "8": "GIỜ NGOÀI TRỜI BAO NHIÊU ĐỘ RỒI",
+        "10": "Ừ THẾ LÀ ĐƯỢC RỒI NHÉ"
+      },
+      "audio_sha256": "5268cc386aebbe75ec374057ded7434ac003a52732e00210587030983fd5a1ae",
+      "asr_final_ms": 119.97899199923268,
+      "asr_history_ms": 122.83060400659451
+    },
+    "train_0212": {
+      "final_transcript": "TRƯA NAY TÔI MUỐN ĂN BÚN BÒ GIÒ Ở QUÁN BÚN BÒ HUẾ ĐẶT TRƯỜNG TÔI Ở TRONG NHÓM GIA ĐÌNH CŨ MỘT PHẦN TRỪ TÔI VAY VỚI ANH EM",
+      "history_transcripts": {
+        "2": "TRẠM NGHIỆP ƠI HÔM NAY CÓ KHỎE KHÔNG",
+        "4": "CHIỀU MAI NĂM GIỜ GHÉP TÔI MUA SỮA SỮA VỚI",
+        "6": "SANG CHÍN NĂM BỮA NAY ĐÂY GIÁ RẺ BAO NHIÊU"
+      },
+      "audio_sha256": "c68d3963d6f14daee6eaf7bc03ad450e47b62148c77614f14434f9bec035a5e9",
+      "asr_final_ms": 106.50646399881225,
+      "asr_history_ms": 147.40076399903046
+    },
+    "train_0214": {
+      "final_transcript": "ĐÓNG TIỀN MẠNG BẰNG VÍ ĐIỆN TỬ GIÚP TÔI VÍ KHÔNG ĐỦ THÌ TRỪ QUA NGÂN HÀNG XONG NHẮN SMS SẼ XÉT CHUẨN BÁO TÔI ĐÓNG RỒI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "ac01d6a6dc99e9105b254c016e60d6d738a2db0871fd9269de4d583c9c5b9c40",
+      "asr_final_ms": 111.88416999357287,
+      "asr_history_ms": 0.0
+    },
+    "train_0216": {
+      "final_transcript": "TRẢ TIỀN TRUYỀN HÌNH BẰNG VÍ CHO CHỊ VÍ KHÔNG ĐỦ THÌ LẤY TÀI KHOẢN NGÂN HÀNG NHA",
+      "history_transcripts": {
+        "6": "ĐẶT BÁO THỨC BÁO BÁO THỨC SÁU RƯỠI SÁNG MAI NHA",
+        "8": "VÀNG SJC HÔM NAY GIÁ BAO NHIÊU",
+        "10": "CHÀO EM HÔM NAY EM THẾ NÀO"
+      },
+      "audio_sha256": "b85706963330c68784b53e9096a5d339e3501e3da6c3e51fbee1e256b9a030ec",
+      "asr_final_ms": 86.39314799802378,
+      "asr_history_ms": 133.9760090049822
+    },
+    "train_0217": {
+      "final_transcript": "MAI TÁM GIỜ SÁNG NHẮC NHẮC EM ĐI ĐỔ XĂNG VỚI À NHẮN NHẮN SMS CHO LAN LÀ TỐI NAY ĂN CƠM NHÀ NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "6f53f3c51c66acb62bd369e90e32c58804c54618b2470eb8ed412d34aa665fd1",
+      "asr_final_ms": 83.33104899793398,
+      "asr_history_ms": 0.0
+    },
+    "train_0235": {
+      "final_transcript": "TẮT HẾT ĐÈN TẦNG HAI GIÚP MÌNH TRỪ PHÒNG NÀO ĐANG BẬT QUẠT THÌ CỨ ĐỂ ĐÈN ĐÓ RỒI BẬT ĐIỀU HÒA PHÒNG NGỮ HAI LĂM ĐỘ NHÉ",
+      "history_transcripts": {
+        "0": "ĐỌC BÁO BÁO THỨC NĂM GIỜ SÁNG MAI NHA NHA",
+        "2": "TÀI KHOẢN THANH TOÁN CÒN BAO NHIÊU",
+        "4": "XĂNG RON CHÍN MƯƠI LĂM HÔM NAY GIÁ THẾ NÀO"
+      },
+      "audio_sha256": "800764d23830d857adc57ff6a375e3e767a5da15ce4760a070f0d67201f8a870",
+      "asr_final_ms": 116.86401000042679,
+      "asr_history_ms": 138.15992300078506
+    },
+    "train_0242": {
+      "final_transcript": "TRẢ BẰNG NGÂN HÀNG GIÚP TÔI MẤY HÓA ĐƠN ĐẾN HẸN TRONG NĂM NGÀY TỚI VÌ HÓA ĐƠN NÀO TRÊN NĂM TRĂM NGÀN THÌ GIỮ LẠI CHƯA TRẢ NHÉT",
+      "history_transcripts": {},
+      "audio_sha256": "988589bb8ff285fd4c45bf1a2af21ae4787cc750fe3bb6ff516427fe55dc0822",
+      "asr_final_ms": 83.59864499652758,
+      "asr_history_ms": 0.0
+    },
+    "train_0247": {
+      "final_transcript": "NHỚ NHẮC TÔI UỐNGF LÚC CHÍN GIỜ KÉM MƯỜI LĂM TỐI MAI VỚI NHÉ",
+      "history_transcripts": {
+        "0": "TÀI KHOẢN CỦA TÔI CÒN BAO NHIÊU TIỀN RỒI",
+        "2": "DẠO NÀY TRỢ LÝ KHỎE KHÔNG ĐẤY",
+        "4": "THẾ CÒN PHÍ ĐIỆN TỬ LƯỢNG ĐIỆN TỬ THÌ CÒN BAO NHIÊU"
+      },
+      "audio_sha256": "c010e5ea6646abeb4ae48a37f1c3fcb7e125537a9606339d4187aa9c52cd1cd0",
+      "asr_final_ms": 68.72590800048783,
+      "asr_history_ms": 143.37170799262822
+    },
+    "train_0252": {
+      "final_transcript": "BẬT ĐÈN PHÒNG KHÁCH GIÚP EM MÀ ĐỂ BA MƯƠI PHẦN TRĂM THÔI QUẠT THÌ ĐỪNG BẬT VỚI BẬT BẬT ĐIỀU HOÀ PHÒNG KHÁCH HAI MƯƠI SÁU ĐỘ NHA",
+      "history_transcripts": {
+        "0": "BẬT TIVI LÊN KÊNH SCTV CHÍN GIÚP EM NHÉ",
+        "2": "OK VẬY THÔI NHA CẢM ƠN NHIỀU"
+      },
+      "audio_sha256": "cfaddae2ce2f946ff0b50b55e9eb27bee9612ccdf72e02252669a6e8f3204558",
+      "asr_final_ms": 90.4309289981029,
+      "asr_history_ms": 95.39547200256493
+    },
+    "train_0255": {
+      "final_transcript": "VÀNG SJIC BÁN RA MÀ TRÊN MỘT TRĂM HAI MƯƠI HAI TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI BÁN VÀNG CHƯA TỚI THÌ CHUYỂN CHO LÊ MINH HAI TRIỆU TỪ TÀI KHOẢN THANH TOÁN GÓP MUA VÀNG",
+      "history_transcripts": {},
+      "audio_sha256": "f6cfbad7cd172a0861341a70d05ad35202e62bbbbd8ab1aa91d2f678747286a3",
+      "asr_final_ms": 179.4425480038626,
+      "asr_history_ms": 0.0
+    },
+    "train_0260": {
+      "final_transcript": "TRẢ TIỀN ĐIỆN BẰNG VÍ CHO THÔI VÍ KHÔNG ĐỦ THÌ LẤY TIỀN NGÂN HÀNG NHA",
+      "history_transcripts": {
+        "4": "MỞ DÙM TÔI BÀI CHÚNG TA CỦA HENTAS",
+        "6": "BẬT ĐIỀU HOÀ PHÒNG NGỦ HAI MƯƠI SÁU ĐỘ DÙNG THÔI",
+        "8": "ĐẶT BÁO BÁO THỨC BẢY GIỜ SÁNG MAI NHA NHA"
+      },
+      "audio_sha256": "25314ebfba1d1cae8ef29f325e20af3e3cc901667ca383a86bf700643cd0bc47",
+      "asr_final_ms": 72.78335600130958,
+      "asr_history_ms": 138.40771200193558
+    },
+    "train_0263": {
+      "final_transcript": "ĐẶT BÁO BÁO BÁO TAOK THỨC NĂM RƯỠI SÁNG MAI VỚI CHUYỆN VÍ CHO BỐ ÍT TIỀN NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "8ad37c4d3cec4c55cef983a1d010a27fce6703b1ba61fcbec3820cf54983f806",
+      "asr_final_ms": 53.032894000352826,
+      "asr_history_ms": 0.0
+    },
+    "train_0268": {
+      "final_transcript": "ĐẶT BÁO BÀI BÁO THỨC NĂM GIỜ SÁNG MAI GIÚP EM RỒI GỬI TUẤN CHÚT TIỀN QUA VÍ NHA ANH",
+      "history_transcripts": {},
+      "audio_sha256": "4de2ccf6bed08b163be5b3544c7d446594448a407b84ceee2dd76674ee6a56e0",
+      "asr_final_ms": 62.11490799614694,
+      "asr_history_ms": 0.0
+    },
+    "train_0274": {
+      "final_transcript": "CHUYỂN GIÚP TÔI NGUYỄN THỊ LAN ĐÚNG TIỀN MẠNG THÁNG NÀY VỚI TRẦN VĂN TUẤN ĐÚNG TIỀN TRUYỀN HÌNH THÁNG NÀY TỪ TÀI KHOẢN THANH TOÁN NẾU KHÔNG ĐỦ CẢ HAI THÌ LẤY TIẾT KIỆM",
+      "history_transcripts": {
+        "2": "À CẢM ƠN NHÉ ĐỪNG ĐẸP VIỆC QUÁ",
+        "4": "MAI CHÍN GIỜ SÁNG NHẮC TÔI LẤY ĐỒ GIẶT NHÉ",
+        "6": "NGOÀI TRỜI GIỜ THẾ NÀO NÓNG KHÔNG"
+      },
+      "audio_sha256": "a15af3686b295b37221b2ea4b3aaedc59110a5b6357c8e9fb380fe2707bd6ed6",
+      "asr_final_ms": 141.00048399996012,
+      "asr_history_ms": 109.7131999922567
+    },
+    "train_0285": {
+      "final_transcript": "TẮT ĐÈN BẾP GẤP GIÚP TÔI RỒI NHẮN TIN CHO ĐÂY LÀ TỐI NAY ĂN CƠM NHÀ GÌ HẾT",
+      "history_transcripts": {},
+      "audio_sha256": "13b522b1cf7d23c9ae46fcf2ea7eb8c648a8c3ffa97c035cd08a52a49045f505",
+      "asr_final_ms": 48.02459200436715,
+      "asr_history_ms": 0.0
+    },
+    "train_0302": {
+      "final_transcript": "RỜI LỆNH ĐÁ BÓNG MAI MUỘN EM SÁU MƯƠI PHÚT ĐỌC BÁO BÁO THỨC TRƯỚC ĐÓ MỘT TIẾNG NHẮN NHẮN NHẮN SMS CHO BỐ GIỜ MỚI LUÔN",
+      "history_transcripts": {
+        "0": "QUANH ĐÂY CÓ HÀNG BÚN BÒ NÀO KHÔNG",
+        "2": "CHUYỂN FTV SANG VTV MỘT",
+        "4": "MỞ BÀI CHÚNG TA CỦA HIỆN TẠI"
+      },
+      "audio_sha256": "e9404a6ff5afbf52044262336a1cc2b1e159ec62e1e8a901d368bac32e87ad60",
+      "asr_final_ms": 124.46130999887828,
+      "asr_history_ms": 145.94554500217782
+    },
+    "train_0307": {
+      "final_transcript": "TẦNG HAI TẮT HẾT ĐÈN GIÚP CHỊ NHA MÀ PHÒNG NÀO QUẠT CẦN QUAY Á THÌ ĐỪNG TẮT RỒI MỞ ĐIỀU HÒA PHÒNG NGỦ HAI MƯƠI BẢY ĐỘ",
+      "history_transcripts": {},
+      "audio_sha256": "de7dfcf1720d431024741c9971432b5c37744eff597d1fa25bada855fb8c40e9",
+      "asr_final_ms": 143.49340699845925,
+      "asr_history_ms": 0.0
+    },
+    "train_0321": {
+      "final_transcript": "TIỀN TRUYỀN HÌNH THÁNG NÀY CHUYỂN ĐÚNG CHO TRẦN VĂN TUẤN TIỀN ĐỨC THÌ CHO NGUYỄN THỊ LAN TRỪ VÀO TÀI KHOẢN THANH TOÁN NẾU KHÔNG ĐỦ CẢ HAI THÌ LẤY TIẾT KIỆM",
+      "history_transcripts": {
+        "6": "CHO TÔI NGHE BÀI BƯỚC QUA NHAU ĐI",
+        "8": "SẾP DŨNG SỐ CHO BAO NHIÊU EME NHỈ",
+        "10": "VÍ ĐIỆN TỬ CÒN ĐƯỢC BAO NHIÊU NHỈ"
+      },
+      "audio_sha256": "10f6975660bebdefd4dd64522260d1c320fbc3798bd3380eb7781259009ae5a3",
+      "asr_final_ms": 136.6253680025693,
+      "asr_history_ms": 128.18181699549314
+    },
+    "train_0326": {
+      "final_transcript": "RỜI LỊCH LỊCH HẸN CÀ PHÊ VỚI MINH MAI MUỘN HƠN NỬA TIẾNG GIÚP TÔI",
+      "history_transcripts": {},
+      "audio_sha256": "4a6e028160fcc89c94970661d498d823ba66c474f65e67f64a06cdad4d11fad9",
+      "asr_final_ms": 65.5171859980328,
+      "asr_history_ms": 0.0
+    },
+    "train_0330": {
+      "final_transcript": "GIỜ LỊCH HẸN HỌP PHỤ HUYNH MAI MAI MUỘN THÊM BỐN LĂM PHÚT ĐỌC BÁO BÁO THỨC TRƯỚC ĐÓ MỘT TIẾNG RỒI NHẮN SMS CHO TUẤN ANH TRAI TÔI BIẾT GIỜ MỚI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "a9adf07019d013ec65a6d13822f2eed3dbe25322ced3ab00b90e552f2dc16b7d",
+      "asr_final_ms": 111.32625100435689,
+      "asr_history_ms": 0.0
+    },
+    "train_0331": {
+      "final_transcript": "VỀ PHÒNG KHÁCH TẮT CHẮC HỘ TÔI VỚI XONG NHA SMS CHO HƯƠNG LÀ MAI GỬI FILE GỬI MÌNH FILE NHÉ",
+      "history_transcripts": {
+        "0": "CHO TÔI ĐẶT BÁO BÁO THỨC BẢY RƯỠI SÁNG MAI",
+        "2": "MỞ TỚ TV KÊNH VTV MỘT ĐI",
+        "4": "TRONG VÍ ĐIỆN TỬ CÒN BAO NHIÊU TIỀN NHỈ"
+      },
+      "audio_sha256": "fad6e4ab662f870116a850bd794ec379827498fb74adbd569ed3b75474c6a617",
+      "asr_final_ms": 80.80532600433799,
+      "asr_history_ms": 100.24479099956807
+    },
+    "train_0332": {
+      "final_transcript": "TRẢ TIỀN MẠNG BẰNG VÍ ĐIỆN TỬ NHÉ VÍ KHÔNG ĐỦ THÌ TRỪ QUA TÀI KHOẢN NGÂN HÀNG GIÚP CHỊ",
+      "history_transcripts": {
+        "0": "CHO CHỊ BIẾT GIÁ XĂNG ROND CHÍN NĂM HÔM NAY VỚI",
+        "2": "BẬT ĐÈN PHÒNG LÀM VIỆC LÊN NHÁ"
+      },
+      "audio_sha256": "22734bba51747b7dd99dfbcad2d7ef119e7d2d5d2c438d5296acbd6d5b76b4ae",
+      "asr_final_ms": 72.67145500372862,
+      "asr_history_ms": 97.27052099333378
+    },
+    "train_0349": {
+      "final_transcript": "BẬT ĐÈN PHÒNG KHÁCH ĐỂ BA MƯƠI PHẦN TRĂM THÔI QUẠT KHÔNG THÀNH BẬT ĐIỀU HÒA PHÒNG KHÁCH THÌ HAI MƯƠI SÁU ĐỘ NHÉ",
+      "history_transcripts": {
+        "0": "SỐ ĐIỆN THOẠI CỦA BỐ LÀ GÌ ẤY NHỈ",
+        "2": "CHUYỂN SANG KÊNH S CỘNG SPORTDY"
+      },
+      "audio_sha256": "f9baf88e4e632785f5fcc3e3124458a4ef90aee988fa88dbbf668dac13566048",
+      "asr_final_ms": 124.56579199351836,
+      "asr_history_ms": 115.46606800402515
+    },
+    "train_0351": {
+      "final_transcript": "GỌI CHO LAN DÙM TÔI CÁI",
+      "history_transcripts": {},
+      "audio_sha256": "5ddbd2f2c0ea6578ae4df0e4edfd1cec26606193bfd1ca9eede41ec76b8652b9",
+      "asr_final_ms": 47.83355299878167,
+      "asr_history_ms": 0.0
+    },
+    "train_0358": {
+      "final_transcript": "ĐẶT BÁO BÁO THỨC SÁNG MAI NĂM GIỜ À KHÔNG NĂM RƯỠI THÔI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "895f56ab2f9f635be12c5d5a9e24b37c2ecf9f633a352bac6490ddf40a2a414a",
+      "asr_final_ms": 61.900110995338764,
+      "asr_history_ms": 0.0
+    },
+    "train_0370": {
+      "final_transcript": "CÁI LỊCH TÂN SÁNG VỚI GIA ĐÌNH NGÀY MƯỜI MỘT THÁNG MƯỜI MỘT RỒI MUỘN LẠI NỬA TIẾNG GIÚP EM NHA",
+      "history_transcripts": {},
+      "audio_sha256": "a40bfd552eac521b28a4cf5832a030d0bbdf9a63b15830d0cef36c14e76a1d0f",
+      "asr_final_ms": 131.80744199780747,
+      "asr_history_ms": 0.0
+    },
+    "train_0376": {
+      "final_transcript": "THANH TOÁN BẰNG NGÂN HÀNG HẾT MẤY HÓA ĐƠN GIỚI HẠN TRONG NHỮNG NĂM NGÀY TỚI CÒN HÓA ĐƠN NÀO QUÁ NĂM TRĂM NGHÌN THÌ KHOAN ĐỂ LẠI ĐÃ NHỈ",
+      "history_transcripts": {
+        "6": "BẬT ĐIỀU HÒA PHÒNG NGỦ HAI MƯƠI BẢY ĐỘ NHÉ",
+        "8": "TÁM GIỜ TỐI MAI NHÁ NHẮC TÔI TỚI CÂY",
+        "10": "BỞI VẬY MÀ CHÚNG TA PHẢI HIỆN TẠI ĐI"
+      },
+      "audio_sha256": "1aa54fe503bc9ba9970aaa858b468e072aef7a994a19dc460369b2590ca0c589",
+      "asr_final_ms": 97.83785699983127,
+      "asr_history_ms": 121.08329799957573
+    },
+    "train_0399": {
+      "final_transcript": "NHẮC TÔI NHẮC TÔI UỐNG THUỐC THUỐC PHÚC THUỐC CHÍN GIỜ KÉM MƯỜI LĂM TỐI MAI NHA NHA",
+      "history_transcripts": {
+        "0": "TRONG VÍ TÔI CÒN NỢ BAO NHIÊU TIỀN",
+        "2": "CHO TÔI SỐ ĐIỆN THOẠI CỦA MẸ CẢNH",
+        "4": "NGÀY MAI TÔI CÓ LỊCH HẸN GÌ KHÔNG"
+      },
+      "audio_sha256": "1ad138d9f3be1a4a6f39b841ed8536c2e72843a79a16a03ba85c0fcb44071cfa",
+      "asr_final_ms": 62.79426499531837,
+      "asr_history_ms": 143.9754639941384
+    },
+    "train_0404": {
+      "final_transcript": "TẮT GIÙM TÔI CÁI ĐÈN Ở PHÒNG NGỦ NHỎ NHẤT À RỒI NHẮN SMS CHO MÌNH LÀ NHỚ MANG HỘ CÁI SẠC",
+      "history_transcripts": {},
+      "audio_sha256": "3f8698cf803f83cfb2fcd20cd4cef42c6fe37fb4528ef96cdd747bbeaa9bc378",
+      "asr_final_ms": 115.28554799588164,
+      "asr_history_ms": 0.0
+    },
+    "train_0409": {
+      "final_transcript": "MAI BẢY RƯỠI SÁNG BÁO THỨC CHO CHỊ NHÉ XONG CHUYỂN VÍ CHO MINH CHÚT TIỀN",
+      "history_transcripts": {
+        "2": "VÀNG SCG BỮA BỮA NAY BÁN RA BAO NHIÊU MỘT LƯỢNG",
+        "4": "MAI TRỜI CÓ MƯA KHÔNG EM",
+        "6": "EM HÔM NAY CÓ ỔN KHÔNG"
+      },
+      "audio_sha256": "6396254f412bb50fb60a86f247b12ec0e548f64f089ed52c55f8ac7df29a9c5a",
+      "asr_final_ms": 70.2085890006856,
+      "asr_history_ms": 124.14758700469974
+    },
+    "train_0411": {
+      "final_transcript": "VÀNG SJC BÁN RA HÔM NAY TRÊN MỘT TRĂM HAI MƯƠI HAI TRIỆU THÌ NHẮC TÔI CHIẾN LƯỢC SÁNG NAY MAI BÁNH VÀNG CHƯA TỚI THÌ CHUYẾN TRẦN VĂN TUẤN HAI TRIỆU TỪ TÀI KHOẢN THANH TOÁN GẤP MUA VÀNG",
+      "history_transcripts": {},
+      "audio_sha256": "017714bd029e8eb1473bd0f721d04aed8dc5b7ffb0507ec832156b9ffd42f6eb",
+      "asr_final_ms": 160.14448899659328,
+      "asr_history_ms": 0.0
+    },
+    "train_0425": {
+      "final_transcript": "GỌI CHO MINH GIÙM TÔI CÁI",
+      "history_transcripts": {
+        "0": "ĐẶT CHO TÔI CÁI BÁOPU CLIP THỨC BẢY GIỜ RƯỠI SÁNG MAI",
+        "2": "PHÍ CẦN BAO NHIÊU TIỀN HỄ"
+      },
+      "audio_sha256": "4a7ac5bdb3dbc74558e444ccd6607dbfe770d526ecd30d714f401fd332ae6e89",
+      "asr_final_ms": 35.75841800193302,
+      "asr_history_ms": 86.49795299425023
+    },
+    "train_0434": {
+      "final_transcript": "EM ƠI EM ƠI XEM LẠI GIÚP ANH NGUYÊN NHÂN VĂN CẢ TẬP CÀ THƠ ANH ĐÃ ĐỌC RỒI ẤY XEM HẾT TỪ ĐẦU ĐẾN CUỐI KHÔNG SÓT TÍ NÀO NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "b3affb112efcded917d99504d1a347655702309843f7c72b74af1006a2b034c7",
+      "asr_final_ms": 87.33701200253563,
+      "asr_history_ms": 0.0
+    },
+    "train_0440": {
+      "final_transcript": "DẠ VẬY GIỮ CHIẾC CÓ GIỎ ĐÓ CHO EM NHA",
+      "history_transcripts": {
+        "0": "TRẠM YÊN PHỤ CÒN XE NÀO CÓ GIỎ ĐẰNG TRƯỚC KHÔNG Ạ"
+      },
+      "audio_sha256": "dc168f13a2b93e4412edbd51d4401687358ea89c77e8f22fa9e0a9051af4aa59",
+      "asr_final_ms": 63.200520002283156,
+      "asr_history_ms": 80.61786400503479
+    },
+    "train_0442": {
+      "final_transcript": "VÀ GIỮ CUỐN ĐÓ LẠI CHO EM MƯỢN NHA CHIỀU EM GHÉ LẤY",
+      "history_transcripts": {
+        "0": "THƯ VIỆN CÒN CUỐN KHU VƯỜN TRÊN BANK CÔNG CHO MƯỢN KHÔNG VẬY"
+      },
+      "audio_sha256": "676c7aea90e5928816788d68ac8713caa170a08c43d6611be2d31a4296277385",
+      "asr_final_ms": 90.51192700280808,
+      "asr_history_ms": 110.53972800436895
+    },
+    "train_0453": {
+      "final_transcript": "THÔI LẤY CHUYẾN SỚM SỚM HƠN ĐI EM ĐẶT CHO CHỖ CHỊ HAI CHỖ NHÉ",
+      "history_transcripts": {
+        "0": "SÁNG THỨ SÁU NÀY CHỈ ĐỊNH BAY VÀO HUẾ ĐANG PHÂN VÂN GIỮA CHUYẾN RV MỘT KHÔNG BẢY BẢY GIỜ MƯỜI LĂM VỚI RV MỘT MỘT MỘT CHÍN R ĐI HAI NGƯỜI EM Ạ"
+      },
+      "audio_sha256": "11b683acc67c7e1b1189f6d19b4fdd0ceba69da41f8af4ae65d90e88a6285511",
+      "asr_final_ms": 107.07887900207425,
+      "asr_history_ms": 364.3743939974229
+    },
+    "train_0459": {
+      "final_transcript": "CHÀO ĐÓN CHỊ ẤY NHÉ BÉ NHA CHÚC BUỔI SÁNG TỐT LÀNH MONG LÀ HÔM NAY MỌI CHUYỆN ĐỀU SUÔN SẺ HẾT",
+      "history_transcripts": {},
+      "audio_sha256": "1fc5df89e86e7138d485b464ab5282aaf86be270a470f6d6c9232b65cef6afeb",
+      "asr_final_ms": 86.35478100040928,
+      "asr_history_ms": 0.0
+    },
+    "train_0467": {
+      "final_transcript": "ĐỔI GIÙM ANH BẢY MÉT VY BĂNG RA XANH TIMIT RỒI THÊM MỘT CUỘN DÀI ĐÚNG CHỪNG ĐÓ VÀO DANH SÁCH CẦN MUA XONG TẠO LUÔN VIỆC KIỂM TRA CUỘN VI BĂNG HẸN CHÍN GIỜ SÁNG MAI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "5aae215c7a4eff7c20edcda96603dc08a77f37d18c29884a426d9b6f17e4f841",
+      "asr_final_ms": 150.35485600674292,
+      "asr_history_ms": 0.0
+    },
+    "train_0468": {
+      "final_transcript": "CÓ TIN GÌ MỚI VỀ NĂNG LƯỢNG MẶT TRỜI KHÔNG TÌM CHO TÔI BÀI MỚI NHẤT RỒI TÁM GIỜ TỐI NAY NHẮC TÔI ĐỌC BÀI ĐẤY NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "71ea0fc917f9dc04ad32f531d4dc2def4038896ca4401ee13025e47fd483285c",
+      "asr_final_ms": 200.17743799689924,
+      "asr_history_ms": 0.0
+    },
+    "train_0486": {
+      "final_transcript": "Ừ THẾ CHO NÓ CHẠY GẠT NHANH LUÔN ĐI BẠN",
+      "history_transcripts": {
+        "0": "MÌNH DỰA BỎ MẸ QUẦN ÁO VÀO CHO MÁY GIẬT HOA BANK KHÔNG RỒI ĐẤY XEM MÀY CÒN ĐANG MẠNH KHÔNG"
+      },
+      "audio_sha256": "8c6d2b8c23622659bd166570cf2d0b59962d1ad2a6eecd2135f097513124cc84",
+      "asr_final_ms": 85.2454289997695,
+      "asr_history_ms": 127.3641689986107
+    },
+    "train_0488": {
+      "final_transcript": "DẠ THÔI LẤY CUỐN DÒNG SÔNG MÙA HÈ ĐI Ạ",
+      "history_transcripts": {
+        "0": "EM MUỐN MƯỢN MỘT CUỐN TRUYỆN VỀ TUỔI THƠ Á MÀ ĐANG PHÂN VÂN GIỮA DÒNG SÔNG MÙA HÈ VỚI MÙA HÈ BÊN CHIỀN BÊ"
+      },
+      "audio_sha256": "273253e9ded47f980cc62b9df9b9f6e0a566a9b4784bc323d17b9a8de79775ac",
+      "asr_final_ms": 80.66938399861101,
+      "asr_history_ms": 90.51327699853573
+    },
+    "train_0490": {
+      "final_transcript": "MỞ MƯA CHO EM PHỐ NHÀO ĐI EM",
+      "history_transcripts": {
+        "0": "EM MỞ CHO CHỊ VÀI GÌ NHẸ NHẸ NHẸ NHẸ ĐI CHỊ ĐANG LƯỠNG LŨNG LỰ GIỮA MƯA TRÊN PHỐ NHỎM VỚI ĐÈN KHUYA"
+      },
+      "audio_sha256": "f2cce6e03e2680eaf96f196b5add9051373fd1b1cafe5e7be673f259ec9d441a",
+      "asr_final_ms": 40.8755089956685,
+      "asr_history_ms": 112.86769599973923
+    },
+    "train_0494": {
+      "final_transcript": "Ờ GHI VÀO GIÚP ANH",
+      "history_transcripts": {
+        "0": "SÁNG NAY ANH VỪA ĐẠP XE ĐƯỢC BỐN MƯƠI HAI PHÚT ĐẤY",
+        "2": "Ờ ANH MUỐN LƯU LẠI ĐỂ CUỐI TUẦN XEM CẢ TUẦN TẬP ĐƯỢC BAO NHIÊU"
+      },
+      "audio_sha256": "d056b2ab3fa7d445f041263b7e402599e9fbad4e09476db20ceee66db129fbfb",
+      "asr_final_ms": 39.66853300516959,
+      "asr_history_ms": 104.65130799275357
+    },
+    "train_0501": {
+      "final_transcript": "ĐÓNG GIÙM EM TIỀN ĐIỆN THÁNG HÀNH CHÍN NHA TRỪ THẲNG VÀO TÀI KHOẢN NGÂN HÀNG ẤY NGÂN HÀNG",
+      "history_transcripts": {},
+      "audio_sha256": "a6fdc3b53307972360a4d8e462ede3e8be315e45331ed920f6af390c640f64d7",
+      "asr_final_ms": 46.969866001745686,
+      "asr_history_ms": 0.0
+    },
+    "train_0507": {
+      "final_transcript": "CHÍN TRĂM NGHÌN QUA VÍ CHO PHƯƠNG GIÚP ANH VỚI RỒI TẠO RIÊNG MỘT CÁI GHI CHÚ GHI LÀ TIỀN THUÊ NHÀ HÀNG THÁNG CHÍN NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "f783eef14e784fe3b712e057fbdfe3838a3b8210407e21a9b7a4ae761235a4f3",
+      "asr_final_ms": 124.0850429967395,
+      "asr_history_ms": 0.0
+    },
+    "train_0516": {
+      "final_transcript": "Ờ GỬI CHO CHỊ HÀ BÊN VINFAST Á CỨ ĐỂ NHẮC ĐẤY LÁT NỮA MÌNH XEM RỒI TỰ GỬI",
+      "history_transcripts": {
+        "0": "ĐỌC GIÚP MÌNH MẤY TIN MỚI TRONG NHÓM NHÀ CUNG CẤP WINFAST VỚI",
+        "2": "ỜM THẾ SOẠN GIÚP MÌNH CÁI EMAIL XÁC NHẬN LẠI NGÀY GIAO ĐÓ NHÉ NHƯNG ĐỪNG GỬI VỘI ĐỂ MÌNH ĐỌC LẠI ĐÃ"
+      },
+      "audio_sha256": "9de58a9fcb598a8fdb9605e6c2d0de0ac647bf389f5133ba43a4b95c6e333806",
+      "asr_final_ms": 67.85504800063791,
+      "asr_history_ms": 131.71758800308453
+    },
+    "train_0517": {
+      "final_transcript": "ĐƯỢC THẾ CHUYỂN LUÔN SỐ ĐÓ CHO KHÁNH QUA VÍ ĐI",
+      "history_transcripts": {
+        "0": "CÁI CÁI SỐ TIỀN ĐẤY CON SUẤT ĐẤY PHẦN TÔI PHẢI TRẢ LÃI LÀ BAO NHIÊU",
+        "2": "THẾ ĐỒNG LƯỢNGẾU TÔI CÓ ĐỦ KHÔNG"
+      },
+      "audio_sha256": "a66084d113810a098cdbdd79868d1dce5a2c19615e12618fa6c9a84c483a6741",
+      "asr_final_ms": 43.71357199852355,
+      "asr_history_ms": 80.4152909986442
+    },
+    "train_0532": {
+      "final_transcript": "THÔI THÔI THÔI THÔI EM ƠI CHỊ VỪA GỌI ĐIỆN NÓI CHUYỆN XONG VỚI BÊN ĐÓ RỒI KHỎI TẠO TẠI PHÒNG NỮA NHÉ",
+      "history_transcripts": {
+        "0": "EM MỞ GIÚP CHỊ MỘT PHÒNG HỌP ONLINE LÚC BA GIỜ CHIỀU NAY NHÉ"
+      },
+      "audio_sha256": "3d88212b5a2a18ab840b2324a5ac732942feb9bd514f63369f46f960598816a2",
+      "asr_final_ms": 94.53352299897233,
+      "asr_history_ms": 66.4156400016509
+    },
+    "train_0533": {
+      "final_transcript": "XEM NGOÀI TRỜI BÂY GIỜ CÓ LẠNH DƯỚI HAI MƯƠI ĐỘ KHÔNG LẠNH THÌ BẬT CÁI MÁY SƯỞI PHÒNG KHÁCH LÊN CHO TÔI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "44e23215f12bf2b215cbfd8532bb16ec949bcfc1cdf635f8f63a861c9cbbc11d",
+      "asr_final_ms": 119.53344499488594,
+      "asr_history_ms": 0.0
+    },
+    "train_0545": {
+      "final_transcript": "EM ƠI CHO MÁY RỬA BÁT BÁT CHẠY CHẾ ĐỘ RỬA THƯỜNG ĐI XONG GIAO CHO THẰNG KHOA VỤ CÁCH BÁT SẠCH NHÉ ĐỂ NÓ LÀM",
+      "history_transcripts": {},
+      "audio_sha256": "813689cf672c189b0b97f56e28d934f4f5607d90aeba4e4dc2b753ad92fd5890",
+      "asr_final_ms": 133.37581600353587,
+      "asr_history_ms": 0.0
+    },
+    "train_0548": {
+      "final_transcript": "SÁNG QUÁ VẶN CÁI ĐÈN ĐẤY XUỐNG CÒN BA MƯƠI PHẦN TRĂM THÔI",
+      "history_transcripts": {
+        "0": "NGOÀI PHÒNG KHÁCH GIỜ CÓ CÁI ĐÈN NÀO ĐANG BẬT KHÔNG"
+      },
+      "audio_sha256": "258579df4e639deeee5f952570611eb0aab28b9b66e35f2d94c900c5d2433941",
+      "asr_final_ms": 71.61506899865344,
+      "asr_history_ms": 56.40648099506507
+    },
+    "train_0565": {
+      "final_transcript": "THÔI ĐƯỢC RỒI CẢM ƠN EM NHÉ MẤY VIỆC CÒN LẠI ĐỂ ÔNG KHÁCH CHỊ LÀM TIẾP",
+      "history_transcripts": {},
+      "audio_sha256": "1d165e89d01d82ac217e7453ef0cf003aa88d43c96f39a340198f8f11ebb70d8",
+      "asr_final_ms": 62.81633199978387,
+      "asr_history_ms": 0.0
+    },
+    "train_0577": {
+      "final_transcript": "EM SẮP VỀ RỒI CHO ROBOT DỌN DỌN DỌN DỌN PHÒNG NGỦ NGAY BÂY GIỜ ĐI VÍ CÀI CHO QUẠT PHÒNG NGỦ TỐI NÀO CŨNG TỰA BẬT LÚC CHÍN GIỜ NHA",
+      "history_transcripts": {},
+      "audio_sha256": "1dde7ca8e124ec327d20e96fad060c23c4b531a10a7f0f6c311a5f8ae4b15a0a",
+      "asr_final_ms": 113.30681599793024,
+      "asr_history_ms": 0.0
+    },
+    "train_0594": {
+      "final_transcript": "BẢO DANH CẢNH WEB XONG QUẢNG CÁO ẤY ĐẤY NGHE CÓ QUẢNG CÁOSK CŨNG ĐỠ",
+      "history_transcripts": {
+        "0": "ANH ĐANG ĐĂNG KÝ TẶNG HAI GÓI POD CẢ QUÁ KHÔNG QUẢNG QUẢNG CÁO VỚI GÓI GIA ĐÌNH TRÁI PHIẾUỐI YẾU QUÁ KHÔNG MUỐN GIỮ CẢ HAI ĐÂU"
+      },
+      "audio_sha256": "03662a42b6e8e723ef756d211254f62675a21c2c5ac0bc9e04aac349fe301c69",
+      "asr_final_ms": 46.141183003783226,
+      "asr_history_ms": 82.23909200023627
+    },
+    "train_0596": {
+      "final_transcript": "Ở KHÓA LẠI GIÚP CHỊ ĐI",
+      "history_transcripts": {
+        "0": "XE GIAO HÀNG CHUYẾN CUỐI ẤY VỪA RA KHỎI SÂN RỒI MÀ CÁI CỔNG TRƯỚC GIỜ VẪN CÒN MỞ TOANG KÌA",
+        "2": "HẾT RỒI EM KHÔNG CÒN CHUYẾN NÀO NỮA ĐÂU"
+      },
+      "audio_sha256": "eb27ec752772419d0c68188260c6de8b8fa9303d09fe4fd053efda7942390a06",
+      "asr_final_ms": 35.436412996205036,
+      "asr_history_ms": 110.973828996066
+    },
+    "train_0601": {
+      "final_transcript": "ĐẶT CHO TÔI MỘT SUẤT KHÁM MẮT BÁCHX ĐỊNH KỲ BÊN PHÒNG KHÁM VÀO THỨ HAI TÔI TỚI THỨ NHÁ NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "4fa940615c1f8fd4c639fe71999b59e8a6e45842827fd7f28325ed9bdc632f39",
+      "asr_final_ms": 96.42732600332238,
+      "asr_history_ms": 0.0
+    },
+    "train_0603": {
+      "final_transcript": "GIỜ MÀ TRỜI ĐANG MƯA THÌ THÊM GIÚP TÔI MÀU VIỆT VỊT LÀ CHE MẤY CHẢO CÂY NGOÀI BAN CÔNG NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "a53993f20f2cfd353571fa1f7b38799012273ed240c77365702dc996256ed25b",
+      "asr_final_ms": 110.36349800269818,
+      "asr_history_ms": 0.0
+    },
+    "train_0606": {
+      "final_transcript": "À THÔI PHẢI TẠO PHÒNG HỌP ONLINE LÚC NÃY EM VỚI EM ĐI KHÁCH HẸN GẶP TRỰC TIẾP RỒI",
+      "history_transcripts": {
+        "0": "TẠO CHO EM MỘT PHÒNG HỌP ONLINE CHIỀU NAY ĐỂ HỌP VỚI BÊN KHÁCH HÀNG NHÉ"
+      },
+      "audio_sha256": "0370f13b6c851550aeee289c0431ffdc8ebdda32ec7c05bd106f33715149c684",
+      "asr_final_ms": 68.66050200187601,
+      "asr_history_ms": 52.678277002996765
+    },
+    "train_0624": {
+      "final_transcript": "EM CHUYỂN VIỆC ĐẤY SANG CHO HÀ LUÔN ĐI",
+      "history_transcripts": {
+        "0": "TUẦN NÀY TỚI ĐƯỢC HÀ PHỤ VIỆC NHÀ RỒI EM XEM GIÚP ANH NHÀ MÌNH ĐANG CÓ NHỮNG VIỆC GÌ GÌ ANH ĐANG LÀM VIỆC NÀO",
+        "2": "CHẮC LÀ VỤ RỬA BÁT BAT TỐI THỨ SÁU THỨ SÁU ẤY CHA MẸ NGHỈ MỘT BỮA"
+      },
+      "audio_sha256": "d37b564c48cda27e952c4280bc0a338b9df3402ba5c6de510ccd5b46b985c921",
+      "asr_final_ms": 44.799383998906706,
+      "asr_history_ms": 137.474511997425
+    },
+    "train_0634": {
+      "final_transcript": "SỬA CHO LAN CHỊ GÁI TÔI NHÉ SỐ MỚI LÀ KHÔNG CHÍN MỘT HAI BA BỐN NĂM SÁU BẢY TÁM NĂM",
+      "history_transcripts": {
+        "0": "SỬA GIÚP TÔI CÁI SỐ ĐIỆN THOẠI CỦA LAN TRONG DANH BẠ VỚI"
+      },
+      "audio_sha256": "05c92365033562f7c9c8ea649c8a64ae5929d8fc102478d815ec7839cac5008d",
+      "asr_final_ms": 129.0761990021565,
+      "asr_history_ms": 68.21235900133615
+    },
+    "train_0643": {
+      "final_transcript": "ỪM THẾ THỜI GIAN MỘT VIỆC THEO ĐÚNG CÁI ĐÓ HẠN ĐÚNG GIỜ LAN NÓI LUÔN NHÉ",
+      "history_transcripts": {
+        "0": "ĐẬU ANH NGHE LAN VỚI BÊN NGÂN SÁCH VỪA NHẮN GÌ VỚI"
+      },
+      "audio_sha256": "b56b079312cc1abf041caa87677531f63b228cfc26823bec3e2b3711e37a2bd9",
+      "asr_final_ms": 72.71052899886854,
+      "asr_history_ms": 70.33994999801507
+    },
+    "train_0645": {
+      "final_transcript": "THẾ TẠO LUÔN CHO TÔI CÁI PHÒNG HỌP TRỰC TUYẾN CHO CÔ ẤY ĐÚNG GIỜ ĐÓ NHÉ",
+      "history_transcripts": {
+        "0": "CHIỀU MÙNG TÁM THÁNG MƯỜI TÔI CÓ LỊCH GÌ KHÔNG"
+      },
+      "audio_sha256": "7828029411c3d5a312481df22576599c4a573987851061298dd64e8939f8bef9",
+      "asr_final_ms": 74.8691820044769,
+      "asr_history_ms": 47.83706599846482
+    },
+    "train_0648": {
+      "final_transcript": "À DẠ RỒI NHẮN GIA LÔ CHO ĐÚNG CHỊ ẤY LÀ TÀI LIỆU EM GỬI RỒI NHÉ",
+      "history_transcripts": {
+        "0": "HẸN GIÚP EM CHỊ HÀ PHƯƠNG LÊN ĐIỀU PHỐI TRONG DANH BẠ VỚI Ạ"
+      },
+      "audio_sha256": "0ff352738c653c7d65b0fe3de0db44ce769fc8c7c41f3bd2fa23e19c8018f3c4",
+      "asr_final_ms": 58.742640998389106,
+      "asr_history_ms": 50.2115000053891
+    },
+    "train_0665": {
+      "final_transcript": "Ừ ĐÚNG RỒI THẾ EM CHUYỂN LUÔN KHOẢN ĐẤY QUA VÍ CHO CHỊ NHÉ",
+      "history_transcripts": {
+        "0": "À EM ƠI TIỀN THUÊ CHỖ TỔ CHỨC HỌP LỚP VẪN CÒN THIẾU BẢY TRĂM HAI MƯƠI NGHÌN ĐẤY",
+        "2": "CHO CÔ HẠNH ẤY CÔ LO PHẦN ĐỊA ĐIỂM MÀ"
+      },
+      "audio_sha256": "772303364b860ef757f7728aeeda96832eb9d54d35971aee221b8a58ddf8ea96",
+      "asr_final_ms": 63.764642996829934,
+      "asr_history_ms": 150.13621899561258
+    },
+    "train_0677": {
+      "final_transcript": "Ờ VẬY CHUYỂN CHO ANH THỦ QUỸ CÂU LẠC BỘ BA TRĂM NGHÌN TIỀN QUỸ MIỄN LÀ VÍ CÒN LẠI ÍT NHẤT NĂM TRĂM NGHÌN LÀ ĐƯỢC XONG LƯU CHO EM CÁI GHI CHÚ TÊN ĐỐI SOÁT QUỸ GHI SỐ TIỀN VỪA CHUYỂN VÀO NHA",
+      "history_transcripts": {
+        "0": "VÍ EM SẢN PHẨM BAO NHIÊU TIỀN THẾ À"
+      },
+      "audio_sha256": "b32a9aa106778354153becc685b26c7d009027a580c47ba021aa8b3d9b7d8a69",
+      "asr_final_ms": 179.11539600027027,
+      "asr_history_ms": 39.560744997288566
+    },
+    "train_0679": {
+      "final_transcript": "Ừ THẾ SÁNG HÔM ĐÓ EM GỌI SẴN CHO CHỊ CÁI XE BỐN CHỖ TỪ NHÀ RA SÂN BAY NỘI BÀI NHÉ ĐÓN LÚC BỐN GIỜ BỐN LĂM",
+      "history_transcripts": {
+        "0": "EM ĐỌC CHO CHỊ MỘT VÉ CHUYẾN RV BẢY HAI KHÔNG ĐI ĐÀ NẴNG BẢY GIỜ SÁNG THỨ TƯ MƯỜI BỐN THÁNG MƯỜI NHÉ NHÉ"
+      },
+      "audio_sha256": "9a5a18cb1ef5fe1762535fa5edec7af80c2778f1794c71e3139be3edb3367095",
+      "asr_final_ms": 91.9278259971179,
+      "asr_history_ms": 94.12140699714655
+    },
+    "train_0681": {
+      "final_transcript": "OK GIỜ SOẠN GIÚP ANH CÁI VIDEO EM NHÁP GỬI VÔ PDS ANH CÒNG ANH CÒNG THÌ XEM BỘ CHẤM TEST BÁO BÁO LÀ GÓI ĐÓ ĐÃ HỦY THEO YÊU CẦU RỒI NHÉ",
+      "history_transcripts": {
+        "0": "HỦY GIÚP ANH CÁI GÓI BÁO CÁO TUẦN ĐI EM DẠO NÀY ANH KHÔNG ĐỌC NỮA"
+      },
+      "audio_sha256": "69f5f7b09c28f922cf525dcf61981dd11d8a9bd62f97f28cb9012d473a6575c8",
+      "asr_final_ms": 200.89493800333003,
+      "asr_history_ms": 94.17910099728033
+    },
+    "train_0684": {
+      "final_transcript": "CUỐI TUẦN NÀY ANH CHỞ CẢ NHÀ ĐI BẢO TÀNG LỊCH SỬ QUỐC GIA MÀ HÔM ẤY ANH ĐI TỪ NHÀ ÔNG ÔNG BÀ NGOẠI CƠ XEM GIÚP EM SƠN GIÚP ANH RỒI ĐI VỚI",
+      "history_transcripts": {},
+      "audio_sha256": "459e9fc349a63dd05ce62a9a825880d31d0f9a45dac35288bf9b5d6f13d282fd",
+      "asr_final_ms": 210.50608700170415,
+      "asr_history_ms": 0.0
+    },
+    "train_0687": {
+      "final_transcript": "Ờ ĐẶT CHO TÔI MỘT LƯỢT LÀM HỒ SƠ ĐỔI BẰNG LÁI LÚC TÁM GIỜ SÁNG HÔM QUA NHÉ NHỈ",
+      "history_transcripts": {},
+      "audio_sha256": "062b08aac8c14d039e14a55c4b4a9b9d0d3b9d477cd3304e4be270d7f7151957",
+      "asr_final_ms": 124.05636099720141,
+      "asr_history_ms": 0.0
+    },
+    "train_0691": {
+      "final_transcript": "CÁI BUỔI PHỐI HỢP PHÂN CÔNG TÌNH NGUYỆN HÔM MƯỜI BẢY TÔI ĐÃỠ TÀI HỦY HẸN MẤT RỒI TẠO LẠI CHO TÔI ĐÚNG GIỜ CŨ NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "30e7c658e96776e4ecf092ca44527538aa738297c0e9dbc6c3135f2f2fb69740",
+      "asr_final_ms": 137.53648499550764,
+      "asr_history_ms": 0.0
+    },
+    "train_0711": {
+      "final_transcript": "ẤY CHO THẬT ĐÓ VÀO DANH SÁCH CHỜ PHÁT GIÚP EM NHA",
+      "history_transcripts": {
+        "0": "ƠI TÌM GIÚP EM MẤY TẬP PODDCASTS VỀ SƠ CỨU VỚI CÓ HAI TẬP MÀ EM ĐANG PHÂN VÂN KHÔNG BIẾT NHÀ TẬP NÀO ẤY",
+        "2": "THÔI CHỌN TẬP PHẢN XẠ KHI SƠ CỨU ĐI"
+      },
+      "audio_sha256": "f8683733f4a39da380f0da42af8c63630b65aa724ed5095bbac94ce07f0e62c1",
+      "asr_final_ms": 73.47761599521618,
+      "asr_history_ms": 161.2875900027575
+    },
+    "train_0744": {
+      "final_transcript": "VẬY GIÚP ANH GÓI LƯU TRƯỞNG NHÓM PLUS ĐI RỒI XOAD MỘT CÁI THƯ TỪ VỚI NHÓM HAI HAI CÒN I SAMBLE CHẤM TEXTS TIÊU ĐỀ LÀ THÔNG BÁO GỬI CHO NHÓM NHÓM PLUS NỘI DUNG NHỜ MỌI NGƯỜI XUẤT HẾT DỮ LIỆU PHẦN CÒN LẠI RA THÊM LUÔN VIỆC XUẤT DỮ LIỆU HẸN NĂM GIỜ CHIỀU THỨ TƯ MÙNG BẢY NHA",
+      "history_transcripts": {},
+      "audio_sha256": "8db859d299b0151f2f4e338b97651cba8cb03e16aab835afe613fc170b98b575",
+      "asr_final_ms": 278.83549599937396,
+      "asr_history_ms": 0.0
+    },
+    "train_0753": {
+      "final_transcript": "Ờ CHỐT LẠI CÁI GÓI ĐÓ LUÔN CHO ANH",
+      "history_transcripts": {
+        "0": "TÀI KHOẢN NHÓM BÊN ANH ĐANG ĐĂNG KÝ NHỮNG GÓI GÌ ẤY NHÉ",
+        "2": "GIỮ GÓI CHÍNH CÒN CÁI LƯU TRỮ NHÓM PLUS THÌ BỎ ĐI ÍT DÙNG LẮM"
+      },
+      "audio_sha256": "47c8d851ad6b13e86c9c02d8afc80d5cc3c91a9452ca872c30fb216a86de8e1d",
+      "asr_final_ms": 58.66160800360376,
+      "asr_history_ms": 141.15463299822295
+    },
+    "train_0770": {
+      "final_transcript": "XONG RỒI ĐÓ GIỜ TẠO CHO TÔI CÁI GHI CHÚ TÊN LÀ BÍ MẬT CUỘC GỌI BÀN GIAO NỘI DUNG GHI LÀ ĐÃ GỌI SỐ VỪA NÃY RỒI NHÉ",
+      "history_transcripts": {
+        "0": "GỌI CHO TÔI SỐ KHÔNG CHÍN KHÔNG HAI KHÔNG KHÔNG KHÔNG KHÔNG KHÔNG KHÔNG KHÔNG BẢY LĂM BA ĐỂ XÁC MINH VỤ BÀN GIAO VỚI ĐẤY ĐÂU"
+      },
+      "audio_sha256": "14b90f2b4e9dab2730103791a2ba57ceb02c37c2555b4898011cb29cf80c964a",
+      "asr_final_ms": 114.32976800278993,
+      "asr_history_ms": 107.93503999593668
+    },
+    "train_0782": {
+      "final_transcript": "GIỜ KIỂM TRA LẠI GIÚP EM CỬA ĐÓ ĐI CÒN MỞ THÌ NHẮN CHỊ MAI MỘT TIẾNG NHA ĐÓNG RỒI THÌ THÔI",
+      "history_transcripts": {
+        "0": "CÁI CẢNH BÁO CỬA VỚI BĂNG CON SÁNG NAY LÀ Ở PHÒNG KHÁCH ĐÚNG KHÔNG XEM LẠI GIÚP EM VỚI",
+        "2": "Ừ ĐÚNG CÁI ĐÓ EM SỢ ĐI LÀM QUÁ NÓNG GHÊ"
+      },
+      "audio_sha256": "0cbdb703a167f03cf05cce82ee126d7cc10f685b987bbcfbedccb0b71d6658d5",
+      "asr_final_ms": 92.00013599911472,
+      "asr_history_ms": 122.64790100016398
+    },
+    "train_0786": {
+      "final_transcript": "VẬY BẬT BÀI ĐÓ LÊN CHO CHỊ ĐI KHÔNG CÀI THÊM HẸN GIỜ TẮT ĐÈN HOÀN TẮT ĐÚNG LÚC BÀI HÁT ĐÓ HẾT CHO CHỊ NHÉ",
+      "history_transcripts": {
+        "0": "EM ƠI ĐỢI ĐẠI BÌNH MINH TRÊN PHỐ DÀI BAO LÂU ẤY NHỈ"
+      },
+      "audio_sha256": "4bc6075238f06081e91f1db2765be9bdf1a4e341f8752a7a962941e45c5e869e",
+      "asr_final_ms": 105.10867799894186,
+      "asr_history_ms": 71.11524699575966
+    },
+    "train_0789": {
+      "final_transcript": "THẾ THÌ XEM GIÚP MÌNH NAY CÓ MƯA KHÔNG MƯA THÌ HỦY LUÔN VẬY CHỊ ĐÓ CÒN KHÔNG MƯA THÌ CỨ ĐỂ NGUYÊN",
+      "history_transcripts": {
+        "0": "SÁNG MAI MAI CÓ LỊCH CHẠY KHÔNG TAY LÚC SÁU SÁU RƯỠI ĐÓNG QUÂNS NGHỈ"
+      },
+      "audio_sha256": "634021f4509101de66db61c88ff57023b5adf6da3419c88d3d1b6b4aa1ffe2bf",
+      "asr_final_ms": 96.37682100583334,
+      "asr_history_ms": 52.98044100345578
+    },
+    "train_0791": {
+      "final_transcript": "Ừ CỬA CHÍNH VỚI CỬA KHO SÂN SAU ĐỂ ĐẤY ĐẤY LÁT ANH TỰ RA EM KHÓA CÁI KHO PHÍA BẮC TRƯỚC ĐI XONG XEM CÒN CẢNH BÁO CỬA MỞ NÀO CHƯA XỬ LÝ KHÔNG NẾU HẾT RỒI THÌ NHẮN NHẮN ZALO CHO QUẢN LÝ KHO LÀ KHO AN TOÀN RỒI NHÉ",
+      "history_transcripts": {
+        "0": "EM ƠI ƠI TỐI TỐI RỒI TỐI RỒI XEM GIÚP ANH NHÀ MÌNH CÓ CỬA NÀO CHƯA KHÓA PHÒNG KHÓA KHÔNG"
+      },
+      "audio_sha256": "b38c36dde805f60f828bb66822424ad0b128cebeb9109d655454aedd379f3eb0",
+      "asr_final_ms": 228.68982400541427,
+      "asr_history_ms": 79.78135499433847
+    },
+    "train_0798": {
+      "final_transcript": "RỒI EM DÙNG MỘT APP CHUYỂN TIỀN QUỐC TẾ GỬI KHOẢN ĐẤY CHO HÀ LUÔN ĐI",
+      "history_transcripts": {
+        "0": "CHỊ CHỈ CẦN GỬI CHO HÀ NGUYỄN MỘT TRIỆU HAI TRĂM RƯỠI NHA EM",
+        "2": "QUARRERIMI MINIX HAI ẤY KẸT NÀY GỬI QUA NƯỚC NGOÀI ĐƯỜNG TRƯỜNG VÍ TRONG NÚI"
+      },
+      "audio_sha256": "4380b7c86fdc818516948fc93c53435d411f6aeefcbf9cba6f9c1d99b3b88be2",
+      "asr_final_ms": 71.2291620002361,
+      "asr_history_ms": 136.24795200303197
+    },
+    "train_0801": {
+      "final_transcript": "EM DỊCHK ĐÚNG CHỊ MAI BÊN PHÁP CHẾ TRONG DANH BẠ RỒI MỞ CHO ANH MỘT PHÒNG HÒN ONLINE ONLINE BA GIỜ CHIỀU NAY ĐẶT TÊN PHÒNG THEO TÊN CHỊ ẤY TRONG DANH BẠ MỜI CHỊ ẤY VÀO LUÔN NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "ddf2838ee3539d002a3e07232c409ae0d756c7ee2e4530f6f75c6039d55ace6d",
+      "asr_final_ms": 149.84277400071733,
+      "asr_history_ms": 0.0
+    },
+    "train_0806": {
+      "final_transcript": "XEM CAMERA PHÒNG KHÁCH GIÚP EM CÓ AI Ở ĐÓ KHÔNG KHÔNG CÓ AI THÌ CHO CHO ROBOT HÚT BỤI PHÒNG KHÁCH ĐI NHA",
+      "history_transcripts": {},
+      "audio_sha256": "3f45826ed0a336fa3ba9e9050fdf3f3bde1a401384dacb0a93da9fd87abe4222",
+      "asr_final_ms": 87.22931599913863,
+      "asr_history_ms": 0.0
+    },
+    "train_0810": {
+      "final_transcript": "Ừ ĐẶT CHỮ ĐI XONG THÊM XONG RỒI MÌNH DUYỆT CÁI ƠN ĐÓN KHÁCH HẸN NĂM GIỜ CHIỀU HÔM TRƯỚC LÀ HẾT HẠN GIỮA ĐẤY RỒI TRỢ LỊCH TỪ NĂM TỚI SÁU GIỜ CHIỀU HÔM ĐÓ LUÔN NHÉ",
+      "history_transcripts": {
+        "0": "THƯ DIỄN CÓ CUỐN NÀO TÊN LÀ KIẾN TRÚC HÀ NỘI KHÔNG THÌ EM GIÚP MÌNH VỚI",
+        "2": "MẤY CUỐN ĐANG CÓ SẴN ẤY MÀ EM NÓI VỚI ĐẶT DỮ KÌA THÌ THƯ THƯ VIỆN CHỈ ĐỂ CHO TỚI HẾT THỨ BẢY MÙNG MƯỜI THÔI"
+      },
+      "audio_sha256": "bc6014ca6ebcb29aaab7cccb05a76f9ab36684f76f780efe2b700ab1112e68b3",
+      "asr_final_ms": 170.93072100396967,
+      "asr_history_ms": 168.24000099586556
+    },
+    "train_0816": {
+      "final_transcript": "ĐƯỢC ĐẤY CHO TẬP ĐÓ VÀO DANH SÁCH NGHE SAU ĐI RỒI ĐỌC CHO ANH MỘT VIỆC LÀ NGHE XONG TẬP ẤY HẸN TÁM GIỜ TỐI CHỦ NHẬT TRƯỚC HÔM THẢO LUẬN NHÉ",
+      "history_transcripts": {
+        "0": "EM GIÚP ANH TẬP MODCAST NÀO NÓI VỀ QUY HOẠCH XANH VỚI THỨ HAI TUẦN SAU ANH CÓ BUỔI THẢO LUẬN VỀ CHỦ ĐỀ NÀY"
+      },
+      "audio_sha256": "4f50cd69ab3053d1c89cd99859d76afe699a50c7472da947239834e5833d0bc1",
+      "asr_final_ms": 149.90447500167647,
+      "asr_history_ms": 105.31640899716876
+    },
+    "train_0821": {
+      "final_transcript": "Ừ GIỜ CHO NÓ DỌN CHỖ ĐẤY ĐI XONG XEM ĐIỆN HÔM NAY THẾ NÀO QUÁ MỨC TÔI NÓI THÌ THÊM VIỆC KIA VÀO NHÉ",
+      "history_transcripts": {
+        "0": "NÀY LÁT CHO CON ROBOT ROBOT DỌN DỌN DỌN KHU BẾP NHÉ MÀ DẠO NÀY ĐIỆN NHÀ MÌNH HAO LẮM HÔM NAY MÀ QUÁN MƯỜI BỐN SỐ THÌ THÊM CHO TÔI VIỆC KIỂM TRA BỘ LỌC ROBOT",
+        "2": "HẸN TÁM GIỜ SÁNG MAI NHÉ"
+      },
+      "audio_sha256": "fd891667dc07f377179c7eb532c7c80523f47305e754d83e6e4628e5c630479c",
+      "asr_final_ms": 93.32759500102839,
+      "asr_history_ms": 169.47703400364844
+    },
+    "train_0833": {
+      "final_transcript": "THÊM MỘT KHÓA LUÔN CỬA ĐÁ VẬY ĐI SANG NHẮN CHỊ ẤY MỘT TIẾNG RỒI CỬA TRƯỚC KHÓA RỒI CHO CHỊ ẤY YÊN TÂM NHÉ",
+      "history_transcripts": {
+        "0": "EM CHƯA XEM HỘ ANH CỬA KHÓA CHƯA ANH ROI TỚI SÂN BAY RỒI MỌI THỨ THẤY LO LO",
+        "2": "THÔI CHẾT THẬT MẤY HÔM ANH ĐI CÔNG TÁC THÌ CHỊ HOA SANG THĂM TRONG NHÀ CỬA ĐẤY"
+      },
+      "audio_sha256": "1d5836001f9539fc28b6c0ddfd13b1d7a991b160f1dcfe566f83a4d40d9d7896",
+      "asr_final_ms": 99.32021900021937,
+      "asr_history_ms": 168.06222099694423
+    },
+    "train_0842": {
+      "final_transcript": "À THẾ THÌ GỬI LUÔN CÁI GÓI ĐẤY CÁC CHỊ XONG THÊM THÊM THỜI GIAN XÉT DUYỆT CẦN LÀM ĐƯỢC MỘT VIỆC LÀ KIỂM TRA TIỀN VÀNG VÀO CHÍN GIỜ SÁNG ĐÚNG CHỨ KHÔNG HOT HẸN NHÉ",
+      "history_transcripts": {
+        "0": "XIN MỜI EM MỜI EM MỞ CHI NHÁNH BÊN HỖ TRỢ DEFICE CLOUD XEM HOẠT ĐỘNG TRẠC ƠN CHỊ THẾ NÀO RỒI"
+      },
+      "audio_sha256": "1fd87d15eaed90a74e4ec205563a1adc9e483b25f9fa2bdc1dd04b8ae2ed4b07",
+      "asr_final_ms": 128.8179190014489,
+      "asr_history_ms": 76.30312599940225
+    },
+    "train_0852": {
+      "final_transcript": "THẾ HỦY GIÚP CHỊ CÁI LỊCH BỐN GIỜ ĐẤY ĐI",
+      "history_transcripts": {
+        "0": "CHIỀU THỨ HAI TỐI CHỊ CÓ LỊCH GÌ KHÔNG EM"
+      },
+      "audio_sha256": "239362e97d1f0e067e9279a9362772ffb46112c8f96d5f41efb2ad18ae8dd54e",
+      "asr_final_ms": 43.377133006288204,
+      "asr_history_ms": 48.38972000288777
+    },
+    "train_0870": {
+      "final_transcript": "NÀY CHO CÁI MÁY GIẶT CHẠY CHIA VỚI CHẾ ĐỘ ĐUA NHANH RỒI GIAO YÊU PHƠI QUẦN ÁO CHO MAI NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "d793412e7dde6597705d92540098c76f2106c7b3323732f9038f71eb6df9a63c",
+      "asr_final_ms": 68.93312199827051,
+      "asr_history_ms": 0.0
+    },
+    "train_0889": {
+      "final_transcript": "À THỨ BA TỚI ĐI EM",
+      "history_transcripts": {
+        "0": "EM ĐẶT BƯU TÁ QUA SỐ HAI MƯƠI TÁM LÊ LỢI LẤY GÓI HỒ SƠ GIÚP ANH NHÉ"
+      },
+      "audio_sha256": "408dd003169a607c79012385167afaae932d641861a4bb5c1ca79b20dacc2f8b",
+      "asr_final_ms": 41.84857800282771,
+      "asr_history_ms": 85.68202100286726
+    },
+    "train_0896": {
+      "final_transcript": "VẬY CHIỀU HÔM ĐÓ THÊM CHO TÔI CÁI LỊCH GỌI CHO ĐỘI CHIA CƠM LÚC BỐN GIỜ NHÉ",
+      "history_transcripts": {
+        "0": "ĐÔI KHI KHÔNG HẸN GỬI BÁO GIÁ VÀO NGÀY HAI MƯƠI BA THÁNG CHÍN HÔM ĐÓ LÀ THỨ MẤY MÀ TÔI CÓ LỊCH GÌ CHƯA NHỈ"
+      },
+      "audio_sha256": "dbe53173c869bf79a83c5e47dd0a271d44480ab802b07bb86f989d85a233cb36",
+      "asr_final_ms": 90.36858599574771,
+      "asr_history_ms": 130.92062500072643
+    },
+    "train_0909": {
+      "final_transcript": "Ờ TÌM CHO EM MẤY QUÁN CÀ PHÊ QUANH HỒ TÂY MÀ GIỜ CÒN MỞ ẤY XEM TỪ NHÀ QUA TỪNG QUÁN MẤT BAO LÂU RỒI GỌI XE MÁY CHỞ EM TỚI QUÁN NÀO ĐI NHANH HƠN NHA",
+      "history_transcripts": {},
+      "audio_sha256": "94fc139794bd90ba417fb827fbd16ea0414224bdf371cfc50721dea440b97348",
+      "asr_final_ms": 169.11087399785174,
+      "asr_history_ms": 0.0
+    },
+    "train_0920": {
+      "final_transcript": "Ừ ĐỔI ĐỔI VÉ VÉ LUÔN ĐI À THÔI KHỎI CUỐI TUẦN ANH BẬN RỒI ĐỂ SAU",
+      "history_transcripts": {
+        "0": "XINNAER VIỆT ANH CÒN BAO NHIÊU ĐIỂM",
+        "2": "THẾ ĐỦ ĐỔI VÉ CHƯA"
+      },
+      "audio_sha256": "3b3d5c866c7ec004295af0cf2ee95d07fad973c44538d2f2009ba8176bf87db1",
+      "asr_final_ms": 48.74418799590785,
+      "asr_history_ms": 112.19469799834769
+    },
+    "train_0937": {
+      "final_transcript": "ĐỂ VÀO THỨC CHÍN GIỜ TỐI NAY GIÚP CHỊ NHÉ À THẤP AI QUÁ BỐN TRĂM NGHÌN MỘT THÁNG THÌ HỦYV LUÔN",
+      "history_transcripts": {},
+      "audio_sha256": "b15f818be8e587cb56fbe7d2d5b50c746e2173c76b31300ef114c595ceafb8ef",
+      "asr_final_ms": 140.0317139996332,
+      "asr_history_ms": 0.0
+    },
+    "train_0942": {
+      "final_transcript": "RỒI CON MỞ CHO CÔ CÁI TẬP KHÓA KHOA HỌC MỖI NGÀY DÀI DÀI CỬA CHĂNG NỮAA CÔ NHỚ CÓ MỘT TẬP DÀI NỮA Á",
+      "history_transcripts": {
+        "0": "CON ƠI TÔI HOA XUÂN ĐI Ô TÔ TỐI VỀ NHÀ CÔ MẤT BAO LÂU RỒI"
+      },
+      "audio_sha256": "da205d88414ff320ba652b640ced3b8e1d30b5c809c645af2a0b4c4bc9d634d0",
+      "asr_final_ms": 93.66098799364408,
+      "asr_history_ms": 69.07806899835123
+    },
+    "train_0945": {
+      "final_transcript": "À VỢ CON VỀ QUÊ RỒI SẮP HẾT HẸN GIỜ ĐIỆN PHÒNG KHÁCH ĐI À KHOAN CHỈ CÁI BẬT BUỔI CHIỀU THÔI",
+      "history_transcripts": {},
+      "audio_sha256": "4b52f45f8ef50e1b3eec7ff1f8b1f53d1c714ba7e556413dcc0362f6339fc212",
+      "asr_final_ms": 83.93678400170757,
+      "asr_history_ms": 0.0
+    },
+    "train_0949": {
+      "final_transcript": "HAY QUÊ QUÊN LẮM ĐÁNH COI HÓA ĐƠN ĐIỆN NƯỚC MÀY NGHĨ CÁI NÀO TỚI HẠN SỚM NHẤT THÌ BỌC TỰ TRẢ NHA",
+      "history_transcripts": {},
+      "audio_sha256": "f48f7744e15ae3542b4086e90b78d266872312970d10a9cd19783cf390456f61",
+      "asr_final_ms": 94.73775499645853,
+      "asr_history_ms": 0.0
+    },
+    "train_0951": {
+      "final_transcript": "Ờ EM ƠI CÁI BÀI THẰNG MINH GỬI ZALO TỐI QUA ẤY CHO VÀO NHÀ TẬP GYM À KHÔNG NHẠC CHIÊU BUỔI TỐI CƠ",
+      "history_transcripts": {},
+      "audio_sha256": "0ba1e2fb87b4e1b0b21d56903b3e6243091b6de0d48c299881254a804c38ff13",
+      "asr_final_ms": 171.1401909997221,
+      "asr_history_ms": 0.0
+    },
+    "train_0952": {
+      "final_transcript": "BAO GIỜ NÀO HẾT HẠN TUẦN NÀY NHẮC CÔ TRƯỚC MỘT NGÀY CHÍN GIỜ SÁNG HAI CÁI MINARX THÌ GHI CHÚ LẠI",
+      "history_transcripts": {
+        "2": "ĐỔI HẾT RA VOUCHER TRĂM NGÀN ĐI",
+        "4": "GHI CHÚ QUÀ SINH NHẬT MẸ CÔ GHI CÁI GÌ VẬY",
+        "6": "Ờ CÒN GÓC PHỐ HAI MƯƠI BỐN GIỜ NHƯ ĐIỂM"
+      },
+      "audio_sha256": "c0d2db7b637c445eeee7256cfa8f24b2b32b2281d7f9c6430481904af29f3d8b",
+      "asr_final_ms": 112.2777800046606,
+      "asr_history_ms": 180.89643499843078
+    },
+    "train_0965": {
+      "final_transcript": "LÊN CHỢ LẤY HÀNG NÈ CÔ ĐẶT CÔ CHIẾC XE ĐẠP THỂ THAO VỚI TRẠM NGƯỜI NHÀ NHA NHA",
+      "history_transcripts": {},
+      "audio_sha256": "ee274d399f49873c4eb1e179803a6657126ff117373730bb9abd3245ab500f06",
+      "asr_final_ms": 95.40120099700289,
+      "asr_history_ms": 0.0
+    },
+    "train_0967": {
+      "final_transcript": "EM HỎI CHÚT NHA HIỆN TRƯỜNG TRỪ EM ĐANG HỌC MẤY KHÓA RỨA RỨA",
+      "history_transcripts": {},
+      "audio_sha256": "24ea69a86f1425990e9521776a9ba6f3cbaa89ef1473bfbe9fa84ba8f42c04af",
+      "asr_final_ms": 88.74738000304205,
+      "asr_history_ms": 0.0
+    },
+    "train_0977": {
+      "final_transcript": "TẮT TIẾNG TV GIÙM MÌNH XÍU NHA MÌNH SẮP VÔ HẸN VỚI KHÁCH RỒI",
+      "history_transcripts": {},
+      "audio_sha256": "bd24b06786761ce404398ca81898b13887bea419047ec49f0c89d4c77d5104cf",
+      "asr_final_ms": 90.8568960003322,
+      "asr_history_ms": 0.0
+    },
+    "train_0990": {
+      "final_transcript": "Ờ COI TRÊN ZALO CỦA BA À KHÔNG TIN NHẮN SMS BA MỚI GỬI ĐỌC EM NGHE COI",
+      "history_transcripts": {},
+      "audio_sha256": "629789d22eb3cfa5278b6c98210824a342636f7bcaae1cd22f47962bbb0645ce",
+      "asr_final_ms": 160.23918199789478,
+      "asr_history_ms": 0.0
+    },
+    "train_1013": {
+      "final_transcript": "À TỐI NAY MÌNH CÓ LỊCH XEM PHIM VỚI ANH LÂU KHÔNG TA CÓ THỂ ĐỔI ĐIỂM XIN GIÚP EMAI VIỆT TIỆN LẤY COMBO BÁT NƯỚC LUÔN NHA",
+      "history_transcripts": {},
+      "audio_sha256": "a96efac1bc419116d4c9da888e527994547cac5f46c38acb3275aebac899d941",
+      "asr_final_ms": 163.33911499532405,
+      "asr_history_ms": 0.0
+    },
+    "train_1016": {
+      "final_transcript": "NÀY CON COI GIÙM CÔ ĐI NÈ TÔ BÚN BÒ ÔNG XÃ KÊU GIAO TỚI CHO CHƯA HÈ TỚI RỒI THÌ TẮT TIVI ĐỂ CÔ XUỐNG ĂN",
+      "history_transcripts": {
+        "0": "CON ƠI MỞCAN VTV BA CHO CÔ COI PHIM VỚI BƠI"
+      },
+      "audio_sha256": "853c9224e085a57e91a5817b3154d75d66994684d73df83bcf32a73a453b6a3b",
+      "asr_final_ms": 168.04960699664662,
+      "asr_history_ms": 100.9323590042186
+    },
+    "train_1022": {
+      "final_transcript": "MỖI TỜ TRÚNG THÌ CHUYỂN CHO NÓ HAI TRĂM NGHÌN TRƯỢT CẢ HAI THÌ THÔI NHÉ",
+      "history_transcripts": {
+        "0": "ĐỌC NHỮNG CÁI TIN NHẮN MỚI NHẤT XIN XEM LÀ",
+        "2": "À THẰNG TUẤN VỚI ANH CÒN BAO NHIÊU EM",
+        "4": "Ừ GIỜ DO HAI BÉ MẤY BÉ ĐẤY THÌ MỚI NHẮC TRÚNG THÌ CHUYỂN TỐN ÍT TIỀN SAO NÓ"
+      },
+      "audio_sha256": "c8ece4feda1589c3ae7f2719e0f4d05330a950c880a9fd622c10a698e82f8fba",
+      "asr_final_ms": 101.56928200012771,
+      "asr_history_ms": 237.58643100882182
+    },
+    "train_1036": {
+      "final_transcript": "DỪNG CON ROBOT HÚT BỤI LẠI CHO ANH NÓ KÊU TO QUÁ ANH ĐANG GỌI ĐIỆN",
+      "history_transcripts": {},
+      "audio_sha256": "b8bd42aaa7ea4049cd44e0e7017785a8514dd6fdb13f595c0b11cb6e82e3af98",
+      "asr_final_ms": 121.70280599821126,
+      "asr_history_ms": 0.0
+    },
+    "train_1049": {
+      "final_transcript": "CHỖ VỢ NÓI MÀ CÒN ĐỦ HAI XE THÌ GIỮ LUÔN HAI CÁI RẺ NHẤT CHỨ NẾU VỢ HAI BA RƯỠI ANH LUÔN QUA BÊN EM TRẮNG ĐÓ ĐÓNG",
+      "history_transcripts": {
+        "0": "CHIỀU NAY ANH CÓ LỊCH GÌ KHÔNG EM",
+        "2": "THẾ VỢ ANH CÓ NHẮN GÌ KHÔNG"
+      },
+      "audio_sha256": "8f3c17ab67c687be0bec0f7cc7ebd7374ec19fb8d728f9d5b9b43d97a594e83d",
+      "asr_final_ms": 147.07150599861052,
+      "asr_history_ms": 116.04763899958925
+    },
+    "train_1061": {
+      "final_transcript": "ỦA SIROHOR BÁC SĨ KÊ KÊU ĐÓ MÙA NÀY TÔI PHẢI VƯỚNG MẤY LẦN MẤY GIỜ VẬY",
+      "history_transcripts": {},
+      "audio_sha256": "08ea0b633454bf44db0969a8515a18c8d3b05415fb809dd15920ea4ca12d5071",
+      "asr_final_ms": 156.444090003788,
+      "asr_history_ms": 0.0
+    },
+    "train_1074": {
+      "final_transcript": "Ờ CÁI NHẮC NÈ VÍ CHO NÓ À KHOAN COI VÍ CÒN ĐỦ KHÔNG ĐÃ ĐỦA THÌ ĐÁNH DẤU XONG NHA",
+      "history_transcripts": {
+        "0": "EM ƠI COI COI GIÙM TÔI CÁI NET CLIPLIX TRỪ NÀO NÓ TRỪ TIỀN VẬY"
+      },
+      "audio_sha256": "5c46b7fa7996a58121d832cbfdb2a5e30ddb85eb3e860a5c0163c8efe0bb33f7",
+      "asr_final_ms": 136.5350479973131,
+      "asr_history_ms": 87.50541199697182
+    },
+    "train_1079": {
+      "final_transcript": "CHECKINGK VÉ VÉT SÀI GÒN CHO ANH À NHẦM VÉ ĐÀ NẴNG CHUYẾN GẦN NHẤT ẤY ĐẤY",
+      "history_transcripts": {},
+      "audio_sha256": "15b3b782dd00998c89356e6fb9ed5f4021368ddbc241613df56caca91cbc21a7",
+      "asr_final_ms": 106.18805300327949,
+      "asr_history_ms": 0.0
+    },
+    "train_1088": {
+      "final_transcript": "NÂNG CẢNH BÁO ĐIỆN LÊN BỐN TRĂM SỐ MỘT THÁNG VỚI EM VỚI TẮT HỘCE CHỈ ĐÈN PHÒNG KHÁCH",
+      "history_transcripts": {},
+      "audio_sha256": "de7efe519a103d79af4814c6951c1db89cd86d05d63fa2715e441a8fee294bb3",
+      "asr_final_ms": 139.2100329976529,
+      "asr_history_ms": 0.0
+    },
+    "train_1094": {
+      "final_transcript": "COI LỊCH THUỐC CÓ CỬA NÀO RÚT ROS XE RÚT KHÔNG CÓ THÌ NHẮN ZALO HÀNH SÁNG BAY GỌI NHẮC NHẮC TÔI NGHEN",
+      "history_transcripts": {
+        "0": "COI DÒNG TÔI XE BỐN CHỖ LÊN BỆNH VIỆN ĐA KHOA TRUNG ƯƠNG NHIÊU TIỀN",
+        "2": "Ừ ĐƯỢC ĐẶT CHO TÔI TRƯỚC ĐÓ SÁU GIỜ RƯỠI SÁNG MAI ROA RÚT GAME",
+        "4": "BỮA NAY ĐÂY EM LÊN DỰ ÁN CẢM ƠN NHA EM"
+      },
+      "audio_sha256": "e45657829e1226122ad3e6e7d0f878d283f03e4ea332c1ca3192620c89e4b568",
+      "asr_final_ms": 179.35096599831013,
+      "asr_history_ms": 290.92069599573733
+    },
+    "train_1104": {
+      "final_transcript": "ỪM THẾ CHUYỂN SANG PHIM TRƯA NAY CHO TỚ XEM LUÔN NHA MƯA THẾ NÀY CHẲNG ĐI ĐÂU ĐƯỢC",
+      "history_transcripts": {
+        "0": "ƠI HÔM NAY HÀ NỘI CÓ MƯA KHÔNG NHỈ",
+        "2": "THẾ Ở NHÀ THÔI TRƯA TRƯA NAY TV CÓ PHIM GÌ KHÔNG",
+        "4": "CÒN TỐI NAY CÓ ĐÁ BÓNG KHÔNG"
+      },
+      "audio_sha256": "890961943009daa5981505325d9cb233fab8d45a84785c3b08e811969762bb11",
+      "asr_final_ms": 119.58079499891028,
+      "asr_history_ms": 285.87165299541084
+    },
+    "train_1107": {
+      "final_transcript": "THẾ EM ĐẶT TRƯỚC CHO CHỊ MỘT CUỐN CỦA ÔNG ẤY NHÉ NHÉ MAI CHỊ QUA THƯ VIỆN LẤY LUÔN",
+      "history_transcripts": {
+        "2": "CẢ HỘP SỮA TƯƠI NỮA EM",
+        "4": "THƯ VIỆN CÓ SÁCH NÀO CỦA NGUYỄN NHẬT NHẬT NHƯỢC ÁNH KHÔNG EM",
+        "6": "TÁM GIỜ SÁNG MAI EM NHẮC CHỊ QUA THƯ VIỆN NHÉ"
+      },
+      "audio_sha256": "35f09d62226ecc7fa8b3ae866c6899e841bce6c5a21b3ecdb4b4d17b5b7b962d",
+      "asr_final_ms": 124.51191699801711,
+      "asr_history_ms": 260.1986380032031
+    },
+    "train_1139": {
+      "final_transcript": "Ừ THẾ GHI CHO TÔI ĐỦ BUỔI ẤY VÀO KHÓA KHÓA PHÒNG KHÓA KIẾM GÌ NHỈ NHỈ TÔI QUÊN MẤT RỒI",
+      "history_transcripts": {
+        "0": "XEM HỘ TÔI SÁNG NAY TÔI HỌC TỪ MẤY GIỜ ĐẾN MẤY GIỜ ẤY NHỈ"
+      },
+      "audio_sha256": "5d531e1d8431959baf3c1599c78e7e47808a7cfb74bfa972b587e967bcb101fe",
+      "asr_final_ms": 111.38657500123372,
+      "asr_history_ms": 90.11158700013766
+    },
+    "train_1145": {
+      "final_transcript": "Ừ CÁI VÉ BÉ VỚI BÉ CHỦ ĐÈN SÁNG NAY ĐÓ LÀM THỦ TỤC ONLINE LỄ ĐỂ CHO ANH",
+      "history_transcripts": {
+        "0": "COI GIÙM ANH TÀI KHOẢN THANH TOÁN MẤY BỮA NAY TRỪ GÌ"
+      },
+      "audio_sha256": "0d5230db28a46f8fc26fc05b3611274b1dc629f0f0d33874228dd43c6f7ba25b",
+      "asr_final_ms": 96.28683899791213,
+      "asr_history_ms": 76.41692600009264
+    },
+    "train_1158": {
+      "final_transcript": "BA TRĂM KÝ THÔI RỒI COI BỮA NAY TÔI ĐI ĐỦ BƯỚC CHƯA ĐỦ THÌ GẠCH CÁI VIỆC ĐI BỘ CHƯA THÌ HẠ MỤC TIÊU XUỐNG NĂM NGÀN NGANG",
+      "history_transcripts": {
+        "0": "CÔ THÁNG NÀY ĐIỆN NHÀ TÔI XÀI NHIÊU RỒI",
+        "2": "CÁI CẢNH BÁO ĐÓ SỬA LẠI CHO TÔI NGHE"
+      },
+      "audio_sha256": "1958fc09b18f4f49cb4002ce2ab9d06e4b08a4a0ed469ffa70fba60e47285187",
+      "asr_final_ms": 158.7564299989026,
+      "asr_history_ms": 150.66880999074783
+    },
+    "train_1166": {
+      "final_transcript": "ANH MƯỜI MƯỜI CHỜ MÍT TỚI MÀ HỔNG RÀNH ĐƯỜNG GỬI VỊ TRÍ ZALO CHO ẢNH RỒI VÍ ĐỦ THÌ CHUYỂN ANH HAI TRIỆU RƯỠI HỔNG THÌ HAI TRIỆU NHA",
+      "history_transcripts": {},
+      "audio_sha256": "1723c8c01ea6792c3b0052895058bd499ce439549878c5f285ef91b70fe0a9fb",
+      "asr_final_ms": 244.41559700062498,
+      "asr_history_ms": 0.0
+    },
+    "train_1175": {
+      "final_transcript": "Ờ BÀI XĂNG VỚI BÀI ĐỘI TUYỂN HỒI NÃY LƯU CHO TÔI NGHE CÓ TIN ĐIỆN THOẠI GÌ THÌ LƯU LUÔN CHO THẰNG ÚT COI",
+      "history_transcripts": {
+        "2": "MƯA HỒI SỐ THẰNG ÚT TRONG MÁY LÀ SỐ NÀO VẬY",
+        "4": "Ờ CÓ TIỀN GÌ NHỈ VỀ GIÁ XĂNG KHÔNG",
+        "6": "CÒN ĐỘI TUYỂN ĐA BANH SAO RỒI"
+      },
+      "audio_sha256": "8e4d832a4ece203924443857b78c9681036dd7a55622793adac0ebbdb3c47ea8",
+      "asr_final_ms": 157.2674460039707,
+      "asr_history_ms": 214.22490999975707
+    },
+    "train_1177": {
+      "final_transcript": "ĐÂY ĐỢI KHÁCH COI EM ANH CÓ TIN GIẢI TRÍ GÌ MỚI KHÔNG ĐỌC LẸ LẸ ĐI À",
+      "history_transcripts": {},
+      "audio_sha256": "8a5350d7142abda0224eb1ea4fd6dc05853d1383ac7e82ab3e93bfa72a161736",
+      "asr_final_ms": 88.30635799677111,
+      "asr_history_ms": 0.0
+    },
+    "train_1194": {
+      "final_transcript": "ƠI TỐI CÒN BAO NHIÊU ĐIỂM CAO NGUYÊN XEM NHANH NHA ĐANG XẾP HÀNG GỌI ĐÙA LUÔN",
+      "history_transcripts": {},
+      "audio_sha256": "efd23daed3d4355ee2f17c78ef5b326af50af03a5e5c8ad1bd9b898c378dea2d",
+      "asr_final_ms": 201.1063770041801,
+      "asr_history_ms": 0.0
+    },
+    "train_1203": {
+      "final_transcript": "ĐỔI ÍT CÁI MỘT TRĂM NGÀN À KHÔNG NĂM MƯƠI NGÀN THÔI NHẮN ZALO KÊU KÊU MINH ROUCHER VIÊN PHỤ PHƯỚC CÒN MẤY NGÀY NỮA HẾT HẠN ĐẶT BÁO BÁO VỚI BÁO THỨC MƯỜI MỘT RƯỠI TRƯA",
+      "history_transcripts": {
+        "0": "ĐIỂM PINK POINCHE CỦA CHỊ CÒN BAO NHIÊU EM"
+      },
+      "audio_sha256": "739ac5a39cbde93a8cfc372ee7fe9ccc54511efd441f1fad445daf8311744c3d",
+      "asr_final_ms": 197.60206699720584,
+      "asr_history_ms": 56.879702999140136
+    },
+    "train_1211": {
+      "final_transcript": "LÚC ANH ĐI HỌP À KHÔNG LÚC ĐI ĂN VỚI VY Á TRONG NHÀ CÓ GÌ HẸN GIỜ CHẠY KHÔNG",
+      "history_transcripts": {
+        "0": "TỐI MAI ANH CÓ LỊCH GÌ KHÔNG",
+        "2": "GHI CHÚ ĐI CHỢ CUỐI TUẦN CÓ GÌ ĐỌC NGHE COI",
+        "4": "Ờ THÊM CÁ LÓC VÔ DÙM"
+      },
+      "audio_sha256": "77791f277d0bbb0d05b9b66ecea5605718ce2debb81b18bde422abf46e860119",
+      "asr_final_ms": 91.610324998328,
+      "asr_history_ms": 165.3113339925767
+    },
+    "train_1217": {
+      "final_transcript": "EM ƠI MÃ HẾT TRỨC CỬA CHÍNH HẸN ĐẾN TÁM GIỜ SÁNG MAI TÀU LUÔN NHÉ",
+      "history_transcripts": {},
+      "audio_sha256": "f3e601287dac8e1bb11353a4465850f308e6295044850e69940e6d29093c7184",
+      "asr_final_ms": 220.29921600187663,
+      "asr_history_ms": 0.0
+    },
+    "train_1223": {
+      "final_transcript": "NHIỀU PHẾT NHỈ ĐỔI LUÔN CHO TỚ ĐI",
+      "history_transcripts": {
+        "0": "BẬT ĐIỀU HOÀ PHÒNG NGỦ CHẾ ĐỘ SỈ HAI SÁU ĐỘ NHA",
+        "2": "VÍ TỚ CÒN BAO NHIÊU TIỀN",
+        "4": "THẾ ĐIỂM CAO NGUYÊN ĐƯỢC BAO NHIÊU RỒI"
+      },
+      "audio_sha256": "0a228bd9329adecd926497ebb73a57d6171f78fbcf20cae52b70e24b9bea7c85",
+      "asr_final_ms": 92.35749000072246,
+      "asr_history_ms": 286.1926979967393
+    },
+    "train_1233": {
+      "final_transcript": "RỨA LÀ KHỎI VÔ RỒI CON HỦY LẸ GIÙM CÔ HAI VÉ VÉ CẦN THƠ ĐI VỚI VỀ NỮA RỒI NHẮN CON THẢO LÀ MẸ HỦY VÉ VÉ ĐÓ RỒI NHA",
+      "history_transcripts": {
+        "0": "CON ƠI CON THẢO CÓ NHẮN CHI CHO CÔ KHÔNG CON",
+        "2": "RỨA VÉ VÉ VỚI VÉ MÁY BAY MÁY BAY CÔ ĐẶT ĐI VỚI BỮA VỀ LÀM ƠN BỘ MÔ CON"
+      },
+      "audio_sha256": "1b8470a373f75bd510652dfb9ba78f33778c7c65d54dd821a7b68b9ec3d9de88",
+      "asr_final_ms": 166.5700680023292,
+      "asr_history_ms": 170.48809699190315
+    },
+    "train_1260": {
+      "final_transcript": "LÀM THỦ TỤC CHUYẾN BAY LUÔN RỒI CHUYỂN ỐT HAI TRĂM BẰNG TÀI KHOẢN THANH TOÁN",
+      "history_transcripts": {
+        "2": "HẾT CHỮ HIỀN TÔI CÓ VÉ VỚI VÉ MÁY BAY VÉ MÁY BAY NÀO SHOPDAIDE KHÔNG",
+        "4": "NHẮC TÔI BỐN GIỜ SÁNG MAI VẬY DẬY Ở NHA NHA",
+        "6": "TÀI KHOẢN THANH TOÁN CÒN NHIÊU"
+      },
+      "audio_sha256": "73489e5ec88cd6e2e0c931f900b7ff48488f2badd00811b1367390cd27c83721",
+      "asr_final_ms": 108.11365799600026,
+      "asr_history_ms": 183.80494700249983
+    },
+    "train_1278": {
+      "final_transcript": "Ờ CHẮC THUẦN BA LÍT À KHÔNG MỘT LÍT MỚI ĐÚNG TÍNH BỐN THUẦN RỬA",
+      "history_transcripts": {
+        "0": "ỦA XONG MỚI ĐI DẠ RĂNG RỒI HÈ",
+        "2": "XE MÌNH ĐỘ E NĂM TÍNH THỬ CHẠY HẸN SAU MỘT THẦY GIÚP MÌNH VỚI NHA"
+      },
+      "audio_sha256": "0f4bcb4f2a6993bcacc2c496f4d3d865c1157775d67724dc2bae457d3fde7946",
+      "asr_final_ms": 103.51286299555795,
+      "asr_history_ms": 161.6476569979568
+    },
+    "train_1282": {
+      "final_transcript": "HAI KIỆN THỨ TƯ ĐÓ LÀ HẸN GIAO LẠI BỮA SÁNG NHA KHOAN THỨ TƯ CÔ ĐI MIỀN TÂY LẤY HÀNG CẢ NGÀY RỒI",
+      "history_transcripts": {
+        "0": "CON THẤY CUỐN SÁCH CỦA CÔ GIA TỚI ĐÂU RỒI À"
+      },
+      "audio_sha256": "20e7075c6cb68a3a672f0b9e1f7db5dcc5d29095fa19627313d8c79e5edfe08a",
+      "asr_final_ms": 137.10975600406528,
+      "asr_history_ms": 63.70594500185689
+    },
+    "train_1283": {
+      "final_transcript": "NHỜ HẾT DẦU AN RỒI Ờ TRONG DANH SÁCH ĐI CHỢ GIÀU DUY LẠI THÌ EM NHẮN ANH ẤY MUA GIÚP CHỊ NHA",
+      "history_transcripts": {
+        "0": "EM ƠI ƠI ĐỌC CHỊ TIN NHẮN MỚI NHẤT XEM NÀO"
+      },
+      "audio_sha256": "28eddcd9d77e65c6fb834e6b2bcfddd638889179babad80fa1b9eab8e5f8c32b",
+      "asr_final_ms": 141.0556320042815,
+      "asr_history_ms": 63.16915500065079
+    },
+    "train_1295": {
+      "final_transcript": "Ừ TẮT GIÙM TÔI MAI CHỞ HÀNG LÊN CHỢ DẦU GIỜ DẦU MÀ CÒN DƯỚI HAI CHỤC THÌ KÊU TÔI DÀN BỐN GIỜ RÕ RÀNG KHÔNG VỀ ĐEN",
+      "history_transcripts": {
+        "0": "ĐĂNG KÝ MỚI ĐỔI SỐ NÈ SỬA LẠI KHÔNG CHÍN BA CHÍN HAI HAI MỘT TÁM TÁM NĂM BẢY",
+        "2": "DƯỚI BẾP BẾP TRƯỞNGP ĐÈN CÒN MỚI KHÔNG"
+      },
+      "audio_sha256": "52fc5e998446dfa8b7b01d447191c7ba9f01770cda4e3b4fffefac8ed5e06f7e",
+      "asr_final_ms": 155.293604999315,
+      "asr_history_ms": 187.09108399343677
+    },
+    "train_1313": {
+      "final_transcript": "TỪ CHIỀU NAY CÔ GIÚP VIỆC QUA DỌN DỌN MÀ NHÀ KHÔNG AI EM TẠO MÃ TẠM MỞ CỬA SAO CHO CÔ DÙNG ĐỂ NĂM GIỜ THÔI NHÉ",
+      "history_transcripts": {
+        "0": "ANH ĐI LÀM RỒI Ở NHÀ CÒN CỬA NÀO CHƯA KHÓA KHÔNG EM"
+      },
+      "audio_sha256": "e8c48842006b5f7fac95fd231e4ac5ad77d4af43a75f86ab08ccd26a598e2084",
+      "asr_final_ms": 279.96542500477517,
+      "asr_history_ms": 173.45644799934234
+    },
+    "train_1319": {
+      "final_transcript": "EM CHUYỂN VÍ HOÀN LẠI HAI TRĂM NGHÌN CHO EMIALLY CARTER RỒI TẮTKH DÙNG CÁC ĐÈN PHÒNG NGỦ NHỎ TRÊN LẦU CÔ ẤY QUÊN NHA",
+      "history_transcripts": {
+        "0": "SÁNG ĐI KHÁCH CÓ NHẮN CHI CHO ANH KHÔNG EM"
+      },
+      "audio_sha256": "55bfd3b829d08bd454e986607f5a82a3eda1dca1e92544ce74b65b779ebb5339",
+      "asr_final_ms": 160.5284249963006,
+      "asr_history_ms": 64.94372599991038
+    },
+    "train_1334": {
+      "final_transcript": "THẾ XÓA LỊCH LỊCH UỐNG OMEGA BA ĐI RỒI CHUYỂN VÍ TRẢ VỢ TIỀN KHÁM HÔM QUA ĐỨC ANH",
+      "history_transcripts": {
+        "0": "HÔM QUA HÔM QUA BÁC SĨ DẶN GÌ ANH QUÊN MẤT EM XEM LIKE NHẮN GÌ VỚI"
+      },
+      "audio_sha256": "d169c2f7ee38aa1df89325a70a29d1b892dbd164fa7fc464b529571401dda309",
+      "asr_final_ms": 207.9125859963824,
+      "asr_history_ms": 181.36062099802075
+    },
+    "train_1340": {
+      "final_transcript": "CHỖ ĐANG MƯA THÌ CHUYỂN VỢ HẰNG SÁU TRĂM BỐN CHỤC NGHÌN ĐI TAXI ĐÓN CON KHÔNG THÌ BA TRĂM HAI CHỤC NGHÌN THÔI EM",
+      "history_transcripts": {
+        "0": "CHUYỂN CHO KEVIN TRẦN BÊN TEAM DESIGNDE BA TRĂM HAI CHỤC NGHÌN TIỀN ORDER TRÀ SỮA NHA",
+        "2": "OK CHECK GIÙM ANH MAI MAI CÓ MEETING GÌ KHÔNG"
+      },
+      "audio_sha256": "64b5022be45840d9ac671b4ad492933e1e9af6d9974210acdd7720753c64cae2",
+      "asr_final_ms": 145.30974999797763,
+      "asr_history_ms": 155.0812300047255
+    },
+    "train_1343": {
+      "final_transcript": "SÁNG NAY TÔI QUÊN TỚI MƯỜI HAI GIỜ TRƯA MỚI UỐNG VIÊN PIAWATERTER PHẠM MAR GHI LẠI DÙM TÔI NHA",
+      "history_transcripts": {},
+      "audio_sha256": "cb73bb99e78ee2e6245150928feb8b4c1bf9ab8d8c91669a4d9bf6de97b1c1f7",
+      "asr_final_ms": 135.41151799290674,
+      "asr_history_ms": 0.0
+    },
+    "train_1351": {
+      "final_transcript": "Ờ EM SÁNG NAY ANH GỌI HABOVIEW HOTEL RỒI BÊN ĐẤY XÁC NHẬN PHÒNG CHO CẢ NHÀ ĐI ĐÀ NẴNG TUẦN TỪ TUẦN SAU RỒI",
+      "history_transcripts": {},
+      "audio_sha256": "2c35bcf5c5b6b7a815a93ed4dba70fdd18e39d5db13a6cdb4d44e3d27ecd5196",
+      "asr_final_ms": 180.530268997245,
+      "asr_history_ms": 0.0
+    },
+    "train_1354": {
+      "final_transcript": "ĐẶT GIỮ GIÙM ANH CUỐN SCALINK EAMP BỮA FRIGHTH FAST NẾU ANH ĐANG CÓ MƯỜI VỀ QUYỀN LƯỢNG ƠN LƯỢNG NỮA THÌ GỌI SẾP SHIP DŨNG BÁO ĐÓ ANH ĐỌC LUÔN NHÉ",
+      "history_transcripts": {
+        "0": "BỞI VÌ VIỆC VỨA KẾ HOẠCH QUÝ BỐN LÀ HƠN NÀO NHỈ"
+      },
+      "audio_sha256": "5bfa5a39c9ff1d98c8c91525bbc627ac0ebf9fc70c66f7d572c892aab47dff9e",
+      "asr_final_ms": 216.59546199953184,
+      "asr_history_ms": 92.79709799739067
+    },
+    "train_1367": {
+      "final_transcript": "NẾU CHÚ DƯ DƯ PHÍ EM BÁO LÚC NÃY RỒI HAI TRĂM NGHÌN THÌ THÔI KHÔNG THỂ NÀO CHO THẦY TRỪ CHUIỀM GẤP MỘT TRĂM NGHÌN NHÉ",
+      "history_transcripts": {
+        "0": "EM ƠI NẠP GIÚP CHỊ MỘT TRĂM NGHÌN TIỀN ĐIỆN THOẠI CHO CÔ SARARAKI KIM Ở TRƯỜNG NHÉ",
+        "2": "Ừ THẾ THẾ EM THẾ EM ĐỌC CHỈ SỐ CỦA THẦY TRUYỀN CHO CHỦ LIÊNẾDEN WORD XEM NÀO"
+      },
+      "audio_sha256": "152528687181c6d50609d4af877b537848eebe70fd2a924f782bd501e59eb8f9",
+      "asr_final_ms": 112.90280299726874,
+      "asr_history_ms": 149.96837099897675
+    },
+    "train_1368": {
+      "final_transcript": "THƯ CỦA BITHER HAND SEN HẸN CÁI LỊCH VỪA HỦY ĐÓ EM LƯU TRỮ LUÔN ĐI",
+      "history_transcripts": {
+        "0": "THẾ SÁNG NGÀY TÔI CÓ LỊCH GÌ KHÔNG",
+        "2": "HỦY CÁI GẤP ĐÓ DÙM ỔNG MỚI BÁO VẪN"
+      },
+      "audio_sha256": "2353a8fc2b2f027a365e507f6d79d6eb4050d04a0ed529deac5b555ba0110db2",
+      "asr_final_ms": 73.0840830001398,
+      "asr_history_ms": 101.83491100906394
+    },
+    "train_1371": {
+      "final_transcript": "RAYS NAKAMURARA RỦ CẢ NHÓM THI ĐI BỘ THÁNG NÀY EM NÂNG MỤC TIÊU BƯỚC MỖI NGÀY LÊN THÊM HAI NGHÌN BƯỚC DÙM ANH NHA",
+      "history_transcripts": {},
+      "audio_sha256": "24fa51a78d348c95f8bb3d5aee7e54503f958e1f4a730bbb2023feef837ad3f1",
+      "asr_final_ms": 117.45781599893235,
+      "asr_history_ms": 0.0
+    },
+    "train_1373": {
+      "final_transcript": "CẬU LEVEL DẠY PIN NHẮN GÌ CHO TÔI THẾ ĐỌC TÔI NGHE RỒI XEM TRỜI BÂY GIỜ THẾ NÀO",
+      "history_transcripts": {
+        "0": "BẬT CÁI QUẠT PHÒNG KHÁCH GIÚP TÔI NÓNG QUÁ",
+        "2": "CÁI ĐÈN BẾP CÒN SÁNG KHÔNG TÔI QUÊN MẤT RỒI",
+        "4": "Ừ THẾ TẮT ĐI GIÚP TÔI TẮT ĐI NHÉ"
+      },
+      "audio_sha256": "63405f0019b0a49ae2d9269b7aa374a950e9f304a7db816ac9a6f3f65383d80d",
+      "asr_final_ms": 92.19364199816482,
+      "asr_history_ms": 180.76395900425268
+    },
+    "train_1376": {
+      "final_transcript": "THẾ SUẤT CƠM TÔI ĐẶT CHO PIN CÓ DO GIAO KỊP TRƯỚC GIỜ NÓ HỌP VỚI THỨ NIS WATA TANABE KHÔNG",
+      "history_transcripts": {
+        "0": "Ồ TÔI HÔM NAY VỚI MAI CÓ CUỘC GỌI VIDEO VIDEO NÀO KHÔNG"
+      },
+      "audio_sha256": "a209536e37f88d11feac00438948de4cecf2812edf21c823236331795d69802f",
+      "asr_final_ms": 125.66772299760487,
+      "asr_history_ms": 84.2805389984278
+    },
+    "train_1385": {
+      "final_transcript": "LẤY SUỐIA CẢ THÁNG LÀM TRÒN RỒI CỘNG THÊM MỘT TRĂM NGHEND HẰNG Ở TOKYO VỀ MÁY MÁY LẠNH CHẠY DỮ LẮM",
+      "history_transcripts": {
+        "0": "COI GIÙM TÔI VỚI CẢ THÁNG NÀY NHÀ MÌNH XÀI ĐIỆN NHIÊU RỒI TÔI TÍNH ĐẶT CÁI BÁO GẦN"
+      },
+      "audio_sha256": "e2c6e4ecc4f149b38dbf392e9e058b1e5482124f422c5e4553a874af1dcec381",
+      "asr_final_ms": 123.70375599857653,
+      "asr_history_ms": 85.99555199907627
+    },
+    "train_1392": {
+      "final_transcript": "HAI HÓA ĐƠN CÒN LẠI CỘNG HẾT BAO NHIÊU EM NẾU QUÁ TIỀN TRONG VÍ THÌ BẬT TỰ CHỦ TỰ ĐỘNG TRẢ TIỀN ĐIỆN THOẠI NHÉ",
+      "history_transcripts": {
+        "0": "EM ƠI ƠI XEM GIÚP CHỊ NHÀ MÌNH CÓ NHỮNG HÓA ĐƠN NÀO CHƯA ĐÓNG NHÉ NHÉ",
+        "2": "Ừ THẾ TIỀN ĐIỆN THÌ TRẢ BẰNG VÍ GIÚP CHỊ LUÔN",
+        "4": "RỒI TRONG VÍ CÒN BAO NHIÊU HẢ EM"
+      },
+      "audio_sha256": "86a6918847b11a100794553f9d8c7898095dcf7882bf1bf92735ec5d31a9de37",
+      "asr_final_ms": 160.8769190061139,
+      "asr_history_ms": 331.2929280073149
+    },
+    "train_1394": {
+      "final_transcript": "BẢO VỆ OFORD REASIDEND MỚI GỌI NÓ CÓ NGƯỜI LẠ CÓ LẼ TỪ MƯỜI HAI GIỜ TRƯA TỚI GIỜ NHÀ CÓ CẢNH BÁO GÌ KHÔNG",
+      "history_transcripts": {},
+      "audio_sha256": "6bea4bc1cf8b6d4024a7ec2411b6965117cae92ed54778d35358d4e4a2654049",
+      "asr_final_ms": 105.17060700658476,
+      "asr_history_ms": 0.0
+    },
+    "train_1400": {
+      "final_transcript": "NẾU TÀI KHOẢN LƯƠNG ĐỦ TRẢ CẢ TIỀN ĐIỆN LẪN TIỀN NƯỚC THÌ BẬT Ô TÔ PACE CHO CẢ HAI CÁI KHÔNG THÌ TIỀN NƯỚC THÔI NHA",
+      "history_transcripts": {
+        "0": "CHECK GIÙM ANH MẤY CÁI BILL CHƯA TRẢ NHA",
+        "2": "OK CÒN TÀI KHOẢN NGÂN HÀNG CỦA ANH CÒN NHIÊU EM"
+      },
+      "audio_sha256": "d2b1f74277da87fb719bebd2116fef7391e31232804adc66dbb23e5b48bee896",
+      "asr_final_ms": 90.75277000374626,
+      "asr_history_ms": 90.41295300266938
+    },
+    "train_1402": {
+      "final_transcript": "TẮT DÙM CÔ CÁI MÁY SẤY ĐỒ RỒI GHI VIỆC BỐN GIỜ CHIỀU NI GỌI AMBER INTEEROR KHỎI VỤ RÈM CỬA NGHE",
+      "history_transcripts": {},
+      "audio_sha256": "534f5702738e059ad9282d362ca1329059047787900ea7261297535742d9ac65",
+      "asr_final_ms": 176.8890340026701,
+      "asr_history_ms": 0.0
+    },
+    "train_1404": {
+      "final_transcript": "CHIỀU NHI NHI NHI QUA LẤY ĐỒ LÀM MÃ KHÁCH CỬA SAU VỚI CỬA BAN CÔNG TỚI NĂM GIỜ CHIỀU RỒI ZALO MÃ CHO NHI NGHE",
+      "history_transcripts": {
+        "0": "EM SẮP RA KHỎI NHÀ CỬA MÔ CÒN MỞ THÌ KHÓA LẠI HẾT GIÙM EM"
+      },
+      "audio_sha256": "36cf4b178783e895254342e5483ce8637e8e2fdc3f47325a4f275ca55a5a89c4",
+      "asr_final_ms": 196.0237080056686,
+      "asr_history_ms": 116.81740100175375
+    },
+    "train_1422": {
+      "final_transcript": "HẾT THUỐC DẠ DÀY LÚC NÃY ĂN THÊM LỘN RỒI XÓA ĐI EM THAY BẰNG THUỐC DỊ DỊ ỨNG TRONG ĐƠN ĐÚNG GIỜ BÁC SĨ GHI NHA",
+      "history_transcripts": {
+        "4": "RỒI THÊM LUÔN CÁI THUỐC DẠ DÀY BẢY GIỜ SÁNG",
+        "6": "TÁM GIỜ TỐI NAY NHẮC DẮT AIRDER THÊM HỘP KHẨU TRANG KHẨU TRANG NHA",
+        "8": "TUẦN NÀY TASKSK NÀO CỦA ANH SẮP TỚI DEADLIAD VẬY EM"
+      },
+      "audio_sha256": "a7df2c57b67821b74106e8e032860a1fc943d3e6f47ef19a6bdbddd95af7bc52",
+      "asr_final_ms": 166.2484240005142,
+      "asr_history_ms": 249.66195599699859
+    },
+    "train_1434": {
+      "final_transcript": "GIỮ GIÙM CHỊ CHIẾC XE THỂ THAO ĐÓ NHA VỚI LÔ THE MOMBERY RENDICDLUB DÙ BẢN ĐỒ TÊN LÀ QUÁN BRANDY",
+      "history_transcripts": {
+        "0": "Ờ EM KIẾM GIÙM CHỊ CÁI QUÁN MAIL BRANDER GÌ ĐÓ QUÁN QUÁN BRAND Á CHỊ KHÔNG NHỚ TÊN ĐỦ",
+        "2": "CÁI TRẠM GẦN QUÁN RINK ĐÓ CÒN XE ĐẠP TRỐNG KHÔNG EM"
+      },
+      "audio_sha256": "d7a8d356733e6349b7beea440d4846b216a180ad8aa8700503166d2485d0ebdb",
+      "asr_final_ms": 127.18153199966764,
+      "asr_history_ms": 153.82081900315825
+    },
+    "train_1449": {
+      "final_transcript": "LỚP ANH DÀI NHÒA ĐI ĐÓN TRAIVIN BẮC CÓ CÁI MÁY HẸN CHẠY DỰ DỮ SAU ĐÓ CHẠY SAO GIỜ ĐÓ EM DỪNG GIÙM ANH NGAY",
+      "history_transcripts": {
+        "0": "SÁNG NAY ANH CÓ HẸN ĐÓNG KHÁCH MUA KHÔNG EM MẤY GIỜ ĐÓ",
+        "2": "TỪ NHÀ NHỜ NHÀ RA ROAD RAO HUẾ H HUẾẾ VỚI VỚI ROA SÂN BAY PHÚ BÈ CHẠY XE MẤT HÚT LAO EM"
+      },
+      "audio_sha256": "979ff83c47227296ed743372a33c7907de0776ed42445a0fa894e1b8b08b49cb",
+      "asr_final_ms": 106.40422599681187,
+      "asr_history_ms": 123.30863399984082
+    },
+    "train_1452": {
+      "final_transcript": "HÔM NAY TỚ NAY TỚ ĐI XE BỐN CHỖ LÊN CHÙA LÀNG XEM NHÓM ĐÈN MÔ CÓ TÁM MƯƠI NGHÌN RẺ GAME RỒI VỀ PHÒNG RỒI NHA",
+      "history_transcripts": {},
+      "audio_sha256": "c7030ffe43a64645d64001a01f7ab6c979df4bf51b47b434b9b2dc79a6f88f23",
+      "asr_final_ms": 133.2517819973873,
+      "asr_history_ms": 0.0
+    },
+    "train_1464": {
+      "final_transcript": "MAI MÀ MƯA THÌ CON NHẮN NHẮN BÊN MENTAILER GIÙM CÔ LÀ TRỜI QUA SÁNG THỨ SÁU MỚI GIAO HÈ NHA KHÔNG MƯA THÌ THÔI",
+      "history_transcripts": {
+        "0": "CON COI GIÙM CÔ HỒI ĐÊM CAMERA Ở NHÀ CÓ BÁO GÌ LẠ KHÔNG CON",
+        "2": "CÁI BÁO KHẾẾM LÀ CÔ ĐỐT NHANG CUỐNG ĐÓ CON ĐÁNH DẤU ĐỂ XEM GIÙM CÔ NHA"
+      },
+      "audio_sha256": "e79bae9c859ba26b9b3d70b8d23a73dfe3c30d9a6b6d376003c0bc53569d1e98",
+      "asr_final_ms": 153.55193900177255,
+      "asr_history_ms": 196.80697700096061
+    },
+    "train_1487": {
+      "final_transcript": "THẾ THÌ TÔI NHẦM TÊN RỒI GÓI CỦA OLIVIAR PRO GIÚP TÔI VỚI HỦY LUÔN CÁI GÓI NĂM TRĂM NGHÌN ẤY ĐI",
+      "history_transcripts": {
+        "0": "NÀY XEM GIÚP TÔI MẤY CÁI GÓI THÁNG NÀO CŨNG TRỪ TIỀN Ý",
+        "2": "Ồ THẾ ƠI CHO CÔ OLYVIAR PRAMARNING GIÚP TÔI CÁI",
+        "4": "ƠI SAO NGƯỜI TA BÁO BAO KHÔNG BIẾT BÉ BÓNG LÀ AI NHỈ"
+      },
+      "audio_sha256": "ecaca2ed7f0bb7a0514326b80f06e4f2787442c2fae3c0c80e25769e1a914eae",
+      "asr_final_ms": 141.8029749984271,
+      "asr_history_ms": 253.77108000247972
+    },
+    "train_1491": {
+      "final_transcript": "ANH PHẢI CHẠY ĐI GẶP KHÁCH EM DÒ NỐT GIÙM ANH MẤY VÉ VẾ VÉT CHƯA DÒ NHA CHỪA CÁI VÉ VÍ ĐÃ CHO VIA RA",
+      "history_transcripts": {
+        "2": "CÁI BÉ BÉT THỨ NHÌ TRONG ĐÓ ANH TẶNG V RỒI GHI THÊM VÔ GIÙM ANH",
+        "4": "DẠ THỬ VÉA ĐỒNG NAI ĐẦU TIÊN COI KÊNH TRUYỀN THÔNG KHÔNG EM",
+        "6": "TRỜI ĐẤT GHI LUÔN VÔ GHI CHÚ LÀ VÉ ĐÓ TRÚNG GIẢI NHẤT NHA"
+      },
+      "audio_sha256": "60bb42439996db78bf1c7cf264283f9cbe00f078f0b6092cf36179bb350458b1",
+      "asr_final_ms": 141.4829240020481,
+      "asr_history_ms": 227.62683600740274
+    },
+    "train_1506": {
+      "final_transcript": "EM GIỮ GIÚP CHỊ CUỐN SÁCHẾM SỐ CỦA TIMPAKER RỒI NHẮN ANH HÙNG CHIỀU NAY GHÉ THƯ VIỆN LẤY NHÉ",
+      "history_transcripts": {
+        "0": "CÔ MAI SÁNG NAY NHẮN GÌ CHO CHỊ",
+        "2": "THƯ VIỆN CÓ SÁCH CỦA TOMES PAGER KHÔNG",
+        "4": "THẾ TOME PEKER THÌ SAO CHÁU THÍCH ÔNG NÀY"
+      },
+      "audio_sha256": "c850af12547f2f9adf9d9dd21c062c46f22a06d6ac6a194e96fbb0a2623a57de",
+      "asr_final_ms": 104.2134730014368,
+      "asr_history_ms": 165.52837099152384
+    },
+    "train_1515": {
+      "final_transcript": "CÁI VÉ VÉ CHUYẾN TỐI EM VỪA ĐỌC NAT THAN READ MUA GIÙM ANH RỒI EM VIỆN VÍ TRẢ LẠI ĐÚNG TIỀN VÉ VÍ CHO ÔNG RỚ ÔNG LỚ NHAM",
+      "history_transcripts": {
+        "0": "EM COI GIÙM ANH NGÀY HAI THÁNG MỘT CÓ CHUYẾN MUA TỪ HUẾ VÔ CẦN THƠ KHÔNG ANH ĐI VỚI KHÁCH"
+      },
+      "audio_sha256": "277ebe91045382400d73bfb82b3cbad5512dc2074b2ab8b288b13561bda9bfec",
+      "asr_final_ms": 150.0056750010117,
+      "asr_history_ms": 110.66919699806022
+    },
+    "train_1517": {
+      "final_transcript": "MỞ CÁI CÂY SỐ SPRING REVIEW COI CẢ NHÓM MẤY NGƯỜI RỒI THÊM ĐÚNG NHIÊU LÁ CHAI NƯỚC SUỐI PHÔI DANH SÁCH ĐI CHỢ NHA",
+      "history_transcripts": {},
+      "audio_sha256": "ca483f5f711d36e076abbb15632a568453e86f47f901e390e584b49bdfec4e74",
+      "asr_final_ms": 114.0418770010001,
+      "asr_history_ms": 0.0
+    },
+    "train_1534": {
+      "final_transcript": "KHÓA HỌP LỄ TÂN OMSTAYTE NGHE NGHE EM MAI HUẾ HẬU HUẾ HUẾ MƯA THÌ XẾP BẢY GIỜ TỐI KHÔNG THÌ CHÍN GIỜ",
+      "history_transcripts": {
+        "0": "XẾP CHO ANH MỘT BUỔI HỌC TIẾNG ANH TỐI MAI"
+      },
+      "audio_sha256": "80021ec2a5fd57c5add55715cd20b1ac253f689f162d8155133e4263fed6ee77",
+      "asr_final_ms": 81.62895799614489,
+      "asr_history_ms": 39.07515000173589
+    },
+    "train_1537": {
+      "final_transcript": "RỒI DÒ GIÙM ANH TỜ VÉT SỐ RIAAN PHO HAI MƯƠI TÁM ĐÀI ĐÀI VỚI NGÀY XỬA LÀ HÔM MÌNH ĐI CÔNG TÁC VỚI ANH ĐÓ",
+      "history_transcripts": {
+        "0": "Ờ MÌNH CÓ CÁI NHẮC NÀO VỀ VẾ SỐ KHÔNG TA",
+        "2": "CHECK GIÙM MẤY CHUYẾN CÔNG TÁC TỪ ĐẦU THÁNG TỚI GIỜ LÀ NGÀY NÀO Ở ĐÂU",
+        "4": "OK CÒN SÁNG MAI MẤY GIỜ CÁC BÁO ĐÓ THỨC"
+      },
+      "audio_sha256": "290e414bd89a4b2d21ff7d8bb0640cf917d2595c82e90703c37e491fd1f2e535",
+      "asr_final_ms": 124.92418300098507,
+      "asr_history_ms": 181.90192899783142
+    },
+    "train_1559": {
+      "final_transcript": "LƯU CHỖ ANDOS TEST HẸN VÔ BẢN ĐỒ DÙNG CHỊ ĐẶT TÊN GẶP ĐỐI TÁC THỨ SÁU NGHE",
+      "history_transcripts": {
+        "0": "EM CÓ GIÙM CHỊ HAI CÁI EMAIL MỚI CỦA MẤY ÔNG ĐỐI TÁC HỌ HẸN CHỊ Ở MÔ RỬA",
+        "2": "Ờ CÒN ĐIỆN THOẠI NHÀ MÌNH THÁNG NI XÀI HẾT BAO NHIÊU RỒI RỒI EM"
+      },
+      "audio_sha256": "192bc8874047d27676af8d9e42c3c21422cf39c3710a4bb156f1ba00f4c27703",
+      "asr_final_ms": 98.80452299694298,
+      "asr_history_ms": 231.39305100630736
+    },
+    "train_1572": {
+      "final_transcript": "HỘP TRÀ VISA SAMA TẶNG ẤY TỚ VỚI TRANG PHÁT MẤT BỐN GÓI RỒI TRỪ TRONG KHO ĐỒ ĂN HỘ TỚ NHA",
+      "history_transcripts": {
+        "0": "NHẮC NHẮC TỚI TÁM GIỜ RƯỠI TỐI NAY NHẮN TIN CẢM ƠN VIR SAMA VÌ HỘP TRÀ MALASANA NHÉ NHÉ NHÉ",
+        "2": "THẾ RỒI TÚI LẠC TRONG DANH SÁCH ĐI SẼ XÓA LUÔN ĐI NHA KHỎI ĐI MUA NỮA"
+      },
+      "audio_sha256": "95a050530b7a6f551ffd233b71dc19551dc2520decc581387281f35bb459ad5c",
+      "asr_final_ms": 133.15078400046332,
+      "asr_history_ms": 281.462612998439
+    },
+    "train_1585": {
+      "final_transcript": "ĐƠN ĐÓ SẼ RA TRẢ RẺ TRẢ GIÙM RỒI EM CHIA CHO NĂM NGƯỜI COI MỖI PHẦN BAO NHIÊU RỒI CHUYỆN QUÝ TRẢ SẼ RA PHẦN CỦA CHỊ HIỀN",
+      "history_transcripts": {
+        "0": "CHỊ ƠI ƠI ĐƠN PIZER CỦA CHỊ GỌI CHO TEAM Ở CÔNG TY HẾT BAO NHIÊU RỨA"
+      },
+      "audio_sha256": "439f7578781f2d5945135ac0d7b3608902f4cdbb4a4169f375e4949a58160ed2",
+      "asr_final_ms": 188.9102360000834,
+      "asr_history_ms": 119.17252500279574
+    },
+    "train_1598": {
+      "final_transcript": "KHOẢNG EVERGRIN FOOD CHUYỂN SÁNG NAY Á EM GỬI TIẾT KIỆM HẾT GIÙM ANH ĐI EM",
+      "history_transcripts": {
+        "14": "CÒN CÁI QUẠT QUẠT EM MẤY ĐOẠN NÀO ĐANG CHẠY KHÔNG EM",
+        "16": "SÁNG NAY REVIEW VỚI KHÁCH CĂNG QUÁ TRỜI",
+        "18": "Ừ CẢM ƠN EM NHA"
+      },
+      "audio_sha256": "21fea9d33d6916275d1094c76f095bc5b039dea7f85b881e9dd0bc06d68bd91e",
+      "asr_final_ms": 129.51843599876156,
+      "asr_history_ms": 134.64593299431726
+    },
+    "train_1604": {
+      "final_transcript": "EM COI TRỜI NGOÀI VỰA GIỜ SAO KHÔNG MUA THÌ NHẮN PARKARKERNER CAREVINTAS CỨ CHO XE QUA LẤY XÀI TỐI NAY HEN",
+      "history_transcripts": {
+        "16": "ĐỔI CÁI VOUCHER HAI TRĂM NGHÌN VÉ VỚI NỘI ĐỊA ĐI EM",
+        "18": "VÍ ĐIỆN TỬ TÔI CÒN BAO NHIÊU TIỀN",
+        "20": "CHIỀU NAY BÁN HẾT BỐN TẤN XOÀI XOÀI MỆ MỆT MÀ VUI GHEN"
+      },
+      "audio_sha256": "ada21c52af913ce0de4af59d425b4c3c939b81588e24f596b622d3145333a020",
+      "asr_final_ms": 126.80183399788802,
+      "asr_history_ms": 108.17656799190445
+    },
+    "train_1607": {
+      "final_transcript": "NHẮN TIN CHO EVERGRAND FOX GIÙM TÔI MAI MAI BẢY GIỜ GIAO BA TẠ BƯỞI ĐỪNG GỌI ĐIỆN NGHEN NÈ BÊN ĐÓ ĐANG HỌP Á",
+      "history_transcripts": {
+        "14": "BÊN TRÀ SỮA CÓ NƯỚC GÌ",
+        "16": "MỘT LY TRÀ NÀO",
+        "18": "HAI ĐƠN ĐÓ ĐẠT ĐƯỢC CHƯA EM"
+      },
+      "audio_sha256": "2d96668bb766eb02f9ddb6398e6eba0985b2e70cd756b8a9b66b3fb652a7ce1f",
+      "asr_final_ms": 97.99560499959625,
+      "asr_history_ms": 84.98508299817331
+    },
+    "train_1610": {
+      "final_transcript": "TRẢ TIỀN ĐIỆN ĐI VÍ ĐỦ THÌ THI XE VÍ KHÔNG THÌ TRẢ NGÂN HÀNG CHO KHỎI TOP UP RỒI BẬT TỰ ĐỘNG THANH TOÁN LUÔN",
+      "history_transcripts": {
+        "12": "QUẠT PHÒNG LÀM VIỆC BẬC SỐ BA",
+        "14": "Ừ GẦN BẾN THÀNH THANH CÓ XE ĐẠP ĐIỆN KHÔNG",
+        "16": "GIỮ CHIẾC XE ĐIỆN ĐÓ CHO TÔI"
+      },
+      "audio_sha256": "f90beae73b80d74d1cf28d7823cb08dae6a26515f77eaac073eacac150cd5199",
+      "asr_final_ms": 99.61309799837181,
+      "asr_history_ms": 200.84888301062165
+    },
+    "train_1618": {
+      "final_transcript": "ANH ĐI CHẠY XE PHÔ ĐÂY KHÓA HẾT CỬA LẠI GẦN GIÙM CHE CHECK COI CỬA NÀO ĐỂ EM BÁO MỞ THỊ TRƯỜNG ĐÂU NHA",
+      "history_transcripts": {
+        "16": "GIỜ CÓ MẤY CÁI BÁO BÁO THỨC RỒI EM",
+        "18": "CÁI BA GIỜ GIỜ QUA BA RƯỠI ĐI NAY NAY THẰNG BI HỌC THÊM",
+        "20": "THÔI CÁT MƯỜI MỘT GIỜ XÓA LUÔN TRƯA NAY ĂN TRỄ"
+      },
+      "audio_sha256": "9a5a807ab59b41c768571e429ed48ad3b28d4fee3595929826a00da2b9684387",
+      "asr_final_ms": 89.43998900213046,
+      "asr_history_ms": 178.65935199370142
+    },
+    "train_1622": {
+      "final_transcript": "TIỀN VÉ VỚI CHUYỂN ANH KHOE RỒI CÒN BÁT NƯỚC THÌ LẤY ĐIỂM RẠP PHIM ĐỔI MỘT PHẦN LUÔN NHA",
+      "history_transcripts": {
+        "16": "CÓ GANBO NÓI VỀ KHOA HỌC KHÔNG EM",
+        "18": "CHA TẬP LỖ ĐEN LÈ GÌ VÔ HÀNG CHỜ NỮA",
+        "20": "CHO CHỊ LÁI XE VỀ MỞ VÔ ORBO DẠ"
+      },
+      "audio_sha256": "32d3e9519f428cb5380eb2bff15c37a92b488dccce0be1a0a417d7468e36099a",
+      "asr_final_ms": 74.96306800021557,
+      "asr_history_ms": 160.12398599559674
+    },
+    "train_1631": {
+      "final_transcript": "VIỆC LAU NHÀ LÚC SÁNG EM BẢO CHƯA AI NHẬN SAO CHO MẸ NHÉ VỚI THÊM LỊCH CHECKING KHÁCH SẠN HAI GIỜ CHIỀU MAI",
+      "history_transcripts": {
+        "12": "CÔ ẤY ĐỔI SỐ RỒI SỬA GIÚP CHỊ THÀNH KHÔNG CHÍN TÁM MỘT NĂM NĂM HAI BẢY BỐN SÁU MỘT",
+        "14": "CÒN SỐ ANH TUẤN NHÀ CHỊ LÀ GÌ NHỈ",
+        "16": "CẢM ƠN EM NHÉ SÁNG NAY EM LÀM VIỆC NHANH GHÊ"
+      },
+      "audio_sha256": "f5ef9261d7f12c4f517e40fb743bdddf63b22edbba13b24fc552596f308cc948",
+      "asr_final_ms": 99.7006089964998,
+      "asr_history_ms": 158.1110110055306
+    },
+    "train_1638": {
+      "final_transcript": "CON KIẾM GIÙM CÔ CÔNG THỨC CANH CHUA CÁ LÓC TÔI NHẮC NHẮC CÔ SÁU GIỜ SÁNG MAI ĐI CHỢ MUA CÁ LÓC NHA",
+      "history_transcripts": {
+        "14": "BẢO HIỂM XE MÁY CHÚ NĂM GIA HẠN RỒI GẠCH LUÔN CON",
+        "16": "THÊM VIỆC KIỂM HÀNG TỒN KHO CHÍN GIỜ SÁNG THỨ SÁU QUAN TRỌNG ĐÓ",
+        "18": "GIỜ CÒN MẤY VIỆC ĐỌC LẠI CHO CÔ NGHE COI"
+      },
+      "audio_sha256": "6e3d9202772b698150ffaf25b5ec512d6466502f611f0b063a2601170a774d04",
+      "asr_final_ms": 98.47363200242398,
+      "asr_history_ms": 161.49097800371237
+    },
+    "train_1641": {
+      "final_transcript": "CHIỀU NĂM BA GIỜ CHIỀU ANH CÓ LỊCH GÌ CHƯA NẾU SỐNG THÌ HẸN EM HẸN HẮTH GIỜ ĐÓ KHÔNG THÌ ĐÃ BỐN GIỜ NHA",
+      "history_transcripts": {
+        "14": "OK ĐÁNH DẤU ĐỂ XEM CÁI BÁOU NGƯỜI LẺ ĐÓ ĐI",
+        "16": "TỐI NAY BẬT BẬC QUÂN CHẾ ĐỘ Ở NHÀ NHÉ TRỐNG LUÔN",
+        "18": "HÔM NAY CHỢ DEADLINE CẢ NGÀY MỆT MUỐN XỈU LUÔN EM"
+      },
+      "audio_sha256": "40642fe80a17c8d862cffe8082c10ecbab8b23d37a57216cd31e2f9c16039b32",
+      "asr_final_ms": 84.3871510005556,
+      "asr_history_ms": 156.05520700773923
+    },
+    "train_1653": {
+      "final_transcript": "CHIỀU NAY TỚ NAY TỚ TỚ PHẢI ĐI PHỎNG VẤN Ở NISURAL LASS NÊN VIỆC ĐI CHỢ RAU CHO MẸ GIÚP TỚ NHÉ",
+      "history_transcripts": {
+        "18": "SÁNG MAI BẢY GIỜ TỚ CẦN XE MÁY TỪ KÝ TÚC XÁ LÊN TRƯỜNG GIÁ BAO NHIÊU",
+        "20": "OK ĐẶT LUÔN ĐI",
+        "22": "KIỂM TRA LẠI GIÚP TỚ CÁI XE ĐI SINH NHẬT TỐI NAY"
+      },
+      "audio_sha256": "b357d2e660f372bc1cfd326126df0b1755b5a5e7bdfb27a7a0e6d4f032fc427f",
+      "asr_final_ms": 137.16678800119553,
+      "asr_history_ms": 266.62956500513246
+    },
+    "train_1667": {
+      "final_transcript": "ỪM CHORGA CHÍN NGHÌN BƯỚC MỘT NGÀY THÔI NHÉ VỚI BẢY GIỜ TỐI NAY NHẮC CHỊ ĐI BỘ CHO ĐỦ",
+      "history_transcripts": {
+        "14": "VỚI CẢ TÁM GIỜ TỐI NHẮC CHỊ GỌI CHO MẸ CHỒNG NHA",
+        "16": "CHIỀU CHỦ NHẬT MÀ BUỒN NGỦ QUÁ EM À",
+        "18": "Ừ NHỈ MÀ MỤC TIÊU MƯỜI NGHÌN BƯỚC KHÓ QUÁ À ĐỔI GIÚP CHỊ CON SỐ KHÁC NHÉ NHÉ"
+      },
+      "audio_sha256": "b4e157f74be5852dcb66dde0f14ecc14bf04bf61c35a7da2e2b0421fdd16a88d",
+      "asr_final_ms": 134.02300300367642,
+      "asr_history_ms": 271.0470219972194
+    },
+    "train_1677": {
+      "final_transcript": "SÁNG NAY TÔI ĐỌC NHẦM SỐ CHỖ CHỢ BÚT TRÊN PHÒNG TAM ĐẢO ĐUÔI LÀ SÁU TÁM CHỨ KHÔNG PHẢI GỌI TÁM SÁU GỌI LẠI CHO TÔI",
+      "history_transcripts": {
+        "16": "THỨ SÁU NÀY THÌ SAO",
+        "18": "CÒN THỨ BẢY TÔI TÍNH CHO CẢ NHÀ ĐI CHƠI XA",
+        "20": "NẮNG THẾ THÌ CÓ PHẢI MÁY ÁO KHOÁC KHÔNG"
+      },
+      "audio_sha256": "438159d8487fd16fdd79910e23627d310f6005f5277ee8779c070d9c6b18697a",
+      "asr_final_ms": 118.17825100297341,
+      "asr_history_ms": 157.83473199553555
+    },
+    "train_1691": {
+      "final_transcript": "KHOA NHIẾP ẢNH ĐIỆN THOẠI CHO ĐÓNG TRƯỚC MỘT NỬA EM TRẢ NỬA HỌC PHÍ ĐÓ GIÚP CHỊ NHÉ",
+      "history_transcripts": {
+        "12": "EM TRẢ TIỀN ĐIỆN QUA NGÂN HÀNG GIÚP CHỊ NHÉ",
+        "14": "TRƯA NAY ĂN GÌ CHO NHANH NHỈ CHỊ LƯỜI NẤU QUÁ",
+        "16": "Ừ THÔI CHỊ NẤU MÌ RỒI VẬY EM CẢM ƠN EM NHÉ"
+      },
+      "audio_sha256": "cb97ffa856e28c2d81c0312132722d4e146063d141333902c43113812169eb08",
+      "asr_final_ms": 121.52713000250515,
+      "asr_history_ms": 187.87158299528528
+    },
+    "train_1703": {
+      "final_transcript": "UỐNG THUỐCRIL ÁP HỒI BẢY GIỜ SÁNG RỒI GHI LẠI DÙM VỚI NHẮC TÔI MƯỜI GIỜ TỐI CÓ KHÁCH CHẮC Y NHIÊN NHƯ EM",
+      "history_transcripts": {
+        "12": "TÌM GIÙM GIÙM TÔI QUÁN QUÁN BÚN BÒ GẦN CHỢ ĐÔNG BA ĐỂ GIỚI THIỆU KHÁCH",
+        "14": "QUÁN NỚ VÔ BẢN ĐỒ ĐẶT TÊN LÀ QUÁN BÚN CHO KHÁCH",
+        "16": "SÁNG NAY MƯA LÂM RÂUM BUỒNGHÊN THÌ"
+      },
+      "audio_sha256": "b5af3b15567afeaf5095c6d824b69f34576b2894f8f1f7898d225fdbc68bc861",
+      "asr_final_ms": 128.39964200247778,
+      "asr_history_ms": 182.70264899911126
+    },
+    "train_1716": {
+      "final_transcript": "VIỆC HẸN FILECO SECURITY SỬA CHUNG CỬA LÀ AI LO RỨA EM VỚI NHẮC DẮT EM CHÍN GIỜ TỐI ĐI RỬA BÁT BÁT NHA",
+      "history_transcripts": {
+        "14": "CÒN CÁI TAI NGHE NGHE THÌ ĐANG Ở MÔ RỒI EM",
+        "16": "MAI EM HỌC CẢ GAN NGÀY HẸN GIAO TAI NGHE NGHE LIKE SÁU GIỜ CHIỀU MAI GIÙM EM",
+        "18": "VỚI HÀNG BƯU TÁ TỚI MƯỜI BẢY NGUYỄN HUỆ LẤY HÀNG GỬI ĐI NGÀY THỨ SÁU NHA"
+      },
+      "audio_sha256": "5eed8777bc966db7ff2c4d2941a3e217cccb15b18c4a582fd79953a987e4042f",
+      "asr_final_ms": 141.99498999369098,
+      "asr_history_ms": 300.6782009906601
+    },
+    "train_1730": {
+      "final_transcript": "THÊM NƯỚC SUỐI VỚI DANH DANH SÁCH ĐI CHỢ GIÙM CÔ ĐÚNG SỐ THÙNG CÔ NHẮC GỌI ANH LỘC LẤY HỒI NÃY NHA NHA",
+      "history_transcripts": {
+        "14": "CÒN THỨ NĂM THÌ SAO",
+        "16": "TRƯA RỒI MÀ MƯA KHÁCH VẮNG HOE CON ƠI",
+        "18": "Ờ CẢM ƠN CON NHA"
+      },
+      "audio_sha256": "18b402201c7b5ca9d52a2bd5305034d82c85c015bfc2a9cde082b083d9b7f724",
+      "asr_final_ms": 127.86935500480467,
+      "asr_history_ms": 130.6522820086684
+    },
+    "train_1738": {
+      "final_transcript": "CÁI GÓP Ý CỦA CÔ HẠNH MÌNH NHẮN GÌ HỒI SÁNG GHI LUÔN VÔ GHI CHÚ PHÍAEDBACK GIÙM MÌNH NGHE",
+      "history_transcripts": {
+        "12": "CHO HẮN HÚT PHÒNG KHÁCH VBS",
+        "14": "HẮN ĐANG CHẠY TỚI MÔ RỒI",
+        "16": "THÔI DỪNG LẠI CHO VIỆC SẠC ĐI"
+      },
+      "audio_sha256": "b32dc5784481215dffc1fcf00a3687418e2e28bb82defdd62ea5838146adb037",
+      "asr_final_ms": 81.60431199939921,
+      "asr_history_ms": 114.00429300556425
+    }
+  }
+}

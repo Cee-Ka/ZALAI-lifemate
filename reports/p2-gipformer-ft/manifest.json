@@ -1,0 +1,14 @@
+{
+  "dataset_name": "Gipformer P2 Normalized Semantic Dataset",
+  "source_train_sha256": "e89a13ec8a34271064c505855b519bd666d398f9ea7e3f6db491d86981188ceb",
+  "source_val_sha256": "d204e9ba2b8e43201f62dad6f4cea97fe6b49d0793d4dcf2be70fc25fcb9757f",
+  "train_samples": 1211,
+  "validation_samples": 134,
+  "train_utterances": 3946,
+  "validation_utterances": 453,
+  "train_tokens": 67898,
+  "validation_tokens": 7812,
+  "unk_count": 0,
+  "train_sha256": "20d88e7cd280d7dbe007d61adb523c7f49c5e2d2e4fd6b5079f59f6a50c6d3b5",
+  "validation_sha256": "bde4c2af5953bb3bbd83efc0c5415f733e33115cf05f52a545dbb43c0c33c06a"
+}

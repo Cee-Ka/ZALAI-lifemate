@@ -1,0 +1,13 @@
+{
+  "execution_target": "CPU (Offline ONNX Runtime)",
+  "num_threads": 4,
+  "os": "linux",
+  "python_version": "3.11.17 (main, Oct  3 2026, 01:05:36) [Clang 22.1.3 ]",
+  "gpu_guard": {
+    "gpu_used": false,
+    "competing_job_protected": "reports/submission-checkpoint89/local/",
+    "gpu_allocated_for_asr": 0
+  },
+  "peak_rss_mb": 608.23828125,
+  "timestamp": "2026-11-10T07:32:52+0700"
+}

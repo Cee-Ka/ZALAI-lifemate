@@ -1,0 +1,165 @@
+{
+  "dataset": {
+    "val_path": "data/val.jsonl",
+    "val_sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd",
+    "num_samples": 200,
+    "num_history_entries": 280,
+    "total_utterances": 480
+  },
+  "medium_control": {
+    "wer_final": 0.20970738504412448,
+    "cer_final": 0.11446715406371738,
+    "wer_history": 0.26240674667531627,
+    "cer_history": 0.12892436335993918,
+    "wer_overall": 0.23169576397347408,
+    "cer_overall": 0.12043017495453691,
+    "num_utterances": 480,
+    "source_cache_sha256": "94d889a525d9debbca025a8051fe3ee487b6c16840018d43b9d6a078bdaddd2d"
+  },
+  "gipformer_fp32": {
+    "wer_final": 0.26242452392011145,
+    "cer_final": 0.12423288329153104,
+    "wer_history": 0.25332468374959455,
+    "cer_history": 0.1112124667426834,
+    "wer_overall": 0.2586276898091758,
+    "cer_overall": 0.1188624819715307,
+    "total_audio_s": 2513.898875,
+    "total_latency_s": 48.794724006984325,
+    "rtf": 0.019409978854851243,
+    "init_time_s": 0.5882864070008509,
+    "latency_p50_s": 0.09088380199682433,
+    "latency_p95_s": 0.18592399099725299,
+    "latency_max_s": 0.4393047990015475,
+    "num_utterances": 480,
+    "peak_rss_mb": 608.23828125
+  },
+  "gipformer_int8": {
+    "wer_final": 0.30910357640501623,
+    "cer_final": 0.16340252948396392,
+    "wer_history": 0.3175478430100551,
+    "cer_history": 0.16282782212086658,
+    "wer_overall": 0.31262687779131143,
+    "cer_overall": 0.16316548567128614,
+    "total_audio_s": 2513.898875,
+    "total_latency_s": 41.83220039794105,
+    "rtf": 0.016640367205678092,
+    "init_time_s": 0.6685967590019573,
+    "latency_p50_s": 0.0764838739996776,
+    "latency_p95_s": 0.17093072100396967,
+    "latency_max_s": 0.3643743939974229,
+    "num_utterances": 480,
+    "peak_rss_mb": 608.23828125
+  },
+  "caches": {
+    "fp32": {
+      "path": "reports/p2-gipformer-ft/benchmark_val/fp32-cache.json",
+      "sha256": "521f40da22913e4ad3e3d0744de447d575841935aff0c5e4eaa7569381f3c070"
+    },
+    "int8": {
+      "path": "reports/p2-gipformer-ft/benchmark_val/int8-cache.json",
+      "sha256": "69b522f21130e5db7e1ea93e3627fb57209e9ef9c9699aa177a80117d618baf2"
+    }
+  },
+  "sample_divergences_top10": [
+    {
+      "id": "train_0006",
+      "gold": "Nếu giá mua vào vàng SJC hôm nay dưới 123 triệu thì 9 giờ sáng mai nhắc tôi đi mua nhé.",
+      "gipformer_fp32": "NẾU GIÁ THU MUA VÀO VÀNG SJC HÔM NAY DƯỚI MỘT TRĂM HAI MƯƠI BA TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI MUA NHÉ",
+      "gipformer_int8": "NẾU GIÁ THU MUA VÀO VÀNG SJC HÔM NAY DƯỚI MỘT TRĂM HAI MƯƠI BA TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI MUA NHÉ",
+      "medium_control": "Điều giá thu mua vào vạng stc hôm nay dưới 123 triệu thì tính cho sáng mai nhắc tôi đi mua nhé.",
+      "wer_fp32": 0.38095238095238093,
+      "wer_int8": 0.38095238095238093,
+      "wer_med": 0.2857142857142857
+    },
+    {
+      "id": "train_0035",
+      "gold": "Bạn ơi, tắt đèn phòng khách giúp tôi nhé.",
+      "gipformer_fp32": "BÀ NƯỚ THẮP ĐÈN PHÒNG KHÁCH GIÚP TÔI NHẸ",
+      "gipformer_int8": "BÀ LƯỚI ẤY THẮP ĐÈN PHÒNG KHÁCH GIÚP TÔI TỐI NHẸ NHÉ",
+      "medium_control": "Bạn ơi tắt đèn phòng khách giúp tôi nhé.",
+      "wer_fp32": 0.4444444444444444,
+      "wer_int8": 0.7777777777777778,
+      "wer_med": 0.1111111111111111
+    },
+    {
+      "id": "train_0062",
+      "gold": "Nhắn qua Zalo cho Minh là đến rồi thì gọi tôi nhé.",
+      "gipformer_fp32": "NHẮN QUA ZALO CHAM LÀ ĐẾN RỒI THÌ GỌI TÔI NHÉ",
+      "gipformer_int8": "NHẮN QUA ZALO CHAMIN LÀ ĐẾN RỒI THÌ GỌI TÔI NHÉ",
+      "medium_control": "Nhắn qua Zalo Charmin là đến rồi, thì gọi tôi nhé.",
+      "wer_fp32": 0.25,
+      "wer_int8": 0.25,
+      "wer_med": 0.25
+    },
+    {
+      "id": "train_0064",
+      "gold": "Ơi, giúp tôi thanh toán tiền điện bằng ví nhé, à mà ví không đủ thì trừ qua ngân hàng giùm luôn nha.",
+      "gipformer_fp32": "ƠI GIÚP TÔI THANH TOÁN TIỀN ĐIỆN BẰNG VÍ NHÉ À MÀ VÍ KHÔNG ĐỦ THÌ RỜI QUA NGÂN HÀNG GIÙM LUÔN NHA",
+      "gipformer_int8": "ƠI GIÚP TÔI THANH TOÁN TIỀN ĐIỆN BẰNG VÍ NHÉ À À MÀ VÍ KHÔNG ĐỦ THÌ TRỪ QUA NGÂN HÀNG DÙM LUÔN NHA",
+      "medium_control": "Ời, giúp tôi thanh toán tiền điện bằng ví nhé, à mà ví không đủ thì trừ quan ngân hàng giùm luôn nha.",
+      "wer_fp32": 0.17391304347826086,
+      "wer_int8": 0.21739130434782608,
+      "wer_med": 0.08695652173913043
+    },
+    {
+      "id": "train_0069",
+      "gold": "Tắt đèn phòng ngủ nhỏ giúp chị, rồi gửi tin nhắn cho Hương là nhớ mang hộ cái sạc nhé.",
+      "gipformer_fp32": "TẮT ĐÈN PHÒNG NGỦ NHỎ CHỊ VỚI RỒI GỬI CÁI TIN NHẮN CHO HƯƠNG LÀ NHỚ MANG HỘ GỤC SẠC NHÉ",
+      "gipformer_int8": "TẮT ĐÈN PHÒNG NGỦ NHỎ CHỈ VỚI VỚI RỒI GỬI CÁI TIN NHẮN CHO HƯƠNG LÀ NHỚ MANG HỘ CỤC GỤC SẠC NHA",
+      "medium_control": "Tắt đèn phòng ngủ nhỏ chị vội rồi gửi cái tin nhắn cho Hương là nhớ mang hộ gục sạc nghe.",
+      "wer_fp32": 0.25,
+      "wer_int8": 0.35,
+      "wer_med": 0.25
+    },
+    {
+      "id": "train_0070",
+      "gold": "Đặt xe bốn chỗ từ công ty tới chỗ hẹn cà phê với gia đình chiều nay, đón trước giờ hẹn nửa tiếng, nhắc tôi mang laptop trước lúc xe đón mười lăm phút.",
+      "gipformer_fp32": "ĐẶT XE BỐN CHỖ TỪ CÔNG TY TỚI CHỖ HẸN CÀ PHÊ VỚI GIA ĐÌNH CHIỀU NAY HOM TRƯỚC GIỜ NỬA TIẾNG NHẮC TÔI NÂNG NICK ĐÓP TRƯỚC LÚC XE ĐÓN MƯỜI LĂM PHÚT",
+      "gipformer_int8": "ĐẶT XE BỐN CHỖ TỪ CÔNG TY TỚI CHỖ HẸN CÀ PHÊ VỚI GIA ĐÌNH CHIỀU NAY TOÁN TRƯỚC GIỜ THÌ NỬA TIẾNG NHẮC D NHẮC TÔI NÂNG LỚPKTO ĐÓ RÁP TRƯỚC LÚC XE ĐÓN MƯỜI LĂM PHÚT",
+      "medium_control": "Đặt xe bốn chỗ từ công ty tới chỗ hẹn cà phê với gia đình chiều nay, tháng trước giờ nghỉ nửa tiếng, nhắc tôi nâng laptop trước lúc xe đón mười lăm phút.",
+      "wer_fp32": 0.23529411764705882,
+      "wer_int8": 0.3235294117647059,
+      "wer_med": 0.08823529411764706
+    },
+    {
+      "id": "train_0078",
+      "gold": "Tắt hết đèn tầng hai giúp tôi, trừ phòng nào đang chạy quạt thì cứ để đèn đó, rồi bật điều hoà phòng ngủ 25 độ.",
+      "gipformer_fp32": "TẮT HẾT ĐÈN PHÒNG GIAO GIÚP TÔI TRỪ PHÒNG NÀO ĐANG CHẠY QUẠT THÌ CỨ ĐỂ ĐÈN ĐÓ RỒI BẬT ĐÈN PHÒNG NGỦ HAI MƯƠI LĂM ĐƯỜNG",
+      "gipformer_int8": "TẮT HẾT ĐÈN PHÒNG GIAO NGAY GIÚP TÔI TRỪ PHÒNG NÀO ĐANG CHẠY QUẠT THÌ CỨ ĐỂ ĐÈN GÌ ĐÓ RỒI BẬT ĐÈN PHÒNG TRĂNG HAI MƯƠI LĂM ĐƯỜNG",
+      "medium_control": "Tắt hết đèn thả hai giúp tôi, thì phần nào đăng ký hoặc thì cứ để đèn đó, rồi bật đèn vào phòng ngủ cho nghe lần nữa.",
+      "wer_fp32": 0.38461538461538464,
+      "wer_int8": 0.5,
+      "wer_med": 0.46153846153846156
+    },
+    {
+      "id": "train_0097",
+      "gold": "Nhắc tôi uống thuốc lúc 8 giờ kém 15 tối mai với.",
+      "gipformer_fp32": "NHẮC TÔI UỐNG THUỐC LÚC TÁM GIỜ TỐI MƯỜI LĂM TỐI MAI ĐÚNG",
+      "gipformer_int8": "NHẮC NHẮC TÔI NHẮC TÔI UỐNG THUỐC LÚC TÁM GIỜ SÁNG MƯỜI LĂM TỐI MAI ĐÚNG KHÔNG",
+      "medium_control": "Nhắc tôi uống thuốc lúc tám vẹt đến mười lăm tối mai đúng không.",
+      "wer_fp32": 0.4166666666666667,
+      "wer_int8": 0.75,
+      "wer_med": 0.5833333333333334
+    },
+    {
+      "id": "train_0100",
+      "gold": "Tiền mạng tháng này trả bằng ví điện tử giúp chị, ví thiếu thì lấy ngân hàng, xong nhắn SMS cho Hương báo chị đóng rồi nhé.",
+      "gipformer_fp32": "TIỀN MẠNG THÁNG NI TRẢ BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ THIẾU THÌ LẤY NGÂN HÀNG XONG NHẮN SMS CHO HƯƠNG BÁO CHỊ ĐÓNG RỒI NGHE",
+      "gipformer_int8": "TIỀN MẠNG THÁNG NI EM TRẢ BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ THIẾU THÌ LẤY NGÂN HÀNG XONG NHẮN SMS CHO HƯƠNG BÁO CHỊ ĐÓNG RỒI NGHE",
+      "medium_control": "Tiền mạng tháng ni trả bằng ví điện tử giúp chị, ví thiếu thì lấy ngân hàng, xong nhắn SMS cho Hường, báo chị đóng rồi nghe.",
+      "wer_fp32": 0.14814814814814814,
+      "wer_int8": 0.18518518518518517,
+      "wer_med": 0.1111111111111111
+    },
+    {
+      "id": "train_0104",
+      "gold": "Trả hộ anh tất cả hoá đơn đến hạn trong 5 ngày tới qua ngân hàng, còn hoá đơn nào quá 500 nghìn thì khoan trả, để lại đã.",
+      "gipformer_fp32": "TRẢ HỘ ANH TẤT CẢ HÓA ĐƠN ĐẾN HẠN TRONG NĂM NGÀY TỚI QUA NGÂN HÀNG CÒN HÓA ĐƠN NÀO QUÁ NĂM TRĂM NGHÌN THÌ KHÔNG TRẢ ĐỂ LẠI ĐÃ",
+      "gipformer_int8": "TRẢ HỘ ANH TẤT CẢ HÓA ĐƠN ĐẾN HẠN TRONG NĂM NGÀY TỚI QUA NGÂN HÀNG CÒN HÓA ĐƠN NÀO QUÁ NĂM TRĂM NGHÌN THÌ KHÔNG TRẢ ĐỂ LẠI ĐÃ",
+      "medium_control": "Đã hộ anh tất cả hóa đơn đến hạn trong năm ngày tới qua ngân hàng, còn hóa đơn nào quá 500 nghìn thì không đưa, để lại đã.",
+      "wer_fp32": 0.3103448275862069,
+      "wer_int8": 0.3103448275862069,
+      "wer_med": 0.20689655172413793
+    }
+  ]
+}

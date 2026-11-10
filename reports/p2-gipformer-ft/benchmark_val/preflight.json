@@ -1,0 +1,274 @@
+{
+  "sample_ids": [
+    "train_0006",
+    "train_0069",
+    "train_0070",
+    "train_0097",
+    "train_0100"
+  ],
+  "num_threads": 4,
+  "models": {
+    "fp32": {
+      "init_time_s": 0.780963735000114,
+      "total_audio_s": 88.606,
+      "total_proc_s": 1.340130210002826,
+      "rtf": 0.015124598898526354,
+      "peak_rss_mb": 519.1015625,
+      "all_nonempty": true,
+      "samples": [
+        {
+          "id": "train_0006",
+          "gold_final": "Nếu giá mua vào vàng SJC hôm nay dưới 123 triệu thì 9 giờ sáng mai nhắc tôi đi mua nhé.",
+          "pred_final": "NẾU GIÁ THU MUA VÀO VÀNG SJC HÔM NAY DƯỚI MỘT TRĂM HAI MƯƠI BA TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI MUA NHÉ",
+          "final_latency_s": 0.14079186500021024,
+          "final_duration_s": 8.936,
+          "history": {},
+          "nonempty": true
+        },
+        {
+          "id": "train_0069",
+          "gold_final": "Tắt đèn phòng ngủ nhỏ giúp chị, rồi gửi tin nhắn cho Hương là nhớ mang hộ cái sạc nhé.",
+          "pred_final": "TẮT ĐÈN PHÒNG NGỦ NHỎ CHỊ VỚI RỒI GỬI CÁI TIN NHẮN CHO HƯƠNG LÀ NHỚ MANG HỘ GỤC SẠC NHÉ",
+          "final_latency_s": 0.112651431998529,
+          "final_duration_s": 7.7429375,
+          "history": {
+            "4": {
+              "gold": "Mở tivi lên kênh SCTV9 giúp chị.",
+              "pred": "MỞ CÁI TIVI LÊN KÊNH SCTV CHÍN GIÚP CHỊ",
+              "latency_s": 0.07390411600499647,
+              "duration_s": 5.077125
+            },
+            "6": {
+              "gold": "Đặt báo thức bảy giờ sáng mai nhé.",
+              "pred": "ĐẶT VÀO THỨC BẢY CHO SÁNG MAI NHÉ",
+              "latency_s": 0.05191691299842205,
+              "duration_s": 3.3018125
+            },
+            "8": {
+              "gold": "Cảm ơn em nhiều nha, giỏi lắm.",
+              "pred": "CẢM ƠN EM NHIỀU NGHE GIỎI LẮM",
+              "latency_s": 0.05338956400373718,
+              "duration_s": 3.3686875
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0070",
+          "gold_final": "Đặt xe bốn chỗ từ công ty tới chỗ hẹn cà phê với gia đình chiều nay, đón trước giờ hẹn nửa tiếng, nhắc tôi mang laptop trước lúc xe đón mười lăm phút.",
+          "pred_final": "ĐẶT XE BỐN CHỖ TỪ CÔNG TY TỚI CHỖ HẸN CÀ PHÊ VỚI GIA ĐÌNH CHIỀU NAY HOM TRƯỚC GIỜ NỬA TIẾNG NHẮC TÔI NÂNG NICK ĐÓP TRƯỚC LÚC XE ĐÓN MƯỜI LĂM PHÚT",
+          "final_latency_s": 0.16687991799699375,
+          "final_duration_s": 11.3443125,
+          "history": {
+            "0": {
+              "gold": "Tài khoản ngân hàng của tôi giờ còn được bao nhiêu nhỉ?",
+              "pred": "TÀI KHOẢN NGÂN HÀNG CỦA TÔI GIỜ CÒN ĐƯỢC BAO NHIÊU NỮA",
+              "latency_s": 0.05884069800231373,
+              "duration_s": 3.8026875
+            },
+            "2": {
+              "gold": "Chào buổi sáng nhé, dạo này vẫn khoẻ chứ?",
+              "pred": "CHÀO BÁC SĨ NHÉ NHÉ THẦY NHIỀU TRƯỚC",
+              "latency_s": 0.052369625998835545,
+              "duration_s": 3.347
+            },
+            "4": {
+              "gold": "Giá vàng SJC hôm nay thế nào rồi?",
+              "pred": "GIÁ VÀNG SJC HÔM NAY THẾ NÀO RỒI",
+              "latency_s": 0.05180526000185637,
+              "duration_s": 3.373
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0097",
+          "gold_final": "Nhắc tôi uống thuốc lúc 8 giờ kém 15 tối mai với.",
+          "pred_final": "NHẮC TÔI UỐNG THUỐC LÚC TÁM GIỜ TỐI MƯỜI LĂM TỐI MAI ĐÚNG",
+          "final_latency_s": 0.06586062199494336,
+          "final_duration_s": 4.3743125,
+          "history": {
+            "0": {
+              "gold": "Quanh chỗ này có tiệm cơm tấm nào không?",
+              "pred": "QUANH CHỖ NÀY CÓ TIỆM CƠM TẤM TẮM NÀO KHÔNG",
+              "latency_s": 0.05110107499785954,
+              "duration_s": 3.2659375
+            },
+            "2": {
+              "gold": "Thôi thế là ổn rồi, cảm ơn nhé.",
+              "pred": "THÔI THẾ LÀ ỔN RỒI CẢM ƠN NHÉ",
+              "latency_s": 0.046943986002588645,
+              "duration_s": 2.904125
+            },
+            "4": {
+              "gold": "Bật tivi kênh VTV6 cho tôi.",
+              "pred": "BẬT TIVI KÊNH VTV SÁU CHO TÔI",
+              "latency_s": 0.054500499994901475,
+              "duration_s": 3.5070625
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0100",
+          "gold_final": "Tiền mạng tháng này trả bằng ví điện tử giúp chị, ví thiếu thì lấy ngân hàng, xong nhắn SMS cho Hương báo chị đóng rồi nhé.",
+          "pred_final": "TIỀN MẠNG THÁNG NI TRẢ BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ THIẾU THÌ LẤY NGÂN HÀNG XONG NHẮN SMS CHO HƯƠNG BÁO CHỊ ĐÓNG RỒI NGHE",
+          "final_latency_s": 0.15018165000219597,
+          "final_duration_s": 10.1491875,
+          "history": {
+            "4": {
+              "gold": "Đặt báo thức sáu rưỡi sáng mai giúp chị.",
+              "pred": "ĐẶT VÀO THỨC SÁU RƯỠI SÁNG MAI GIÚP CHỊ",
+              "latency_s": 0.06325279299926478,
+              "duration_s": 4.2259375
+            },
+            "6": {
+              "gold": "Mở tivi kênh SCTV9 lên.",
+              "pred": "MỞ CÁI TIVI KÊNH SCTV CHÍN LEN",
+              "latency_s": 0.06847234700398985,
+              "duration_s": 4.588375
+            },
+            "8": {
+              "gold": "Vàng SJC sáng nay được bao nhiêu một lượng?",
+              "pred": "RỬA VÀNG SJC SÁNG NAY ĐƯỢC BAO NHIÊU MỘT LƯỢNG RỬA",
+              "latency_s": 0.0772678450011881,
+              "duration_s": 5.2975
+            }
+          },
+          "nonempty": true
+        }
+      ]
+    },
+    "int8": {
+      "init_time_s": 0.6338520639983471,
+      "total_audio_s": 88.606,
+      "total_proc_s": 0.9319927520264173,
+      "rtf": 0.010518393246805152,
+      "peak_rss_mb": 519.1015625,
+      "all_nonempty": true,
+      "samples": [
+        {
+          "id": "train_0006",
+          "gold_final": "Nếu giá mua vào vàng SJC hôm nay dưới 123 triệu thì 9 giờ sáng mai nhắc tôi đi mua nhé.",
+          "pred_final": "NẾU GIÁ THU MUA VÀO VÀNG SJC HÔM NAY DƯỚI MỘT TRĂM HAI MƯƠI BA TRIỆU THÌ CHÍN GIỜ SÁNG MAI NHẮC TÔI ĐI MUA NHÉ",
+          "final_latency_s": 0.09270062699943082,
+          "final_duration_s": 8.936,
+          "history": {},
+          "nonempty": true
+        },
+        {
+          "id": "train_0069",
+          "gold_final": "Tắt đèn phòng ngủ nhỏ giúp chị, rồi gửi tin nhắn cho Hương là nhớ mang hộ cái sạc nhé.",
+          "pred_final": "TẮT ĐÈN PHÒNG NGỦ NHỎ CHỈ VỚI VỚI RỒI GỬI CÁI TIN NHẮN CHO HƯƠNG LÀ NHỚ MANG HỘ CỤC GỤC SẠC NHA",
+          "final_latency_s": 0.07705090099625522,
+          "final_duration_s": 7.7429375,
+          "history": {
+            "4": {
+              "gold": "Mở tivi lên kênh SCTV9 giúp chị.",
+              "pred": "MỞ CÁI TIVI LÊN KÊNH SCTV CHÍN GIÚP CHỊ",
+              "latency_s": 0.05099519600480562,
+              "duration_s": 5.077125
+            },
+            "6": {
+              "gold": "Đặt báo thức bảy giờ sáng mai nhé.",
+              "pred": "ĐẶT VÀO THỨC BẢY CHO SÀN MÁY NHÉ",
+              "latency_s": 0.035489065005094744,
+              "duration_s": 3.3018125
+            },
+            "8": {
+              "gold": "Cảm ơn em nhiều nha, giỏi lắm.",
+              "pred": "CẢM ƠN EM NHIỀU NGHE GIỎI GIỎI LẮM",
+              "latency_s": 0.035587812002631836,
+              "duration_s": 3.3686875
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0070",
+          "gold_final": "Đặt xe bốn chỗ từ công ty tới chỗ hẹn cà phê với gia đình chiều nay, đón trước giờ hẹn nửa tiếng, nhắc tôi mang laptop trước lúc xe đón mười lăm phút.",
+          "pred_final": "ĐẶT XE BỐN CHỖ TỪ CÔNG TY TỚI CHỖ HẸN CÀ PHÊ VỚI GIA ĐÌNH CHIỀU NAY TOÁN TRƯỚC GIỜ THÌ NỬA TIẾNG NHẮC D NHẮC TÔI NÂNG LỚPKTO ĐÓ RÁP TRƯỚC LÚC XE ĐÓN MƯỜI LĂM PHÚT",
+          "final_latency_s": 0.11683808600355405,
+          "final_duration_s": 11.3443125,
+          "history": {
+            "0": {
+              "gold": "Tài khoản ngân hàng của tôi giờ còn được bao nhiêu nhỉ?",
+              "pred": "TÀI KHOẢN NGÂN HÀNG CỦA TÔI GIỜ CÒN ĐƯỢC BAO NHIÊU NỮA",
+              "latency_s": 0.03895297399867559,
+              "duration_s": 3.8026875
+            },
+            "2": {
+              "gold": "Chào buổi sáng nhé, dạo này vẫn khoẻ chứ?",
+              "pred": "CHÀO ĐÓN SẾP SÁNG NHÉ NHÉ TELEEL MUỐNG QUẠT CHỨ TRƯỚC",
+              "latency_s": 0.036254631995689124,
+              "duration_s": 3.347
+            },
+            "4": {
+              "gold": "Giá vàng SJC hôm nay thế nào rồi?",
+              "pred": "GIÁ VÀNG SJC HÔM NAY HÔM NAY NHƯ THẾ NÀO RỒI NHỈ",
+              "latency_s": 0.03355988400289789,
+              "duration_s": 3.373
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0097",
+          "gold_final": "Nhắc tôi uống thuốc lúc 8 giờ kém 15 tối mai với.",
+          "pred_final": "NHẮC NHẮC TÔI NHẮC TÔI UỐNG THUỐC LÚC TÁM GIỜ SÁNG MƯỜI LĂM TỐI MAI ĐÚNG KHÔNG",
+          "final_latency_s": 0.04512611999962246,
+          "final_duration_s": 4.3743125,
+          "history": {
+            "0": {
+              "gold": "Quanh chỗ này có tiệm cơm tấm nào không?",
+              "pred": "QUANH CHỖ NÀY CÓ TIỆM CƠM TẤM TẮM NÀO KHÔNG",
+              "latency_s": 0.034393112000543624,
+              "duration_s": 3.2659375
+            },
+            "2": {
+              "gold": "Thôi thế là ổn rồi, cảm ơn nhé.",
+              "pred": "THÔI THẾ LÀ ỔN RỒI CẢM ƠN NHÉ",
+              "latency_s": 0.031091529002878815,
+              "duration_s": 2.904125
+            },
+            "4": {
+              "gold": "Bật tivi kênh VTV6 cho tôi.",
+              "pred": "BẬT TIVI KÊNH VTV SÁU CHO TÔI",
+              "latency_s": 0.03726894500141498,
+              "duration_s": 3.5070625
+            }
+          },
+          "nonempty": true
+        },
+        {
+          "id": "train_0100",
+          "gold_final": "Tiền mạng tháng này trả bằng ví điện tử giúp chị, ví thiếu thì lấy ngân hàng, xong nhắn SMS cho Hương báo chị đóng rồi nhé.",
+          "pred_final": "TIỀN MẠNG THÁNG NI EM TRẢ BẰNG VÍ ĐIỆN TỬ GIÚP CHỊ VÍ THIẾU THÌ LẤY NGÂN HÀNG XONG NHẮN SMS CHO HƯƠNG BÁO CHỊ ĐÓNG RỒI NGHE",
+          "final_latency_s": 0.1056474640063243,
+          "final_duration_s": 10.1491875,
+          "history": {
+            "4": {
+              "gold": "Đặt báo thức sáu rưỡi sáng mai giúp chị.",
+              "pred": "ĐẶT VÀO THỨC SÁU RƯỠI SÁNG MAI GIÚP CHỊ",
+              "latency_s": 0.04762944800313562,
+              "duration_s": 4.2259375
+            },
+            "6": {
+              "gold": "Mở tivi kênh SCTV9 lên.",
+              "pred": "MỞ CÁI TIVI KÊNH SCTV CHÍN LẺN",
+              "latency_s": 0.054045115000917576,
+              "duration_s": 4.588375
+            },
+            "8": {
+              "gold": "Vàng SJC sáng nay được bao nhiêu một lượng?",
+              "pred": "RỬA VÀNG SJC SÁNG NAY NI ĐƯỢC BAO NHIÊU MỘT LƯỢNG RỬA",
+              "latency_s": 0.05936184200254502,
+              "duration_s": 5.2975
+            }
+          },
+          "nonempty": true
+        }
+      ]
+    }
+  }
+}

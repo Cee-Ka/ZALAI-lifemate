@@ -1,0 +1,67 @@
+{
+  "audit_date": "2026-11-10T00:57:00+07:00",
+  "partitions": {
+    "dev200_benchmark": {
+      "path": "data/val.jsonl",
+      "sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd",
+      "sample_count": 200,
+      "audio_utterances": 637,
+      "status": "LOCKED",
+      "leakage_to_train_sub": 0,
+      "leakage_to_b6_asr_train": 0
+    },
+    "sft_train_full": {
+      "path": "data/train_sub.jsonl",
+      "sha256": "7b000ca79609bf1c1d2a95cf24ea6257cfe1efce5cde2efd4d66fbf52c98b01b",
+      "sample_count": 1345,
+      "status": "RAW_TRAIN_SOURCE"
+    },
+    "sft_clean_seen": {
+      "path": "reports/delegation/chatgpt-next/baseline1-20261107T152003Z/sft_train_filtered.jsonl",
+      "sha256": "b8c124e630f391702aab211602f0827f4573e9887285da9104ce9f8e05ec85b6",
+      "sample_count": 1267,
+      "heldout_apps_excluded": [
+        "package_tracking",
+        "exchange_rate"
+      ],
+      "status": "FROZEN_FOR_TRAINING"
+    },
+    "app_heldout_eval": {
+      "path": "reports/delegation/chatgpt-next/baseline1-20261107T152003Z/heldout-manifest.json",
+      "sha256": "4c12934d34e044a8e2f1090f0394c61b38db0249fc70c0674681d52cfac2f666",
+      "sample_count": 69,
+      "audio_utterances": 331,
+      "heldout_apps": [
+        "package_tracking",
+        "exchange_rate"
+      ],
+      "status": "FROZEN_FOR_HELDOUT_EVAL",
+      "leakage_to_seen_train": 0,
+      "leakage_to_b6_asr_train": 0
+    },
+    "sft_excluded_ambiguous": {
+      "sample_count": 9,
+      "reason": "Calls heldout tools or ambiguous scope",
+      "status": "EXCLUDED_FROM_TRAINING_AND_HELDOUT"
+    },
+    "b6_asr_train": {
+      "path": "reports/b6-gipformer-ft/train.jsonl",
+      "sha256": "e89a13ec8a34271064c505855b519bd666d398f9ea7e3f6db491d86981188ceb",
+      "sample_count": 1211,
+      "audio_utterances": 3946,
+      "status": "ASR_TRAIN_DATA",
+      "leakage_from_dev200": 0,
+      "leakage_from_heldout69": 0
+    }
+  },
+  "lineage_verification": {
+    "agent89_adapter": {
+      "origin": "pckhanh/lifemate-goal-train-c18b9aa9-2 (step 89)",
+      "training_scope": "Trained on all 1,345 train samples before the 1,267/69/9 split was established",
+      "heldout_validity": "INVALID as unseen heldout control; Agent89 has seen package_tracking and exchange_rate during its pre-split training",
+      "proper_use": "Historical baseline 0 control on Dev200 only"
+    },
+    "dev200_isolation": "Verified 100% disjoint from all training sets and ASR audio pools",
+    "disjointness_check": "1267 (seen) + 69 (heldout) + 9 (excluded) = 1345 (train_sub). Zero dev200 overlap."
+  }
+}

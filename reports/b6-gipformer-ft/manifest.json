@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "source_train_sha256": "7b000ca79609bf1c1d2a95cf24ea6257cfe1efce5cde2efd4d66fbf52c98b01b",
+  "source_dev200_sha256": "e53b5b73a3d75ecf18f756ba02ec24df07f8bf3c29b1ebf1480e540a01bbb8bd",
+  "train_samples": 1211,
+  "validation_samples": 134,
+  "excluded_cross_dev_samples": 0,
+  "conflicting_audio_excluded": 0,
+  "train_utterances": 3946,
+  "validation_utterances": 453,
+  "train_sha256": "e89a13ec8a34271064c505855b519bd666d398f9ea7e3f6db491d86981188ceb",
+  "validation_sha256": "d204e9ba2b8e43201f62dad6f4cea97fe6b49d0793d4dcf2be70fc25fcb9757f"
+}
