@@ -60,3 +60,32 @@ def normalize_temporal(value: str, fmt: str, current_time: str, timezone: str) -
         day = (now + timedelta(days=day_offset)).date()
         return datetime(day.year, day.month, day.day, hour, minute, tzinfo=zone).isoformat(timespec="seconds")
     return raw
+
+
+def generate_weekday_table(current_time: str, timezone: str = "Asia/Ho_Chi_Minh") -> dict:
+    """Generate calendar grounding table for current week and next week (Slide 27).
+
+    Maps relative day references (hôm nay, ngày mai, ngày kia, thứ X tuần này,
+    thứ X tuần sau) to unambiguous ISO-8601 dates matching TRAIN conventions.
+    """
+    try:
+        zone = ZoneInfo(timezone)
+        now = datetime.fromisoformat(current_time)
+        now = now.replace(tzinfo=zone) if now.tzinfo is None else now.astimezone(zone)
+    except Exception:
+        return {}
+
+    today = now.date()
+    # ISO weekday: Monday is 0, Sunday is 6
+    monday_this = today - timedelta(days=today.weekday())
+    monday_next = monday_this + timedelta(days=7)
+
+    day_names = ["thứ_hai", "thứ_ba", "thứ_tư", "thứ_năm", "thứ_sáu", "thứ_bảy", "chủ_nhật"]
+
+    return {
+        "hôm_nay": f"{today.isoformat()} ({day_names[today.weekday()]})",
+        "ngày_mai": (today + timedelta(days=1)).isoformat(),
+        "ngày_kia": (today + timedelta(days=2)).isoformat(),
+        "tuần_này": {name: (monday_this + timedelta(days=i)).isoformat() for i, name in enumerate(day_names)},
+        "tuần_sau": {name: (monday_next + timedelta(days=i)).isoformat() for i, name in enumerate(day_names)},
+    }

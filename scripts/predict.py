@@ -234,7 +234,10 @@ def run_inference(split: str, input_file: str, output_file: str,
                   asr_device: str | None = None, merge_adapters: bool = False,
                   reuse_prefix_cache: bool = False, history_tools: bool = False,
                   agent_quantization: str = "auto",
-                  frozen_cache_sha256: str | None = None) -> None:
+                  frozen_cache_sha256: str | None = None,
+                  schema_limit: int | None = 20,
+                  lowercase_user: bool = False,
+                  include_weekday: bool = False) -> None:
     if mode == "gold_final_diagnostic" and split != "train":
         raise ValueError("gold_final_diagnostic mode is restricted to the train split")
     if mode not in {"cached_diagnostic", "online_e2e", "gold_final_diagnostic"}:
@@ -399,6 +402,8 @@ def run_inference(split: str, input_file: str, output_file: str,
         "reuse_prefix_cache": reuse_prefix_cache,
         "history_tools": history_tools,
         "history_policy": history_policy,
+        "schema_limit": schema_limit,
+        "schema_policy": "S0" if schema_limit == 20 else ("S1" if schema_limit is None else f"limit_{schema_limit}"),
         "frozen_cache_sha256": frozen_cache_sha256,
         "decoding": {
             "temperature": 0.0,
@@ -419,7 +424,15 @@ def run_inference(split: str, input_file: str, output_file: str,
         try:
             with run_meta_path.open("r", encoding="utf-8") as f:
                 saved_meta = json.load(f)
-            diffs = [k for k, v in current_config.items() if saved_meta.get(k) != v]
+            def _is_config_diff(k: str, current_val: Any) -> bool:
+                if k not in saved_meta:
+                    if k == "schema_limit" and current_val == 20:
+                        return False
+                    if k == "schema_policy" and current_val == "S0":
+                        return False
+                return saved_meta.get(k) != current_val
+
+            diffs = [k for k, v in current_config.items() if _is_config_diff(k, v)]
             if diffs:
                 raise ValueError(f"Cannot resume: run config mismatch on keys {diffs} in {run_meta_path}")
         except json.JSONDecodeError:
@@ -610,7 +623,7 @@ def run_inference(split: str, input_file: str, output_file: str,
                         if sample_trace:
                             sample_trace.final_stop_reason = "timeout"
                     else:
-                        calls, state_hash = run_agent(item_grounded, transcript, catalog, env, model, deadline, sample_trace=sample_trace, history_tools=history_tools)
+                        calls, state_hash = run_agent(item_grounded, transcript, catalog, env, model, deadline, sample_trace=sample_trace, limit=schema_limit, history_tools=history_tools, lowercase_user=lowercase_user, include_weekday=include_weekday)
                 except Exception as exc:
                     signal.setitimer(signal.ITIMER_REAL, 0)
                     print(f"{sid}: {type(exc).__name__}: {exc}", file=sys.stderr)
@@ -744,7 +757,7 @@ def run_inference(split: str, input_file: str, output_file: str,
                         if sample_trace:
                             sample_trace.final_stop_reason = "timeout"
                     else:
-                        calls, state_hash = run_agent(item_grounded, transcript, catalog, env, model, deadline, sample_trace=sample_trace, history_tools=history_tools)
+                        calls, state_hash = run_agent(item_grounded, transcript, catalog, env, model, deadline, sample_trace=sample_trace, limit=schema_limit, history_tools=history_tools, lowercase_user=lowercase_user, include_weekday=include_weekday)
                 except Exception as exc:
                     # The sample budget has already expired. Disarm the alarm
                     # before capturing its committed calls/hash.
@@ -791,21 +804,27 @@ def run_inference(split: str, input_file: str, output_file: str,
         trace_logger.close()
 
     try:
-        if "torch" in sys.modules:
-            import torch
-            if torch.cuda.is_available() and run_meta_path.exists():
-                peak_alloc_mib = torch.cuda.max_memory_allocated() / (1024 * 1024)
-                peak_reserved_mib = torch.cuda.max_memory_reserved() / (1024 * 1024)
-                with run_meta_path.open("r", encoding="utf-8") as f:
-                    meta = json.load(f)
-                obs = meta.setdefault("observed_runtime", {})
-                obs["peak_vram_mb"] = peak_alloc_mib
-                obs["peak_vram_allocated_mib"] = peak_alloc_mib
-                obs["peak_vram_reserved_mib"] = peak_reserved_mib
-                with run_meta_path.open("w", encoding="utf-8") as f:
-                    json.dump(meta, f, indent=2, ensure_ascii=False)
+        if run_meta_path.exists():
+            with run_meta_path.open("r", encoding="utf-8") as f:
+                meta = json.load(f)
+            meta["schema_policy"] = "S0" if schema_limit == 20 else ("S1" if schema_limit is None else f"limit_{schema_limit}")
+            if hasattr(model, "get_prompt_summary") and callable(getattr(model, "get_prompt_summary", None)):
+                summary = model.get_prompt_summary()
+                if isinstance(summary, dict):
+                    meta["prompt_truncation_stats"] = summary
+            if "torch" in sys.modules:
+                import torch
+                if torch.cuda.is_available():
+                    peak_alloc_mib = torch.cuda.max_memory_allocated() / (1024 * 1024)
+                    peak_reserved_mib = torch.cuda.max_memory_reserved() / (1024 * 1024)
+                    obs = meta.setdefault("observed_runtime", {})
+                    obs["peak_vram_mb"] = peak_alloc_mib
+                    obs["peak_vram_allocated_mib"] = peak_alloc_mib
+                    obs["peak_vram_reserved_mib"] = peak_reserved_mib
+            with run_meta_path.open("w", encoding="utf-8") as f:
+                json.dump(meta, f, indent=2, ensure_ascii=False)
     except Exception as exc:
-        raise RuntimeError(f"Failed to record peak VRAM in run_meta: {exc}") from exc
+        raise RuntimeError(f"Failed to record final run_meta: {exc}") from exc
 
     if frozen_cache_sha256 is not None and initial_cache_sha is not None:
         final_cache_sha = _compute_sha256(cache_path)
@@ -845,6 +864,10 @@ def main() -> None:
                         help="Quantization mode for Agent model (default: auto, nf4 if GPU VRAM < 8GB)")
     parser.add_argument("--frozen-cache-sha256", default=None,
                         help="Pinned SHA-256 hex digest for strict immutable transcript cache mode")
+    parser.add_argument("--schema-limit", type=lambda x: None if x.lower() in ("none", "null", "all") or x == "-1" else int(x), default=20,
+                        help="Max detailed tool specs in prompt (default: 20, use 'none' or -1 for S1 all-tools)")
+    parser.add_argument("--lowercase-user", action="store_true", help="Lowercase user transcripts in prompts (Slide 27)")
+    parser.add_argument("--include-weekday", action="store_true", help="Include dynamic weekday calendar table in context (Slide 27)")
     args = parser.parse_args()
 
     run_inference(
@@ -868,6 +891,9 @@ def main() -> None:
         history_tools=args.history_tools,
         agent_quantization=args.agent_quantization,
         frozen_cache_sha256=args.frozen_cache_sha256,
+        schema_limit=args.schema_limit,
+        lowercase_user=args.lowercase_user,
+        include_weekday=args.include_weekday,
     )
 
 

@@ -25,6 +25,17 @@ class TransformersActionModel:
             torch.cuda.manual_seed_all(42)
         self.torch = torch
         self.tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=True)
+        is_qwen3 = "qwen3" in str(model_path).lower()
+        if not is_qwen3 and (Path(model_path) / "config.json").is_file():
+            try:
+                import json
+                cfg = json.loads((Path(model_path) / "config.json").read_text(encoding="utf-8"))
+                is_qwen3 = "qwen3" in cfg.get("model_type", "").lower() or "qwen3" in cfg.get("_name_or_path", "").lower()
+            except Exception:
+                pass
+        if is_qwen3:
+            from src.agent.baseline import QWEN3_CHAT_TEMPLATE
+            self.tokenizer.chat_template = QWEN3_CHAT_TEMPLATE
         model_kwargs = {
             "local_files_only": True,
             "trust_remote_code": False,
@@ -142,7 +153,20 @@ class TransformersActionModel:
         self.model.eval()
         self.max_input_tokens = min(max_input_tokens, 16384)
         self.reuse_prefix_cache = reuse_prefix_cache
+        self.session_prompt_stats = []
         self.begin_sample()
+
+    def get_prompt_summary(self) -> dict:
+        if not hasattr(self, "session_prompt_stats") or not self.session_prompt_stats:
+            return {"total_turns": 0, "truncated_turns": 0, "max_untruncated_tokens": 0, "mean_untruncated_tokens": 0}
+        untruncated = [s["prompt_tokens_untruncated"] for s in self.session_prompt_stats]
+        truncated = [s for s in self.session_prompt_stats if s.get("is_truncated", False)]
+        return {
+            "total_turns": len(self.session_prompt_stats),
+            "truncated_turns": len(truncated),
+            "max_untruncated_tokens": max(untruncated) if untruncated else 0,
+            "mean_untruncated_tokens": round(sum(untruncated) / len(untruncated), 2) if untruncated else 0,
+        }
 
     def get_runtime_info(self) -> dict:
         try:
@@ -184,6 +208,18 @@ class TransformersActionModel:
             return_dict=True,
         )
         input_len = inputs["input_ids"].shape[-1]
+        is_truncated = (input_len >= self.max_input_tokens)
+        untruncated_len = input_len
+        if is_truncated:
+            try:
+                raw_inputs = self.tokenizer.apply_chat_template(
+                    messages, tokenize=True, add_generation_prompt=True,
+                    return_tensors="pt", truncation=False, return_dict=True,
+                    max_length=self.max_input_tokens,
+                )
+                untruncated_len = raw_inputs["input_ids"].shape[-1]
+            except Exception:
+                untruncated_len = input_len
         # Keep a CPU snapshot before BatchEncoding.to replaces its tensor values.
         prompt_ids = inputs["input_ids"].clone() if self.reuse_prefix_cache else None
         cached_tokens = 0
@@ -198,12 +234,16 @@ class TransformersActionModel:
                 self.end_sample()
         stats = {
             "turn_index": len(self.sample_generation_stats),
+            "prompt_tokens_untruncated": untruncated_len,
             "prompt_tokens": input_len,
+            "is_truncated": untruncated_len > self.max_input_tokens,
             "cached_prompt_tokens": cached_tokens,
             "uncached_prompt_tokens": input_len - cached_tokens,
             "tokenize_ms": (time.monotonic() - t_start) * 1000,
         }
         self.sample_generation_stats.append(stats)
+        if hasattr(self, "session_prompt_stats"):
+            self.session_prompt_stats.append(stats)
         try:
             inputs = inputs.to(self.model.device)
             remaining = deadline - time.monotonic()

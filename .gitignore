@@ -86,3 +86,7 @@ reports/
 
 # Out-of-band delivery assets; included in the full handoff bundle
 /artifacts/
+
+# Original dataset/official SDK are local delivery assets, not source code
+/data/train/
+/data/public_test/

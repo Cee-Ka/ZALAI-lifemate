@@ -25,8 +25,8 @@ LifeMate is an end-to-end voice-driven agentic system capable of listening to Vi
 
 ## 3. Technology Stack
 - **Language / Environment**: Python 3.11 managed via `uv`.
-- **ASR**: `vinai/PhoWhisper-large` (or `medium`) with LoRA / full fine-tuning and light VAD.
+- **ASR**: Gipformer1.5-68M P2 tuned decoder/joiner with ONNX/sherpa-onnx; see retained ASR results.
 - **ITN**: Rule-based Regex Inverse Text Normalization for Vietnamese numbers, currency, dates, times.
-- **Agent SLM**: `Qwen/Qwen3-4B-Instruct` or `Qwen/Qwen2.5-3B-Instruct` with LoRA (4-bit/AWQ/bfloat16).
-- **Inference Engine**: `vLLM` with prefix caching and offline execution support (`HF_HUB_OFFLINE=1`).
+- **Agent SLM**: Target Qwen3.5-4B BF16 LoRA; trained target adapter is not yet supplied. Recorded cached results used historical Qwen2.5 Agent89.
+- **Inference Engine**: Target vLLM; retained completed diagnostic runner uses Transformers. Offline execution required (`HF_HUB_OFFLINE=1`).
 - **Scoring & Verification**: `zaic_tools` (BTC local execution package).

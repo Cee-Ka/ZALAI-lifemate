@@ -13,6 +13,55 @@ from src.runtime import is_fatal_cuda_error
 
 MAX_TURNS = 6
 
+QWEN3_CHAT_TEMPLATE = (
+    "{%- if tools %}\n"
+    '{{- "<|im_start|>system\\n" }}\n'
+    '{%- if messages[0].role == "system" %}\n'
+    '{{- messages[0].content + "\\n\\n" }}\n'
+    "{%- endif %}\n"
+    '{{- "# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\n'
+    'You are provided with function signatures within <tools></tools> XML tags:\\n<tools>" }}\n'
+    "{%- for tool in tools %}\n"
+    '{{- "\\n" }}\n'
+    "{{- tool | tojson }}\n"
+    "{%- endfor %}\n"
+    '{{- "\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments '
+    'within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\"name\\": <function-name>, \\"arguments\\": '
+    '<args-json-object>}\\n</tool_call><|im_end|>\\n" }}\n'
+    "{%- else %}\n"
+    '{%- if messages[0].role == "system" %}\n'
+    '{{- "<|im_start|>system\\n" + messages[0].content + "<|im_end|>\\n" }}\n'
+    "{%- endif %}\n"
+    "{%- endif %}\n"
+    "{%- for message in messages %}\n"
+    "{%- if message.content is string %}\n"
+    "{%- set content = message.content %}\n"
+    "{%- else %}\n"
+    '{%- set content = "" %}\n'
+    "{%- endif %}\n"
+    '{%- if (message.role == "user") or (message.role == "system" and not loop.first) %}\n'
+    '{{- "<|im_start|>" + message.role + "\\n" + content + "<|im_end|>\\n" }}\n'
+    '{%- elif message.role == "assistant" %}\n'
+    '{{- "<|im_start|>" + message.role + "\\n" + content }}\n'
+    "{%- if message.tool_calls %}\n"
+    '{{- "\\n" }}\n'
+    "{%- for tool_call in message.tool_calls %}\n"
+    "{%- if tool_call.function is defined %}\n"
+    "{%- set tool_call = tool_call.function %}\n"
+    "{%- endif %}\n"
+    '{{- "<tool_call>\\n{\\"name\\": \\"" + tool_call.name + "\\", \\"arguments\\": " + (tool_call.arguments | tojson) + "}\\n</tool_call>" }}\n'
+    "{%- endfor %}\n"
+    "{%- endif %}\n"
+    '{{- "<|im_end|>\\n" }}\n'
+    '{%- elif message.role == "tool" %}\n'
+    '{{- "<|im_start|>tool\\n" + content + "<|im_end|>\\n" }}\n'
+    "{%- endif %}\n"
+    "{%- endfor %}\n"
+    "{%- if add_generation_prompt %}\n"
+    '{{- "<|im_start|>assistant\\n" }}\n'
+    "{%- endif %}"
+)
+
 
 def extract_json_object(text: str) -> tuple[dict | None, bool, str | None]:
     """Standard JSON decoding. Returns (obj, is_repaired, repair_reason)."""
@@ -239,7 +288,7 @@ def extract_evidence_ids(item: dict) -> set[str]:
     return build_evidence_store(item).all_ids()
 
 
-def _tool_specs(item: dict, catalog: dict, transcript: str, limit: int = 20) -> list[dict]:
+def _tool_specs(item: dict, catalog: dict, transcript: str, limit: int | None = 20) -> list[dict]:
     allowed = _allowed(item)
     tools = [tool for tool in _tool_map(catalog).values() if tool["name"] in allowed]
     words = set(re.findall(r"\w+", transcript.lower()))
@@ -247,10 +296,13 @@ def _tool_specs(item: dict, catalog: dict, transcript: str, limit: int = 20) -> 
         description = f'{tool["name"]} {tool.get("description", "")}'.lower()
         score = len(words & set(re.findall(r"\w+", description)))
         return (-score, tool["name"])
-    chosen = sorted(tools, key=rank)[:limit]
-    ask = next((tool for tool in tools if tool["name"] == "sys.ask_missing_info"), None)
-    if ask and ask not in chosen:
-        chosen.append(ask)
+    if limit is not None:
+        chosen = sorted(tools, key=rank)[:limit]
+        ask = next((tool for tool in tools if tool["name"] == "sys.ask_missing_info"), None)
+        if ask and ask not in chosen:
+            chosen.append(ask)
+    else:
+        chosen = tools
     compact = []
     for tool in sorted(chosen, key=lambda t: t["name"]):
         params = tool.get("parameters", {})
@@ -295,15 +347,27 @@ def history_tool_observations(item: dict, max_entries: int = 8, max_chars: int =
     return selected
 
 
-def initial_messages(item: dict, transcript: str, catalog: dict, history_tools: bool = False) -> list[dict]:
+def initial_messages(item: dict, transcript: str, catalog: dict, history_tools: bool = False, limit: int | None = 20, lowercase_user: bool = False, include_weekday: bool = False) -> list[dict]:
     context = {k: v for k, v in item.get("context", {}).items() if k != "installed_apps"}
-    tools = _tool_specs(item, catalog, transcript)
+    if include_weekday:
+        from src.itn.temporal import generate_weekday_table
+        current_time = context.get("current_time")
+        timezone = context.get("timezone", "Asia/Ho_Chi_Minh")
+        if current_time:
+            context["calendar"] = generate_weekday_table(current_time, timezone)
+        installed = item.get("context", {}).get("installed_apps", {})
+        if installed:
+            context["app_names"] = sorted(installed.keys())
+    tools = _tool_specs(item, catalog, transcript, limit=limit)
     detailed_names = {tool["name"] for tool in tools}
     all_tools = _tool_map(catalog)
-    other_tools = [
-        name + "(" + ",".join(all_tools[name].get("parameters", {}).get("required", [])) + ")"
-        for name in sorted(_allowed(item) - detailed_names) if name in all_tools
-    ]
+    if limit is not None:
+        other_tools = [
+            name + "(" + ",".join(all_tools[name].get("parameters", {}).get("required", [])) + ")"
+            for name in sorted(_allowed(item) - detailed_names) if name in all_tools
+        ]
+    else:
+        other_tools = []
     instruction = (
         "Bạn là LifeMate. Mỗi lượt chỉ xuất một JSON object: "
         '{"action":"call_tool","name":"app.tool","arguments":{...}}, '
@@ -331,19 +395,27 @@ def initial_messages(item: dict, transcript: str, catalog: dict, history_tools: 
         if role in {"user", "assistant"}:
             content = turn.get("audio_text") or turn.get("text") or ""
             if content:
-                history.append({"role": role, "content": normalize_nfc(content)})
+                norm_c = normalize_nfc(content)
+                if role == "user" and lowercase_user:
+                    norm_c = norm_c.lower()
+                history.append({"role": role, "content": norm_c})
+    user_tx = normalize_nfc(transcript)
+    if lowercase_user:
+        user_tx = user_tx.lower()
     return [{"role": "system", "content": system}, *history,
-            {"role": "user", "content": normalize_nfc(transcript)}]
+            {"role": "user", "content": user_tx}]
 
 
 def run_agent(item: dict, transcript: str, catalog: dict, env: Any, model: Any,
               deadline: float, max_turns: int = MAX_TURNS,
-              sample_trace: Any = None, limit: int = 20, history_tools: bool = False) -> tuple[list, str]:
+              sample_trace: Any = None, limit: int | None = 20, history_tools: bool = False,
+              lowercase_user: bool = False, include_weekday: bool = False) -> tuple[list, str]:
     """Execute actions on the sole caller-provided environment and finalize it."""
     begin_sample = getattr(model, "begin_sample", None)
     if callable(begin_sample):
         begin_sample()
-    messages = initial_messages(item, transcript, catalog, history_tools=history_tools)
+    messages = initial_messages(item, transcript, catalog, history_tools=history_tools, limit=limit,
+                                lowercase_user=lowercase_user, include_weekday=include_weekday)
     tools = _tool_map(catalog)
     allowed = _allowed(item)
     guard = SchemaGuard(catalog)
@@ -574,8 +646,8 @@ def run_agent(item: dict, transcript: str, catalog: dict, env: Any, model: Any,
                     "tool_ms": t_tool,
                 })
 
-            messages.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
-            messages.append({"role": "tool", "content": json.dumps(observation, ensure_ascii=False)})
+            messages.append({"role": "assistant", "content": normalize_nfc(json.dumps(action, ensure_ascii=False, separators=(",", ":")))})
+            messages.append({"role": "tool", "content": normalize_nfc(json.dumps(observation, ensure_ascii=False, separators=(",", ":")))})
             if name == "sys.ask_missing_info":
                 stop_reason = "model_ask"
                 break
