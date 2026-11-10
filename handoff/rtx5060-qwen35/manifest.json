@@ -1,0 +1,95 @@
+{
+  "purpose": "experimental BF16 LoRA ZeRO3 CPU offload, gold-only candidate",
+  "inputs": [
+    {
+      "path": "README.md",
+      "bytes": 7371,
+      "sha256": "1f55ade7dd497c19800ac3c14779a49b16a44441eef66956873faf9dd67407b8"
+    },
+    {
+      "path": "data/sft_train_track1_gold.jsonl",
+      "bytes": 22674286,
+      "sha256": "f60a14449209420c65ac7a26dab124f423fa3bc1f341b1a9c0bac0dad6a14331"
+    },
+    {
+      "path": "scripts/find_longest.py",
+      "bytes": 1621,
+      "sha256": "2e77cfff5beaaaa457a9c4be7d0843526f78964aa78f3b606e32f94227299620"
+    },
+    {
+      "path": "scripts/train_offload.py",
+      "bytes": 21996,
+      "sha256": "f8b4892df9a96c60f511097fef637fde269cc43bfd867c2424209e9e7b5c0168"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 79,
+      "sha256": "4c070a4adfbf2c58d08513c678a406ebcaf10c9f64e0c0a84cc893d94ee34669"
+    },
+    {
+      "path": "src/agent/__init__.py",
+      "bytes": 30,
+      "sha256": "b1d0deaec3ada2be17056bc2aa4371ea1e7facd3c1e6f56f73d739ab8f2070fe"
+    },
+    {
+      "path": "src/agent/baseline.py",
+      "bytes": 32136,
+      "sha256": "50eecb841e0f82d8ca7a014f90f12688a12734de7b36a4fe1eb4eb0c6e29b3fc"
+    },
+    {
+      "path": "src/agent/trace.py",
+      "bytes": 2795,
+      "sha256": "99e242729180e4642cb24858dcb964e9fa44a699b6ac13383bfe4584e6f5102e"
+    },
+    {
+      "path": "src/guard/__init__.py",
+      "bytes": 104,
+      "sha256": "74fdb53cde189a0a074b18ac1fb673c085b4919707e86c34121eab8b6942194c"
+    },
+    {
+      "path": "src/guard/schema_guard.py",
+      "bytes": 3690,
+      "sha256": "9033b7a9486f38580d8bbc1fe8a34b4fbf19356540186c98e9e7a1c79c230a84"
+    },
+    {
+      "path": "src/itn/__init__.py",
+      "bytes": 136,
+      "sha256": "4a2477b94fabb0254a1fc9803137045ae24dc865bced37b5aed5ad6fcab79c9b"
+    },
+    {
+      "path": "src/itn/normalizer.py",
+      "bytes": 3570,
+      "sha256": "9c1d6e66f43e33c47eb3a19c8582f924f4335b9b5bce0ecdda26922afa9fb21d"
+    },
+    {
+      "path": "src/itn/temporal.py",
+      "bytes": 3761,
+      "sha256": "53283fc0c017ff124352bfdf9213ebc249ea48d9523b33dd58423d928f78be62"
+    },
+    {
+      "path": "src/runtime.py",
+      "bytes": 1409,
+      "sha256": "03c0699863cfa0195b7e36b787e6957619b8f889895eeba9b531da5816a89131"
+    },
+    {
+      "path": "src/training/__init__.py",
+      "bytes": 74,
+      "sha256": "5a7338d1ea6811aa7ec82080638f07635fa2b78f3ddb35a26c7a08e3173d66d2"
+    },
+    {
+      "path": "src/training/encoding.py",
+      "bytes": 8062,
+      "sha256": "d9fcf5456c1773dc38b76c0de008ac5de7dbb1c8c909b117e2bdb595cbb5379e"
+    },
+    {
+      "path": "zero3-cpu.json",
+      "bytes": 689,
+      "sha256": "d2a27e2d4c036f1980f9f13527f38a68ae391a1649e87969c62adb2949350634"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "68d0110576acbd27e59eb34e71f6f1e40edd01d7918bcd0b8a44c6860333b3af"
+    }
+  ]
+}
