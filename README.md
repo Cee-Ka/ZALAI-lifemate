@@ -2,7 +2,7 @@
 
 Official repository for **Team ZALAI**'s final Docker submission (`v4_sg1`) for **Zalo AI Challenge 2026 — Track 1 (LifeMate)**.
 
-The final solution pairs **`Qwen/Qwen3.5-4B`** with **a single V4 LoRA adapter (`sft_v4_final`)**, **Gipformer 1.5 68M RNN-T ASR** on CPU, **`E1P` orchestration**, and **schema guidance enabled (`LIFEMATE_SCHEMA_GUIDANCE=1`)**, running strictly offline (`--network none`).
+The solution pairs **`Qwen/Qwen3.5-4B`** with **a single V4 LoRA adapter (`sft_v4_final`)**, **Gipformer 1.5 68M RNN-T ASR** on CPU, **`E1P` orchestration**, and **schema guidance (`LIFEMATE_SCHEMA_GUIDANCE=1`)**, running strictly offline (`--network none`).
 
 > Earlier development snapshots and handoff docs are preserved on [`baseline-0`](../../tree/baseline-0) and [`baseline-v2`](../../tree/baseline-v2).
 
@@ -10,14 +10,14 @@ The final solution pairs **`Qwen/Qwen3.5-4B`** with **a single V4 LoRA adapter (
 
 ## Results
 
-| Split | Score | Execution Stats |
+| Split | Score | Execution |
 | --- | --- | --- |
 | **Public Test** | **59.12000** | `634` samples, `0` caught errors |
 | **Private Test** | **55.20000** | `625 / 625` samples completed, `0` caught errors, `0` timeouts > `27s` |
 
 ---
 
-## Pipeline Architecture
+## Pipeline
 
 ```mermaid
 flowchart LR
@@ -30,30 +30,25 @@ flowchart LR
     F -->|"Done / 27s Deadline"| G["submission.jsonl + trace.jsonl"]
 ```
 
-- **Scoring-time runtime** ([`src/lifemate/`](src/lifemate/), [`configs/final_v4.sh`](configs/final_v4.sh), [`docker/`](docker/)): starts loopback vLLM (`bfloat16`, `max_model_len=16384`, `--max-loras 1`, `--seed 42`), runs `GipformerASR` (`sherpa-onnx`, `modified_beam_search`) on CPU, and executes the `E1P` agent loop with `temperature=0` inside a `27s` per-sample deadline.
-- **Offline data prep & training** ([`scripts/data/`](scripts/data/), [`scripts/train/train_agent_sft.py`](scripts/train/train_agent_sft.py)): builds `3,432` SFT trajectories from `1,545` `TRAIN` tasks and trains `sft_v4_final` (`r=16`, `alpha=32`, `lr=1e-4`, `2` epochs, `bf16_base=true`, `seed=3407`). Not executed at scoring time.
+- **Scoring runtime** ([`src/lifemate/`](src/lifemate/), [`configs/final_v4.sh`](configs/final_v4.sh), [`docker/`](docker/)): starts a loopback vLLM server (`bfloat16`, `max_model_len=16384`, `--max-loras 1`), runs `GipformerASR` (`sherpa-onnx`, `modified_beam_search`) on CPU, and executes the `E1P` agent loop (`temperature=0`) within a `27s` per-sample deadline.
+- **Offline data prep & training** ([`scripts/data/`](scripts/data/), [`scripts/train/train_agent_sft.py`](scripts/train/train_agent_sft.py)): builds `3,432` SFT trajectories from `1,545` `TRAIN` tasks and trains `sft_v4_final` (`r=16`, `alpha=32`, `lr=1e-4`, `2` epochs, `bf16_base=true`). Not executed at scoring time.
 
-See [`pipeline.md`](pipeline.md) for the full module-by-module breakdown.
+See [`pipeline.md`](pipeline.md) for full architectural details.
 
 ---
 
-## Artifact Provenance & External Dependencies
+## Artifacts & Dependencies
 
-Frozen checksums and build metadata:
-[`docker_submission_manifest.json`](manifests/docker_submission_manifest.json) · [`frozen_files_manifest.json`](manifests/frozen_files_manifest.json) · [`image_metadata.json`](manifests/image_metadata.json) · [`training_config.json`](manifests/training_config.json) · [`training_identity.json`](manifests/training_identity.json)
-
-| Artifact | Details |
+| Component | Details |
 | --- | --- |
-| Submitted Archive | `zac2026_ZALAI.tar.gz` (`17,106,177,614` bytes) |
-| Archive SHA-256 | `7c4e2c1cc866cf1851425ba367fb4ab6b7a6cfbe2923a3a853b811a09f2dd573` |
-| Archive MD5 | `ca1ee541b3fae762ea05bfc4caeba7db` |
-| Docker Image | `zac2026_lifemate_zalai:v1` (`sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33`) |
-| Base LLM | `Qwen/Qwen3.5-4B` @ `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` |
-| LoRA Adapter | `sft_v4_final` (`adapter_model.safetensors` SHA-256 `a4dced8fd30cade7c9ca91e486e17f8d23a4bd714361feacead8d058f3f86f5f`) |
+| Docker Image | `zac2026_lifemate_zalai:v1` (`zac2026_ZALAI.tar.gz`, `17.1 GB`) |
+| Base LLM | `Qwen/Qwen3.5-4B` (`--language-model-only`, `bfloat16`) |
+| LoRA Adapter | `sft_v4_final` (`llm-lora-v4`) |
 | ASR Model | `asr-gipformer` (Gipformer 1.5 68M RNN-T ONNX, fine-tuned) |
+| Checksums & Metadata | [`manifests/`](manifests/) (`docker_submission_manifest.json`, `frozen_files_manifest.json`, `training_identity.json`) |
 
-- **Included in Git**: `src/lifemate/`, `configs/final_v4.sh`, `configs/splits/validation_ids.json`, `docker/`, `scripts/`, `tests/`, and `manifests/`.
-- **Required Locally (excluded from Git)**: model weights (`models/`, `outputs/`, or `zac2026_ZALAI.tar.gz` — no public download link hosted) and the competition dataset/`zaic_tools`. *(Note: `configs/release.sh` in `frozen_files_manifest.json` and historical comments is not needed at runtime; `docker/flags.sh` sources `configs/final_v4.sh` directly.)*
+- **Included in Git**: inference code, Docker setup, frozen V4 config, training/data scripts, tests, and provenance manifests.
+- **Required locally (excluded from Git)**: model weights (`models/`, `outputs/`, or `zac2026_ZALAI.tar.gz` — not hosted publicly) and the competition dataset/`zaic_tools`.
 
 ---
 
@@ -74,8 +69,6 @@ python3 scripts/setup/restore_weights_from_archive.py \
   --archive /path/to/zac2026_ZALAI.tar.gz \
   --out outputs/final_v4/zalai_v4_sg1_stage
 ```
-
-*(Add `--skip-load` if `zac2026_lifemate_zalai:v1` is already loaded, or `--only lora` / `--only asr` for a subset.)*
 
 **Or from Hugging Face base + local V4 release folder:**
 
@@ -123,7 +116,7 @@ PYTHONPATH=src:. python3 scripts/train/train_agent_sft.py \
 ├── scripts/        # Data builders, QLoRA/bf16 trainer, setup, & local eval
 ├── src/lifemate/   # Frozen inference package
 ├── tests/          # Unit tests (core, schema guidance, V4 data, Docker build)
-├── AGENTS.md       # Workspace rules (with baseline-0 vs V4 notes)
+├── AGENTS.md       # Workspace rules
 ├── pipeline.md     # Detailed pipeline & training documentation
 └── pyproject.toml
 ```
