@@ -1,0 +1,55 @@
+{
+  "image": "zac2026_lifemate_zalai:v1",
+  "filename": "zac2026_ZALAI.tar.gz",
+  "archive_path": "outputs/docker_submission_20261116/v4_sg1/zac2026_ZALAI.tar.gz",
+  "size_bytes": 17106177614,
+  "sha256": "7c4e2c1cc866cf1851425ba367fb4ab6b7a6cfbe2923a3a853b811a09f2dd573",
+  "md5": "ca1ee541b3fae762ea05bfc4caeba7db",
+  "checksum_files": {
+    "sha256": "zac2026_ZALAI.tar.gz.sha256",
+    "md5": "zac2026_ZALAI.tar.gz.md5"
+  },
+  "image_metadata_file": "image_metadata.json",
+  "log_file": "export.log",
+  "inspect_before": {
+    "id": "sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33",
+    "repo_digests": [
+      "zac2026_lifemate_zalai@sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33"
+    ],
+    "repo_tags": [
+      "zac2026_lifemate_zalai:v1"
+    ]
+  },
+  "inspect_after": {
+    "id": "sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33",
+    "repo_digests": [
+      "zac2026_lifemate_zalai@sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33"
+    ],
+    "repo_tags": [
+      "zac2026_lifemate_zalai:v1"
+    ]
+  },
+  "tag_unchanged": true,
+  "pigz_test_passed": true,
+  "tar_header_checked": true,
+  "first_tar_entry": {
+    "name": "blobs",
+    "size": 0,
+    "type": "5"
+  },
+  "pipeline": {
+    "docker_cmd": [
+      "/usr/bin/docker",
+      "save",
+      "zac2026_lifemate_zalai:v1"
+    ],
+    "pigz_cmd": [
+      "/usr/bin/pigz",
+      "-n",
+      "-p4",
+      "-3"
+    ]
+  },
+  "duration_seconds": 316.9,
+  "created_at_utc": "2026-11-16T14:23:17.494699+00:00"
+}

@@ -1,0 +1,14 @@
+# Build context: V4 final code, pinned base LLM, single V4 LoRA, and release ASR.
+*
+!configs/
+!docker/
+!scripts/
+!src/
+!pyproject.toml
+!README.md
+!models/qwen3.5-4b/
+!outputs/final_v4/docker_release/
+!outputs/final_v4/zalai_v4_sg1_stage/
+**/__pycache__
+**/*.pyc
+**/.ipynb_checkpoints

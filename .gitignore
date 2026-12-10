@@ -1,88 +1,19 @@
-# Python
+/models/
+/data/
+/outputs/
+/result/
+/result_docker*/
+zac2026_*.tar.gz*
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual Environments
-.venv/
-venv/
-ENV/
-env/
-.uv/
-.uv_cache/
-.uv_python/
-/.uv-python/
-
-# Locally downloaded tools and recoverable cleanup archives
-/bin/
-/.local-archive/
-
-# Generated Kaggle packages and downloaded evaluation bundles
-/dist_kaggle/
-/artifacts_eval_*.tar.gz
-.ipynb_checkpoints/
-
-# Audio Data (Preserve code & annotations, ignore heavy raw waveforms)
-*.wav
-*.mp3
-*.flac
-*.m4a
-data/**/audio/
-
-# Models & Weights
-models/
-checkpoints/
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.onnx
-
-# Output & Predictions
-submission.jsonl
-*.log
-runs/
-wandb/
 .pytest_cache/
-
-# OS Artifacts
+.venv*/
+*.egg-info/
+/build/
+/dist/
+unsloth_compiled_cache/
+.ipynb_checkpoints/
+.env
+.codegraph/
 .DS_Store
-__MACOSX/
-Thumbs.db
-
-reports/
-
-# Generated training data (rebuild with scripts/build_sft_dataset.py)
-/data/sft_*.jsonl
-/data/asr_noisy_*.jsonl
-
-# Local evaluation runs and transcript caches; retain train/dev split files
-/data/val_predictions*.jsonl
-/data/val_test_*.jsonl
-/data/val_eval_*.jsonl
-/data/*.transcripts.json
-/data/*.run_meta.json
-/data/*trace*.jsonl
-/data/asr_*_dev*.json
-
-# Out-of-band delivery assets; included in the full handoff bundle
-/artifacts/

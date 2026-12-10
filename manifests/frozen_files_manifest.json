@@ -1,0 +1,388 @@
+{
+  "frozen_archive_path": "outputs/docker_submission_20261116/v4_sg1/zac2026_ZALAI.tar.gz",
+  "frozen_archive_sha256": "7c4e2c1cc866cf1851425ba367fb4ab6b7a6cfbe2923a3a853b811a09f2dd573",
+  "frozen_image_tag": "zac2026_lifemate_zalai:v1",
+  "frozen_image_id": "sha256:79db8d88aac7fa8b1342ae6900da4385919332ee2c1b41f2d8497c8db66b3f33",
+  "excluded_paths": [
+    "/code/training_code",
+    "/code/predict_notebook.ipynb",
+    "/code/start_jupyter.sh"
+  ],
+  "symlink_audit": {
+    "checked": true,
+    "follow_symlinks": false,
+    "symlink_count": 0,
+    "outside_root_count": 0,
+    "symlinks": []
+  },
+  "file_count": 61,
+  "total_bytes": 9765817201,
+  "files": [
+    {
+      "relpath": "README.md",
+      "bytes": 9662,
+      "sha256": "fb686f05e5f1de8e39ad20954decb509f7c5f031d63036eb3362d2c1c271641a",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "flags.sh",
+      "bytes": 3235,
+      "sha256": "fd27c82be34e8d1744373743a521a8935aad01b057ee065fddfb750cc6b5939a",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "predict.sh",
+      "bytes": 1318,
+      "sha256": "2002e517efd308e89baf8c7a56c994fcf99f89027590c8e826e58e6b91f3605e",
+      "mode": "0o775"
+    },
+    {
+      "relpath": "requirements.txt",
+      "bytes": 376,
+      "sha256": "c21bf2e08e65d7045b71c0690f92293bd586bf2438997020460a399ce3131f9d",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "configs/final_v4.sh",
+      "bytes": 1227,
+      "sha256": "177fa93acf8a3b82d0ea1d5801f819c2c5b2d4fbee65559f1bbe80fd37a5710d",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "configs/release.sh",
+      "bytes": 3429,
+      "sha256": "1baf66df20c8bcb3673e745386d66f92b957012562c52938e9224f0a11ebecbf",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/__init__.py",
+      "bytes": 33,
+      "sha256": "059e38ff9e6ff412cc9318f607bc370897a09fd5994e7c85cdfe5ae69e3cdb3b",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/agent.py",
+      "bytes": 24858,
+      "sha256": "6475d99f1a3d217b7a6e79354104526711863502d14a728b41bb9f340451f35d",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/asr.py",
+      "bytes": 2304,
+      "sha256": "c45ffdea0d13b6bb386c9e0814ee1edb16cdb131f076a5150947638c966c2312",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/cli.py",
+      "bytes": 27647,
+      "sha256": "574798d63dde4aedd360761a8340b2011928d42ce50f8edec17f9a0c066eac02",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/context.py",
+      "bytes": 3332,
+      "sha256": "13cfe901756c23e480f298398713f9441574dd14eb887bcfc912ebe9c25c3dfc",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/data.py",
+      "bytes": 1870,
+      "sha256": "a99cf73d98281715ae841ed2bc8d1128ab78e17edf5873394549c8ceee9f8905",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/deterministic.py",
+      "bytes": 9094,
+      "sha256": "26a003b3b75b6732db7eae9060a068c24f90f459cd7995e1e9cee24cb35b1e79",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/docker_predict.py",
+      "bytes": 12348,
+      "sha256": "ce4352d3bf7a8d767a721b8c3442a353f2dcaad25f9ea7cbab5c843b06726919",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/ensemble.py",
+      "bytes": 19820,
+      "sha256": "fcb22864fdae355d9ee232c59b50a2f0c16d7a69d9793be9d09ee58e78e76e71",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/history.py",
+      "bytes": 3243,
+      "sha256": "4e0730436f67c540e34c458bb2f569dfae4c6e710f1673f4d5c3a397b65bd2ae",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/llm.py",
+      "bytes": 2652,
+      "sha256": "9dfc1856b36c56733bfa38faf0573237d1e3b0074b57a6a8eada9018232429b5",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/memory.py",
+      "bytes": 27577,
+      "sha256": "d5ded50da3e93a1820afe8dc381b1d13609102944da089df82b32b51e244b1f1",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/metrics.py",
+      "bytes": 1654,
+      "sha256": "56a5332acb306ebe47dbd1daa9144259762760eb329fdf008afafe06535725a2",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/models.py",
+      "bytes": 907,
+      "sha256": "305fc8a44853fe1e778b17e2dc12301849d79a3e15019521089f0b383942899d",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/schema_guidance.py",
+      "bytes": 4644,
+      "sha256": "1507662c344cbb11c11fc083f41110c7a50dc0dc3e4960dd5988373f790caa30",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/submission.py",
+      "bytes": 2603,
+      "sha256": "ed89bb134cca278774c95f1e81e2a3191a895d62d0a1a60fc8c8893fba59fe02",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/toolenv.py",
+      "bytes": 730,
+      "sha256": "aab2a7c69f9959fc210ca19e96100325bf790f3c26dec032da57272c12853106",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 168,
+      "sha256": "f9aa76331e286fe9ab50739d995b771dc9f9bffaeae96a29051d1a5c83b226a9",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/agent.cpython-312.pyc",
+      "bytes": 28009,
+      "sha256": "9a38db6eaf11b9a2292ea1a0e18a702c24b7d26cbc3ef0279260c1c617f25866",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/asr.cpython-312.pyc",
+      "bytes": 3504,
+      "sha256": "3f438fcfcdfc450316155bf8e7e0dc6e915efc2a73abb9001b56bbe232fd7207",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/context.cpython-312.pyc",
+      "bytes": 5897,
+      "sha256": "09b5a2c78a3ad1d779b9408c5434e21b92dfce8f8e57feeecb0b6777f870cc4e",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/data.cpython-312.pyc",
+      "bytes": 3291,
+      "sha256": "81563e5fd29605099f46f931df442d30c7d0e244a5f451d215b2b9535679a645",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/deterministic.cpython-312.pyc",
+      "bytes": 13364,
+      "sha256": "f0b2d98abfae82763d52406f00156c1711f51a70c6bd31ce8664e3285b0f9b59",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/docker_predict.cpython-312.pyc",
+      "bytes": 19004,
+      "sha256": "15d2d4b3d9feb86691c586643b33b0cecae83ea2399ef1e7a446430707c7e289",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/history.cpython-312.pyc",
+      "bytes": 4488,
+      "sha256": "24370f387d0d5e097d516d5a44d0f191ad801b303087a54cc00ac74b7296d0b2",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/llm.cpython-312.pyc",
+      "bytes": 4175,
+      "sha256": "108daeb07ae4a6bd60688bf1ecec7cf1cfacc3123861af25895e0164a3244664",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/memory.cpython-312.pyc",
+      "bytes": 38091,
+      "sha256": "c15ab87f181c27a5d75495d72fea995646f764b934c0d6ef13d100a3675010f5",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/schema_guidance.cpython-312.pyc",
+      "bytes": 5286,
+      "sha256": "1cd3cce339c8e22041407f1f7a2610d675d5f1619accee489539aa3f6a4a9172",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "src/lifemate/__pycache__/toolenv.cpython-312.pyc",
+      "bytes": 1303,
+      "sha256": "76ce21ca5aa318db8022d07869884931df7ae02f183f68de126964af13f11449",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/README.md",
+      "bytes": 5234,
+      "sha256": "9aefe9a233469f20931bb12cd652fa6cd7195c755e7bbf805d20526e73f7ebe0",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/adapter_config.json",
+      "bytes": 1758,
+      "sha256": "b679a932f965cd29dbf8e3ced120ec33804c6395e2aeabd58dc1169a06e0e3a3",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/adapter_model.safetensors",
+      "bytes": 129934448,
+      "sha256": "a4dced8fd30cade7c9ca91e486e17f8d23a4bd714361feacead8d058f3f86f5f",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/chat_template.jinja",
+      "bytes": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/tokenizer.json",
+      "bytes": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm-lora-v4/tokenizer_config.json",
+      "bytes": 7143,
+      "sha256": "ed91dbfe24abeb87d9617a90571b13cf4c5a0e485a3e602b36ee14fe09b62380",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/llm_base/LICENSE",
+      "bytes": 11544,
+      "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/README.md",
+      "bytes": 77661,
+      "sha256": "1406be1b6b8fd8a6545870da516912804756593628a1d0fb0a7965211e82a7bb",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/chat_template.jinja",
+      "bytes": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/config.json",
+      "bytes": 3161,
+      "sha256": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/merges.txt",
+      "bytes": 3353259,
+      "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/model.safetensors-00001-of-00002.safetensors",
+      "bytes": 5329398688,
+      "sha256": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/model.safetensors-00002-of-00002.safetensors",
+      "bytes": 3990429408,
+      "sha256": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/model.safetensors.index.json",
+      "bytes": 76196,
+      "sha256": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/preprocessor_config.json",
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/tokenizer.json",
+      "bytes": 12807982,
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/tokenizer_config.json",
+      "bytes": 16710,
+      "sha256": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/video_preprocessor_config.json",
+      "bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/llm_base/vocab.json",
+      "bytes": 6722759,
+      "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+      "mode": "0o664"
+    },
+    {
+      "relpath": "models/asr-gipformer/bpe.model",
+      "bytes": 270695,
+      "sha256": "289dbb44527c13c419ae3a4d8ce6a349f01a97f8777e69934a77e3692d2f10db",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/config.json",
+      "bytes": 577,
+      "sha256": "c14c8b1b7f54c329eb7a96f0729f4c4ae3687b91b65a4816b7386e34fc6192c2",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/decoder.onnx",
+      "bytes": 5165084,
+      "sha256": "b716980989e5357c8d8c955713d46b23de3127a43307f473be549ca3732f4df6",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/encoder.onnx",
+      "bytes": 263107048,
+      "sha256": "0635fd70fb209a5467edd7375e2f71ea562f57c1ba9eea9378fc5a4be46477b9",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/joiner.onnx",
+      "bytes": 4104465,
+      "sha256": "695a42490790a37bc680161a112c43c695608f2fa5e4b61a558cb465a8931913",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/lifemate_manifest.json",
+      "bytes": 779,
+      "sha256": "84591419bb4ffa8636236aa6c48e4174417852ac4faa2d04649840fe965f695a",
+      "mode": "0o644"
+    },
+    {
+      "relpath": "models/asr-gipformer/tokens.txt",
+      "bytes": 25847,
+      "sha256": "f536d03c2e95ebd2930cf0abec88e823bd17d3c1933da7ae6a82db3b80605e15",
+      "mode": "0o644"
+    }
+  ]
+}

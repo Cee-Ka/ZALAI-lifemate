@@ -1,43 +1,24 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "lifemate"
+name = "lifemate-baseline"
 version = "0.1.0"
-description = "Voice-to-Action Agent for Zalo AI Challenge 2026"
-readme = "README.md"
-requires-python = ">=3.10,<3.13"
-dependencies = [
-    "pydantic>=2.0.0",
-    "pyyaml>=6.0",
-    "tqdm>=4.66.0",
-    "scikit-learn>=1.3.0",
-    "soundfile>=0.12.1",
-    "numpy>=1.24.0",
-]
+requires-python = ">=3.11,<3.14"
+dependencies = []
 
 [project.optional-dependencies]
-eval = [
-    "pytest>=8.0.0",
-    "pandas>=2.0.0",
-    "tabulate>=0.9.0",
-]
-ml = [
-    "torch>=2.1.0",
-    "torchaudio>=2.1.0",
-    "transformers>=4.40.0",
-    "accelerate>=0.29.0",
-    "peft>=0.10.0",
-    "vllm>=0.4.0",
-    "openai-whisper>=20231117",
-    "scipy>=1.10.0",
-    "bitsandbytes>=0.50.0",
-]
+test = ["pytest==8.2.0"]
+# .venv: local vLLM server and agent runs (the Docker image uses vllm/vllm-openai:v0.32.0 + docker/requirements.txt)
+infer = ["vllm==0.32.0", "sherpa-onnx==2.0.1", "soundfile==0.14.0", "jsonschema==4.26.0"]
+# .venv-train: agent LoRA SFT (scripts/train/train_agent_sft.py); the versions the released adapters were trained with
+sft = ["unsloth==2026.10.11", "unsloth_zoo==2026.10.11", "trl==1.15.0", "peft==0.21.2", "transformers==5.17.0", "torch==2.14.1",
+       "accelerate==1.15.0", "datasets==4.8.5", "bitsandbytes==0.50.2"]
+# .venv-asr (Gipformer fine-tuning with k2/kaldifeat/icefall) is built by scripts/setup/setup_asr_env.sh
 
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
-[tool.hatch.build.targets.wheel]
-packages = ["src"]
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
-pythonpath = ["src", "data/train", "data/public_test"]
+pythonpath = ["src", "."]

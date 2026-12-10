@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "fold": "full",
+  "dataset_sha256": "03c0c4a6b6bbf40abe2cc22e2707d6f3fddd21cb5559706047b4ff1e97559a4c",
+  "base_model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "base_model_hashes": {
+    "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+    "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+    "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+  },
+  "tokenizer_hashes": {
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+  },
+  "trainer_code_sha256": "a91989451aef47a7a714ced2c4ad6d10b6b7d7abc4e87f2ba683ebefdd02af4e",
+  "dependency_versions": {
+    "torch": "2.14.1+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "trl": "1.15.0",
+    "accelerate": "1.15.0",
+    "datasets": "4.8.5",
+    "bitsandbytes": "0.50.2",
+    "unsloth": "2026.10.11",
+    "unsloth_zoo": "2026.10.11"
+  },
+  "hyperparams": {
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0001,
+    "epochs": 2.0,
+    "max_steps": -1,
+    "batch": 1,
+    "grad_accum": 8,
+    "max_len": 16384,
+    "fuzzy_weight": 0.3,
+    "bf16_base": true,
+    "seed": 3407,
+    "init_adapter": null
+  }
+}

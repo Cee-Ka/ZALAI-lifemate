@@ -1,5 +1,9 @@
 # LifeMate — Zalo AI Challenge 2026 Workspace Rules
 
+> **Version Note**: These rules were originally authored for the `baseline-0` workspace. For the final `v4_sg1` submission on `main`:
+> - The per-sample deadline in `docker/flags.sh` is `LIFEMATE_DEADLINE=27` seconds (under the 30s competition cutoff), rather than `24-25s`.
+> - Python dependencies are managed via `pyproject.toml` and `docker/requirements.txt` (rather than `uv run` / `uv.lock`), and specifications are documented in `README.md`, `pipeline.md`, and `manifests/` (the `openspec/` directory is preserved on `baseline-0`).
+
 ## 1. System & Hardware Constraints
 - **Model Parameter Limit**: Total pipeline $< 6.0\text{B}$ parameters. LLM / SLM component $< 5.0\text{B}$ parameters. Context window budget $\le 16,384$ tokens.
 - **Target Hardware**: Single NVIDIA A30 GPU (24GB VRAM), 16 vCPU, 64GB RAM.
